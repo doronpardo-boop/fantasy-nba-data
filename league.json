@@ -1,0 +1,6352 @@
+{
+  "collectedAt": "2026-12-15T11:52:52.155384+00:00",
+  "leagueId": "88735",
+  "season": "2027",
+  "status": {
+    "activatedDate": 1792136292910,
+    "createdAsLeagueType": 0,
+    "currentLeagueType": 0,
+    "currentMatchupPeriod": 9,
+    "finalScoringPeriod": 153,
+    "firstScoringPeriod": 1,
+    "isActive": true,
+    "isExpired": false,
+    "isFull": true,
+    "isPlayoffMatchupEdited": false,
+    "isToBeDeleted": false,
+    "isViewable": true,
+    "isWaiverOrderEdited": false,
+    "latestScoringPeriod": 57,
+    "previousSeasons": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "standingsUpdateDate": 1797324156417,
+    "teamsJoined": 12,
+    "transactionScoringPeriod": 57,
+    "waiverLastExecutionDate": 1792136292910,
+    "waiverProcessStatus": {}
+  },
+  "scoringPeriodId": 57,
+  "teams": [
+    {
+      "id": 1,
+      "name": "Lady Stoneheart",
+      "abbrev": "Y,C",
+      "roster": [
+        {
+          "id": 3112335,
+          "name": "Nikola Jokic",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3975,
+          "name": "Stephen Curry",
+          "proTeamId": 9,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433627,
+          "name": "Keyonte George",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3136193,
+          "name": "Devin Booker",
+          "proTeamId": 21,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4397688,
+          "name": "Trey Murphy III",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4397424,
+          "name": "Neemias Queta",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4594327,
+          "name": "Keegan Murray",
+          "proTeamId": 23,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 5174563,
+          "name": "Kyshawn George",
+          "proTeamId": 27,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5175737,
+          "name": "Yaxel Lendeborg",
+          "proTeamId": 9,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6475,
+          "name": "Klay Thompson",
+          "proTeamId": 14,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5124612,
+          "name": "VJ Edgecombe",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3134908,
+          "name": "Jakob Poeltl",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066757,
+          "name": "Sam Merrill",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4277848,
+          "name": "Marvin Bagley III",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Statue   Of Liberty",
+      "abbrev": "TB#6",
+      "roster": [
+        {
+          "id": 4278073,
+          "name": "Shai Gilgeous-Alexander",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3202,
+          "name": "Kevin Durant",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5041935,
+          "name": "Cameron Boozer",
+          "proTeamId": 29,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4278039,
+          "name": "Nickeil Alexander-Walker",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4278104,
+          "name": "Michael Porter Jr.",
+          "proTeamId": 3,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6450,
+          "name": "Kawhi Leonard",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4600663,
+          "name": "Zach Edey",
+          "proTeamId": 29,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4869780,
+          "name": "Derik Queen",
+          "proTeamId": 3,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4397002,
+          "name": "Ayo Dosunmu",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4903027,
+          "name": "Cedric Coward",
+          "proTeamId": 29,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4900671,
+          "name": "Ajay Mitchell",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433083,
+          "name": "Cam Spencer",
+          "proTeamId": 29,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4431767,
+          "name": "Christian Braun",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5041951,
+          "name": "Meleek Thomas",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Kingslayer",
+      "abbrev": "yoni",
+      "roster": [
+        {
+          "id": 4065648,
+          "name": "Jayson Tatum",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 3136195,
+          "name": "Karl-Anthony Towns",
+          "proTeamId": 18,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4683021,
+          "name": "Deni Avdija",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6583,
+          "name": "Anthony Davis",
+          "proTeamId": 27,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3917376,
+          "name": "Jaylen Brown",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4395725,
+          "name": "Tyler Herro",
+          "proTeamId": 15,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066259,
+          "name": "De'Aaron Fox",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 5041955,
+          "name": "Darryn Peterson",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 5037871,
+          "name": "Dylan Harper",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4395651,
+          "name": "Coby White",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3147657,
+          "name": "Mikal Bridges",
+          "proTeamId": 18,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5160992,
+          "name": "Alex Sarr",
+          "proTeamId": 27,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432181,
+          "name": "Julian Strawther",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            2,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4683747,
+          "name": "Jaylon Tyson",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Blue collar workers",
+      "abbrev": "Liad",
+      "roster": [
+        {
+          "id": 4433136,
+          "name": "Walker Kessler",
+          "proTeamId": 13,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432158,
+          "name": "Evan Mobley",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4396907,
+          "name": "Darius Garland",
+          "proTeamId": 12,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5105565,
+          "name": "Donovan Clingan",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6606,
+          "name": "Damian Lillard",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4251,
+          "name": "Paul George",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4277961,
+          "name": "Jaren Jackson Jr.",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432848,
+          "name": "Jaime Jaquez Jr.",
+          "proTeamId": 15,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4066261,
+          "name": "Bam Adebayo",
+          "proTeamId": 14,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395702,
+          "name": "Isaiah Joe",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4870562,
+          "name": "Dominick Barlow",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 2990984,
+          "name": "Buddy Hield",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5081727,
+          "name": "Sidy Cissoko",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Croque Madame",
+      "abbrev": "RGD",
+      "roster": [
+        {
+          "id": 5095151,
+          "name": "Caleb Wilson",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            2,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 5104157,
+          "name": "Victor Wembanyama",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3155942,
+          "name": "Domantas Sabonis",
+          "proTeamId": 23,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4279888,
+          "name": "Ja Morant",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4278053,
+          "name": "Davion Mitchell",
+          "proTeamId": 14,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3934672,
+          "name": "Jalen Brunson",
+          "proTeamId": 18,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4278049,
+          "name": "Daniel Gafford",
+          "proTeamId": 6,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5107199,
+          "name": "Daniss Jenkins",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432639,
+          "name": "Jabari Smith Jr.",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4397183,
+          "name": "Aaron Wiggins",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4277956,
+          "name": "Jordan Poole",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4280151,
+          "name": "Corey Kispert",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4437244,
+          "name": "Jalen Green",
+          "proTeamId": 3,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Michael's Magnificent Team",
+      "abbrev": "MMT",
+      "roster": [
+        {
+          "id": 4432573,
+          "name": "Paolo Banchero",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4871144,
+          "name": "Alperen Sengun",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4277905,
+          "name": "Trae Young",
+          "proTeamId": 27,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4684740,
+          "name": "Amen Thompson",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3907497,
+          "name": "Dejounte Murray",
+          "proTeamId": 21,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433621,
+          "name": "Jalen Duren",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4433287,
+          "name": "Brandon Miller",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066383,
+          "name": "Miles Bridges",
+          "proTeamId": 21,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5142718,
+          "name": "AJ Dybantsa",
+          "proTeamId": 27,
+          "eligibleSlots": [
+            2,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4873138,
+          "name": "Ace Bailey",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066354,
+          "name": "Payton Pritchard",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 5101761,
+          "name": "Mikel Brown Jr.",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5149077,
+          "name": "Kingston Flemings",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            0
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6440,
+          "name": "Tobias Harris",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Guy's guy's",
+      "abbrev": "Guy",
+      "roster": [
+        {
+          "id": 5041939,
+          "name": "Cooper Flagg",
+          "proTeamId": 6,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3908809,
+          "name": "Donovan Mitchell",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4684742,
+          "name": "Ausar Thompson",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432194,
+          "name": "Day'Ron Sharpe",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395630,
+          "name": "Devin Vassell",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3102530,
+          "name": "Jusuf Nurkic",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4683678,
+          "name": "Scoot Henderson",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4396909,
+          "name": "Aaron Nesmith",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3135045,
+          "name": "Grayson Allen",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4701230,
+          "name": "Jalen Johnson",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 3064290,
+          "name": "Aaron Gordon",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4065732,
+          "name": "De'Andre Hunter",
+          "proTeamId": 23,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4712849,
+          "name": "Anthony Black",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Azulay",
+      "abbrev": "Azul",
+      "roster": [
+        {
+          "id": 3945274,
+          "name": "Luka Doncic",
+          "proTeamId": 13,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4871145,
+          "name": "Josh Giddey",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4845367,
+          "name": "Stephon Castle",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066328,
+          "name": "Jarrett Allen",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066457,
+          "name": "Austin Reaves",
+          "proTeamId": 13,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4709138,
+          "name": "Brandin Podziemski",
+          "proTeamId": 9,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4431671,
+          "name": "Jaden McDaniels",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3157465,
+          "name": "Duncan Robinson",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433249,
+          "name": "Moussa Diabate",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5174983,
+          "name": "Aday Mara",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4683689,
+          "name": "Jordan Walsh",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            2,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 6430,
+          "name": "Jimmy Butler III",
+          "proTeamId": 9,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4592492,
+          "name": "Bones Hyland",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433192,
+          "name": "Tari Eason",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Harden My Balls",
+      "abbrev": "PARD",
+      "roster": [
+        {
+          "id": 4432816,
+          "name": "LaMelo Ball",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3149673,
+          "name": "Pascal Siakam",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3992,
+          "name": "James Harden",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4017837,
+          "name": "Ivica Zubac",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395628,
+          "name": "Zion Williamson",
+          "proTeamId": 3,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4065733,
+          "name": "Ty Jerome",
+          "proTeamId": 29,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4711294,
+          "name": "Matas Buzelis",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4566434,
+          "name": "Franz Wagner",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 3064440,
+          "name": "Zach LaVine",
+          "proTeamId": 23,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3062679,
+          "name": "Josh Hart",
+          "proTeamId": 18,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066211,
+          "name": "Robert Williams III",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3133603,
+          "name": "Kelly Oubre Jr.",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4431736,
+          "name": "Toumani Camara",
+          "proTeamId": 22,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4702382,
+          "name": "Tristan da Silva",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Chet Mate",
+      "abbrev": "TON",
+      "roster": [
+        {
+          "id": 6442,
+          "name": "Kyrie Irving",
+          "proTeamId": 6,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4396993,
+          "name": "Tyrese Haliburton",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 4433255,
+          "name": "Chet Holmgren",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4869342,
+          "name": "Dyson Daniels",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066320,
+          "name": "Desmond Bane",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4066336,
+          "name": "Lauri Markkanen",
+          "proTeamId": 26,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3059318,
+          "name": "Joel Embiid",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395724,
+          "name": "Immanuel Quickley",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3934719,
+          "name": "OG Anunoby",
+          "proTeamId": 18,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4431680,
+          "name": "Onyeka Okongwu",
+          "proTeamId": 1,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4222252,
+          "name": "Isaiah Hartenstein",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 5093267,
+          "name": "Collin Murray-Boyles",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 3908845,
+          "name": "John Collins",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4698719,
+          "name": "Trevon Brazile",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "The Hulk",
+      "abbrev": "LIBE",
+      "roster": [
+        {
+          "id": 3032977,
+          "name": "Giannis Antetokounmpo",
+          "proTeamId": 14,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 1966,
+          "name": "LeBron James",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4594268,
+          "name": "Anthony Edwards",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 3936299,
+          "name": "Jamal Murray",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3032976,
+          "name": "Rudy Gobert",
+          "proTeamId": 16,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395712,
+          "name": "Andrew Nembhard",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3913176,
+          "name": "Brandon Ingram",
+          "proTeamId": 12,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4277847,
+          "name": "Wendell Carter Jr.",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 2991230,
+          "name": "Fred VanVleet",
+          "proTeamId": 10,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 2595516,
+          "name": "Norman Powell",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4592479,
+          "name": "Julian Champagnie",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3155526,
+          "name": "Dillon Brooks",
+          "proTeamId": 21,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5107173,
+          "name": "Danny Wolf",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4278078,
+          "name": "P.J. Washington",
+          "proTeamId": 6,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Rom Rom",
+      "abbrev": "Noah",
+      "roster": [
+        {
+          "id": 4431678,
+          "name": "Tyrese Maxey",
+          "proTeamId": 20,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432166,
+          "name": "Cade Cunningham",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4396971,
+          "name": "Naz Reid",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4433134,
+          "name": "Scottie Barnes",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3078576,
+          "name": "Derrick White",
+          "proTeamId": 2,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5061575,
+          "name": "Kon Knueppel",
+          "proTeamId": 30,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 3064514,
+          "name": "Julius Randle",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4395625,
+          "name": "RJ Barrett",
+          "proTeamId": 28,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
+        },
+        {
+          "id": 5142620,
+          "name": "Darius Acuff Jr.",
+          "proTeamId": 23,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4397189,
+          "name": "Jalen Smith",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5105623,
+          "name": "Kel'el Ware",
+          "proTeamId": 15,
+          "eligibleSlots": [
+            4,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4576087,
+          "name": "Peyton Watson",
+          "proTeamId": 5,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3138196,
+          "name": "Cameron Johnson",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 6,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3978,
+          "name": "DeMar DeRozan",
+          "proTeamId": 7,
+          "eligibleSlots": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        }
+      ]
+    }
+  ],
+  "matchups": [
+    {
+      "id": 1,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 8,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 1
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 1,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 8
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 2,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 3,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 4,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 5,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 6,
+      "matchupPeriodId": 1,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 7,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 8,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 9,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 10,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 11,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 12,
+      "matchupPeriodId": 2,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0,
+          "10": 0.0,
+          "11": 0.0,
+          "12": 0.0,
+          "13": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 13,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 14,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 15,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 16,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 17,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 18,
+      "matchupPeriodId": 3,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "16": 0.0,
+          "17": 0.0,
+          "18": 0.0,
+          "19": 0.0,
+          "20": 0.0,
+          "14": 0.0,
+          "15": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 19,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 20,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 21,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 2,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 2,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 22,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 23,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 24,
+      "matchupPeriodId": 4,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "21": 0.0,
+          "22": 0.0,
+          "23": 0.0,
+          "24": 0.0,
+          "25": 0.0,
+          "26": 0.0,
+          "27": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 25,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 26,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 27,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 28,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 29,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 30,
+      "matchupPeriodId": 5,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "32": 0.0,
+          "33": 0.0,
+          "34": 0.0,
+          "28": 0.0,
+          "29": 0.0,
+          "30": 0.0,
+          "31": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 31,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 32,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 33,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 34,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 35,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 36,
+      "matchupPeriodId": 6,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "35": 0.0,
+          "36": 0.0,
+          "37": 0.0,
+          "38": 0.0,
+          "39": 0.0,
+          "40": 0.0,
+          "41": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 37,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 38,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 1,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 8
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 8,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 1
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 39,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 40,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 41,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 42,
+      "matchupPeriodId": 7,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "48": 0.0,
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0,
+          "45": 0.0,
+          "46": 0.0,
+          "47": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 43,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 44,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 45,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 46,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 47,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 48,
+      "matchupPeriodId": 8,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 8,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 1
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "49": 0.0,
+          "50": 0.0,
+          "51": 0.0,
+          "52": 0.0,
+          "53": 0.0,
+          "54": 0.0,
+          "55": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 1,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 8
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 49,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 50,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 6
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 6,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 51,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 3
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 3,
+          "statBySlot": null,
+          "ties": 1,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 52,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 7,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 2
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 2,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 7
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 53,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 54,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 55,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 56,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 57,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 58,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 59,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 60,
+      "matchupPeriodId": 10,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 61,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 62,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 63,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 64,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 65,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 66,
+      "matchupPeriodId": 11,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 67,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 68,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 69,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 70,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 71,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 72,
+      "matchupPeriodId": 12,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 73,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 74,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 75,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 76,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 77,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 78,
+      "matchupPeriodId": 13,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 79,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 80,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 81,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 82,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 83,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 84,
+      "matchupPeriodId": 14,
+      "home": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 85,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 15,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 86,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 87,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 7,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 9,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 88,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 10,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 12,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 89,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 6,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    },
+    {
+      "id": 90,
+      "matchupPeriodId": 15,
+      "home": {
+        "teamId": 17,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 16,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": null,
+        "pointsByStat": null,
+        "cumulativeScore": null,
+        "tiebreak": 0.0
+      }
+    }
+  ],
+  "currentMatchup": {
+    "matchupPeriodId": 9,
+    "myTeamId": 14,
+    "opponentTeamId": 8,
+    "opponentName": "Croque Madame",
+    "matchup": {
+      "id": 54,
+      "matchupPeriodId": 9,
+      "home": {
+        "teamId": 8,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 4,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 5
+        },
+        "tiebreak": 0.0
+      },
+      "away": {
+        "teamId": 14,
+        "totalPoints": 0.0,
+        "pointsByScoringPeriod": {
+          "56": 0.0,
+          "57": 0.0
+        },
+        "pointsByStat": null,
+        "cumulativeScore": {
+          "losses": 5,
+          "statBySlot": null,
+          "ties": 0,
+          "wins": 4
+        },
+        "tiebreak": 0.0
+      }
+    },
+    "status": "FOUND"
+  },
+  "rosterSettings": {
+    "autoPilotTypeSupported": "NONE",
+    "isBenchUnlimited": true,
+    "isUsingUndroppableList": true,
+    "lineupLocktimeType": "INDIVIDUAL_GAME",
+    "lineupSlotCounts": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 1,
+      "12": 6,
+      "13": 2,
+      "14": 0
+    },
+    "lineupSlotStatLimits": {},
+    "moveLimit": -1,
+    "positionLimits": {
+      "0": 0,
+      "1": -1,
+      "2": -1,
+      "3": -1,
+      "4": -1,
+      "5": -1
+    },
+    "rosterLocktimeType": "FIRSTGAME_SCORINGPERIOD",
+    "universeIds": [
+      0
+    ]
+  },
+  "scoringSettings": {
+    "allowOutOfPositionScoring": false,
+    "homeTeamBonus": 0,
+    "matchupTieRule": "NONE",
+    "matchupTieRuleBy": 0,
+    "playerRankType": "ROTO",
+    "playoffHomeTeamBonus": 0,
+    "playoffMatchupTieRule": "NONE",
+    "playoffMatchupTieRuleBy": 0,
+    "scoringItems": [
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 20
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 6
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 0
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 1
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 17
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 2
+      },
+      {
+        "isReverseItem": true,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 11
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 3
+      },
+      {
+        "isReverseItem": false,
+        "leagueRanking": 0.0,
+        "leagueTotal": 0.0,
+        "points": 1.0,
+        "statId": 19
+      }
+    ],
+    "scoringType": "H2H_MOST_CATEGORIES"
+  },
+  "scheduleSettings": {
+    "consolationLadderDisabled": false,
+    "divisions": [
+      {
+        "id": 0,
+        "name": "Winter is Coming to TLV",
+        "size": 12
+      }
+    ],
+    "matchupPeriodCount": 15,
+    "matchupPeriodLength": 1,
+    "matchupPeriods": {
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "3": [
+        3
+      ],
+      "4": [
+        4
+      ],
+      "5": [
+        5
+      ],
+      "6": [
+        6
+      ],
+      "7": [
+        7
+      ],
+      "8": [
+        8
+      ],
+      "9": [
+        9
+      ],
+      "10": [
+        10
+      ],
+      "11": [
+        11
+      ],
+      "12": [
+        12
+      ],
+      "13": [
+        13
+      ],
+      "14": [
+        14
+      ],
+      "15": [
+        15
+      ],
+      "16": [
+        16,
+        17
+      ],
+      "17": [
+        18,
+        19
+      ],
+      "18": [
+        20,
+        21
+      ]
+    },
+    "periodTypeId": 2,
+    "playoffMatchupPeriodLength": 2,
+    "playoffReseed": false,
+    "playoffSeedingRule": "H2H_RECORD",
+    "playoffSeedingRuleBy": 0,
+    "playoffTeamCount": 8,
+    "proSeasonType": "REGULAR",
+    "variablePlayoffMatchupPeriodLength": false
+  }
+}
