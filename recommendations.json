@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:52:52.876450-05:00",
+  "generatedAt": "2026-12-15T10:37:38.972898-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2026-12-15",
@@ -704,7 +704,7 @@
         12,
         13
       ],
-      "percentOwned": 3.18,
+      "percentOwned": 3.78,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7449",
@@ -748,7 +748,7 @@
         12,
         13
       ],
-      "percentOwned": 1.52,
+      "percentOwned": 1.53,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7186",
@@ -793,7 +793,7 @@
         12,
         13
       ],
-      "percentOwned": 1.07,
+      "percentOwned": 1.11,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7172",
@@ -813,6 +813,51 @@
         },
         "seasonFGPct": 46.23,
         "seasonFTPct": 71.88
+      }
+    },
+    {
+      "name": "Mario Hezonja",
+      "id": 2995706,
+      "proTeamId": 5,
+      "mappedNBATeam": "CLE",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 0.76,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5018",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 6.8333,
+          "3PM": 0.9545,
+          "REB": 3.4091,
+          "AST": 1.1364,
+          "STL": 0.6061,
+          "BLK": 0.1818,
+          "TO": 0.8636,
+          "FGM": 2.3182,
+          "FGA": 5.4545,
+          "FTM": 1.2424,
+          "FTA": 1.5152
+        },
+        "seasonFGPct": 42.5,
+        "seasonFTPct": 82.0
       }
     },
     {
@@ -856,51 +901,6 @@
         },
         "seasonFGPct": 65.99,
         "seasonFTPct": 80.81
-      }
-    },
-    {
-      "name": "Mario Hezonja",
-      "id": 2995706,
-      "proTeamId": 5,
-      "mappedNBATeam": "CLE",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-20"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        2,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 0.73,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5018",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 6.8333,
-          "3PM": 0.9545,
-          "REB": 3.4091,
-          "AST": 1.1364,
-          "STL": 0.6061,
-          "BLK": 0.1818,
-          "TO": 0.8636,
-          "FGM": 2.3182,
-          "FGA": 5.4545,
-          "FTM": 1.2424,
-          "FTA": 1.5152
-        },
-        "seasonFGPct": 42.5,
-        "seasonFTPct": 82.0
       }
     },
     {
@@ -974,7 +974,7 @@
         12,
         13
       ],
-      "percentOwned": 0.27,
+      "percentOwned": 0.28,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7418",
@@ -1017,7 +1017,7 @@
         12,
         13
       ],
-      "percentOwned": 0.21,
+      "percentOwned": 0.22,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5488",
@@ -1194,7 +1194,7 @@
         12,
         13
       ],
-      "percentOwned": 0.05,
+      "percentOwned": 0.06,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1220,7 +1220,7 @@
         12,
         13
       ],
-      "percentOwned": 73.93,
+      "percentOwned": 73.96,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7164",
@@ -1264,7 +1264,7 @@
         12,
         13
       ],
-      "percentOwned": 57.08,
+      "percentOwned": 57.17,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3723",
@@ -1308,7 +1308,7 @@
         12,
         13
       ],
-      "percentOwned": 48.63,
+      "percentOwned": 48.5,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6936",
@@ -1352,7 +1352,7 @@
         12,
         13
       ],
-      "percentOwned": 46.57,
+      "percentOwned": 46.63,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6537",
@@ -1396,7 +1396,7 @@
         12,
         13
       ],
-      "percentOwned": 46.27,
+      "percentOwned": 46.23,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3004",
@@ -1442,7 +1442,7 @@
         12,
         13
       ],
-      "percentOwned": 40.63,
+      "percentOwned": 40.36,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6159",
@@ -1488,7 +1488,7 @@
         12,
         13
       ],
-      "percentOwned": 39.57,
+      "percentOwned": 39.59,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3957",
@@ -1532,7 +1532,7 @@
         12,
         13
       ],
-      "percentOwned": 35.64,
+      "percentOwned": 35.58,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1602,7 +1602,7 @@
         12,
         13
       ],
-      "percentOwned": 34.13,
+      "percentOwned": 34.16,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5053",
@@ -1648,7 +1648,7 @@
         12,
         13
       ],
-      "percentOwned": 33.93,
+      "percentOwned": 34.03,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6322",
@@ -1690,7 +1690,7 @@
         12,
         13
       ],
-      "percentOwned": 33.09,
+      "percentOwned": 33.15,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6559",
@@ -1732,7 +1732,7 @@
         12,
         13
       ],
-      "percentOwned": 32.97,
+      "percentOwned": 32.99,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1758,7 +1758,7 @@
         12,
         13
       ],
-      "percentOwned": 31.81,
+      "percentOwned": 31.83,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6949",
@@ -1800,7 +1800,7 @@
         12,
         13
       ],
-      "percentOwned": 30.35,
+      "percentOwned": 30.25,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "2846",
@@ -1845,7 +1845,7 @@
         12,
         13
       ],
-      "percentOwned": 30.1,
+      "percentOwned": 30.13,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5043",
@@ -1887,7 +1887,7 @@
         12,
         13
       ],
-      "percentOwned": 28.95,
+      "percentOwned": 29.0,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3404",
@@ -1933,7 +1933,7 @@
         12,
         13
       ],
-      "percentOwned": 27.07,
+      "percentOwned": 27.11,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6032",
@@ -1978,7 +1978,7 @@
         12,
         13
       ],
-      "percentOwned": 25.87,
+      "percentOwned": 25.86,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6193",
@@ -2022,7 +2022,7 @@
         12,
         13
       ],
-      "percentOwned": 24.6,
+      "percentOwned": 24.64,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7152",
@@ -2067,7 +2067,7 @@
         12,
         13
       ],
-      "percentOwned": 19.93,
+      "percentOwned": 19.94,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3487",
@@ -2111,7 +2111,7 @@
         12,
         13
       ],
-      "percentOwned": 19.6,
+      "percentOwned": 19.8,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6274",
@@ -2155,7 +2155,7 @@
         12,
         13
       ],
-      "percentOwned": 17.01,
+      "percentOwned": 17.03,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -2199,7 +2199,7 @@
         12,
         13
       ],
-      "percentOwned": 15.75,
+      "percentOwned": 15.68,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5342",
@@ -2243,7 +2243,7 @@
         12,
         13
       ],
-      "percentOwned": 14.96,
+      "percentOwned": 14.93,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -2286,7 +2286,7 @@
         12,
         13
       ],
-      "percentOwned": 14.5,
+      "percentOwned": 14.57,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7397",
@@ -2328,7 +2328,7 @@
         12,
         13
       ],
-      "percentOwned": 13.36,
+      "percentOwned": 13.23,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6165",
