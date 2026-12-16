@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:00:26.017141-05:00",
+  "generatedAt": "2026-12-16T10:57:52.961987-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2026-12-16",
@@ -655,7 +655,7 @@
         12,
         13
       ],
-      "percentOwned": 73.49,
+      "percentOwned": 73.46,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7164",
@@ -743,7 +743,7 @@
         12,
         13
       ],
-      "percentOwned": 47.86,
+      "percentOwned": 47.81,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6936",
@@ -787,7 +787,7 @@
         12,
         13
       ],
-      "percentOwned": 46.81,
+      "percentOwned": 46.93,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6537",
@@ -833,7 +833,7 @@
         12,
         13
       ],
-      "percentOwned": 39.28,
+      "percentOwned": 39.26,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3957",
@@ -879,7 +879,7 @@
         12,
         13
       ],
-      "percentOwned": 39.08,
+      "percentOwned": 38.96,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6159",
@@ -899,6 +899,52 @@
         },
         "seasonFGPct": 45.44,
         "seasonFTPct": 84.42
+      }
+    },
+    {
+      "name": "Peyton Watson",
+      "id": 4576087,
+      "proTeamId": 5,
+      "mappedNBATeam": "CLE",
+      "scheduledGames": 3,
+      "scheduledDates": [
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-20"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 37.17,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6531",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 15.2121,
+          "3PM": 1.4242,
+          "REB": 4.9697,
+          "AST": 2.5455,
+          "STL": 0.9242,
+          "BLK": 1.1061,
+          "TO": 1.9545,
+          "FGM": 5.6212,
+          "FGA": 11.6061,
+          "FTM": 2.5455,
+          "FTA": 3.6061
+        },
+        "seasonFGPct": 48.43,
+        "seasonFTPct": 70.59
       }
     },
     {
@@ -923,7 +969,7 @@
         12,
         13
       ],
-      "percentOwned": 35.01,
+      "percentOwned": 34.96,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -951,7 +997,7 @@
         12,
         13
       ],
-      "percentOwned": 34.68,
+      "percentOwned": 34.67,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6518",
@@ -997,7 +1043,7 @@
         12,
         13
       ],
-      "percentOwned": 34.16,
+      "percentOwned": 34.27,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6322",
@@ -1039,7 +1085,7 @@
         12,
         13
       ],
-      "percentOwned": 33.95,
+      "percentOwned": 33.96,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5053",
@@ -1081,7 +1127,7 @@
         12,
         13
       ],
-      "percentOwned": 32.91,
+      "percentOwned": 32.94,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1105,7 +1151,7 @@
         12,
         13
       ],
-      "percentOwned": 32.89,
+      "percentOwned": 32.83,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6559",
@@ -1149,7 +1195,7 @@
         12,
         13
       ],
-      "percentOwned": 31.81,
+      "percentOwned": 31.89,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6949",
@@ -1194,7 +1240,7 @@
         12,
         13
       ],
-      "percentOwned": 30.11,
+      "percentOwned": 30.13,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5043",
@@ -1236,7 +1282,7 @@
         12,
         13
       ],
-      "percentOwned": 29.91,
+      "percentOwned": 29.86,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "2846",
@@ -1324,7 +1370,7 @@
         12,
         13
       ],
-      "percentOwned": 27.25,
+      "percentOwned": 27.34,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6032",
@@ -1369,7 +1415,7 @@
         12,
         13
       ],
-      "percentOwned": 25.33,
+      "percentOwned": 25.21,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6193",
@@ -1413,7 +1459,7 @@
         12,
         13
       ],
-      "percentOwned": 24.61,
+      "percentOwned": 24.65,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7152",
@@ -1457,7 +1503,7 @@
         12,
         13
       ],
-      "percentOwned": 20.89,
+      "percentOwned": 21.29,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6274",
@@ -1546,7 +1592,7 @@
         12,
         13
       ],
-      "percentOwned": 16.92,
+      "percentOwned": 16.91,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -1590,7 +1636,7 @@
         12,
         13
       ],
-      "percentOwned": 15.32,
+      "percentOwned": 15.25,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5342",
@@ -1633,7 +1679,7 @@
         12,
         13
       ],
-      "percentOwned": 14.85,
+      "percentOwned": 14.97,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7397",
@@ -1677,7 +1723,7 @@
         12,
         13
       ],
-      "percentOwned": 14.76,
+      "percentOwned": 14.74,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -1719,7 +1765,7 @@
         12,
         13
       ],
-      "percentOwned": 12.69,
+      "percentOwned": 12.65,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6165",
@@ -1763,7 +1809,7 @@
         12,
         13
       ],
-      "percentOwned": 11.76,
+      "percentOwned": 11.77,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6975",
@@ -1805,7 +1851,7 @@
         12,
         13
       ],
-      "percentOwned": 11.34,
+      "percentOwned": 11.43,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6079",
@@ -1851,7 +1897,7 @@
         12,
         13
       ],
-      "percentOwned": 10.36,
+      "percentOwned": 10.34,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5473",
@@ -1896,7 +1942,7 @@
         12,
         13
       ],
-      "percentOwned": 9.74,
+      "percentOwned": 9.72,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6163",
@@ -1942,7 +1988,7 @@
         12,
         13
       ],
-      "percentOwned": 9.6,
+      "percentOwned": 9.53,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6743",
@@ -2075,7 +2121,7 @@
         12,
         13
       ],
-      "percentOwned": 9.11,
+      "percentOwned": 9.1,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5042",
@@ -2119,7 +2165,7 @@
         12,
         13
       ],
-      "percentOwned": 9.05,
+      "percentOwned": 9.06,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5458",
@@ -2161,7 +2207,7 @@
         12,
         13
       ],
-      "percentOwned": 7.53,
+      "percentOwned": 7.51,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6954",
@@ -2184,10 +2230,10 @@
       }
     },
     {
-      "name": "Ja'Kobe Walter",
-      "id": 4684272,
-      "proTeamId": 28,
-      "mappedNBATeam": "TOR",
+      "name": "Meleek Thomas",
+      "id": 5041951,
+      "proTeamId": 5,
+      "mappedNBATeam": "CLE",
       "scheduledGames": 3,
       "scheduledDates": [
         "2026-12-16",
@@ -2204,26 +2250,26 @@
         12,
         13
       ],
-      "percentOwned": 7.37,
+      "percentOwned": 7.44,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6952",
-        "projectionGames": 71.0,
+        "bmPlayerId": "7401",
+        "projectionGames": 46.0,
         "perGame": {
-          "PTS": 11.338,
-          "3PM": 2.3944,
-          "REB": 3.169,
-          "AST": 1.5915,
-          "STL": 1.1408,
-          "BLK": 0.2535,
-          "TO": 0.6056,
-          "FGM": 3.7042,
-          "FGA": 8.5211,
-          "FTM": 1.5352,
-          "FTA": 1.9577
+          "PTS": 6.6522,
+          "3PM": 0.9565,
+          "REB": 1.913,
+          "AST": 1.3043,
+          "STL": 0.5435,
+          "BLK": 0.1087,
+          "TO": 0.9348,
+          "FGM": 2.4783,
+          "FGA": 6.0652,
+          "FTM": 0.7391,
+          "FTA": 0.913
         },
-        "seasonFGPct": 43.47,
-        "seasonFTPct": 78.42
+        "seasonFGPct": 40.86,
+        "seasonFTPct": 80.95
       }
     },
     {
@@ -2248,7 +2294,7 @@
         12,
         13
       ],
-      "percentOwned": 7.27,
+      "percentOwned": 7.34,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5687",
@@ -2271,52 +2317,10 @@
       }
     },
     {
-      "name": "T.J. McConnell",
-      "id": 2530530,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 3,
-      "scheduledDates": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-20"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 7.15,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5098",
-        "projectionGames": 67.0,
-        "perGame": {
-          "PTS": 8.194,
-          "3PM": 0.209,
-          "REB": 2.0746,
-          "AST": 4.8209,
-          "STL": 0.8507,
-          "BLK": 0.209,
-          "TO": 1.0896,
-          "FGM": 3.6866,
-          "FGA": 6.9403,
-          "FTM": 0.6119,
-          "FTA": 0.7612
-        },
-        "seasonFGPct": 53.12,
-        "seasonFTPct": 80.39
-      }
-    },
-    {
-      "name": "Deandre Ayton",
-      "id": 4278129,
-      "proTeamId": 27,
-      "mappedNBATeam": "WAS",
+      "name": "Ja'Kobe Walter",
+      "id": 4684272,
+      "proTeamId": 28,
+      "mappedNBATeam": "TOR",
       "scheduledGames": 3,
       "scheduledDates": [
         "2026-12-16",
@@ -2325,33 +2329,34 @@
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
-        4,
-        9,
-        10,
+        1,
+        5,
+        7,
+        8,
         11,
         12,
         13
       ],
-      "percentOwned": 7.12,
+      "percentOwned": 7.33,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "5716",
-        "projectionGames": 70.0,
+        "bmPlayerId": "6952",
+        "projectionGames": 71.0,
         "perGame": {
-          "PTS": 7.8,
-          "3PM": 0.0,
-          "REB": 5.6571,
-          "AST": 0.6429,
-          "STL": 0.3714,
-          "BLK": 0.7286,
-          "TO": 0.7714,
-          "FGM": 3.5429,
-          "FGA": 5.6143,
-          "FTM": 0.7143,
-          "FTA": 1.0714
+          "PTS": 11.338,
+          "3PM": 2.3944,
+          "REB": 3.169,
+          "AST": 1.5915,
+          "STL": 1.1408,
+          "BLK": 0.2535,
+          "TO": 0.6056,
+          "FGM": 3.7042,
+          "FGA": 8.5211,
+          "FTM": 1.5352,
+          "FTA": 1.9577
         },
-        "seasonFGPct": 63.1,
-        "seasonFTPct": 66.67
+        "seasonFGPct": 43.47,
+        "seasonFTPct": 78.42
       }
     }
   ],
@@ -2419,6 +2424,24 @@
         "TO": 1.01,
         "FG%": -0.51,
         "FT%": -0.07
+      }
+    },
+    {
+      "add": "Peyton Watson",
+      "drop": "Robert Williams III",
+      "availability": "FREEAGENT",
+      "addGames": 3,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": 31.36,
+        "3PM": 4.05,
+        "REB": -0.09,
+        "AST": 5.79,
+        "STL": 1.54,
+        "BLK": 0.4,
+        "TO": 4.17,
+        "FG%": -0.53,
+        "FT%": -0.39
       }
     },
     {
@@ -2656,6 +2679,24 @@
       }
     },
     {
+      "add": "Peyton Watson",
+      "drop": "Josh Hart",
+      "availability": "FREEAGENT",
+      "addGames": 3,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": 24.78,
+        "3PM": 1.82,
+        "REB": -0.42,
+        "AST": -1.15,
+        "STL": 0.56,
+        "BLK": 2.96,
+        "TO": 2.65,
+        "FG%": 0.01,
+        "FT%": -0.49
+      }
+    },
+    {
       "add": "Gui Santos",
       "drop": "Robert Williams III",
       "availability": "FREEAGENT",
@@ -2872,24 +2913,6 @@
       }
     },
     {
-      "add": "Zaccharie Risacher",
-      "drop": "Robert Williams III",
-      "availability": "FREEAGENT",
-      "addGames": 3,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": 21.34,
-        "3PM": 5.04,
-        "REB": 1.07,
-        "AST": 2.57,
-        "STL": 2.11,
-        "BLK": -0.82,
-        "TO": 0.96,
-        "FG%": -0.64,
-        "FT%": -0.05
-      }
-    },
-    {
       "add": "Malik Monk",
       "drop": "Robert Williams III",
       "availability": "FREEAGENT",
@@ -2908,6 +2931,24 @@
       }
     },
     {
+      "add": "Peyton Watson",
+      "drop": "Toumani Camara",
+      "availability": "FREEAGENT",
+      "addGames": 3,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": 21.27,
+        "3PM": -0.74,
+        "REB": 4.66,
+        "AST": 3.08,
+        "STL": -0.05,
+        "BLK": 2.47,
+        "TO": 3.18,
+        "FG%": 0.26,
+        "FT%": -0.59
+      }
+    },
+    {
       "add": "Tre Jones",
       "drop": "Robert Williams III",
       "availability": "FREEAGENT",
@@ -2923,24 +2964,6 @@
         "TO": 1.95,
         "FG%": -0.1,
         "FT%": 0.64
-      }
-    },
-    {
-      "add": "Obi Toppin",
-      "drop": "Robert Williams III",
-      "availability": "FREEAGENT",
-      "addGames": 3,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": 21.05,
-        "3PM": 4.21,
-        "REB": -1.52,
-        "AST": 3.36,
-        "STL": 0.63,
-        "BLK": -2.08,
-        "TO": 1.52,
-        "FG%": -0.2,
-        "FT%": 0.42
       }
     },
     {
@@ -3247,24 +3270,6 @@
         "TO": 2.31,
         "FG%": 0.2,
         "FT%": -0.13
-      }
-    },
-    {
-      "add": "Kyle Kuzma",
-      "drop": "Josh Hart",
-      "availability": "FREEAGENT",
-      "addGames": 3,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": 17.82,
-        "3PM": 1.69,
-        "REB": -0.11,
-        "AST": -1.2,
-        "STL": -0.2,
-        "BLK": 0.67,
-        "TO": 2.18,
-        "FG%": -0.1,
-        "FT%": -0.32
       }
     }
   ],

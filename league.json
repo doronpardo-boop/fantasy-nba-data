@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2026-12-16T10:00:25.365916+00:00",
+  "collectedAt": "2026-12-16T15:57:51.597088+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
@@ -70,7 +70,7 @@
             13
           ],
           "lineupSlotId": 5,
-          "injuryStatus": "ACTIVE"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4433627,
@@ -386,7 +386,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -474,7 +474,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -531,14 +531,15 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 5041951,
-          "name": "Meleek Thomas",
-          "proTeamId": 5,
+          "id": 5211175,
+          "name": "Zaccharie Risacher",
+          "proTeamId": 6,
           "eligibleSlots": [
-            1,
-            5,
+            2,
+            6,
             7,
             8,
+            10,
             11,
             12,
             13
@@ -548,7 +549,7 @@
         }
       ],
       "transactionCounter": {
-        "acquisitions": 27,
+        "acquisitions": 28,
         "matchupAcquisitionTotals": {
           "1": 1,
           "2": 2,
@@ -558,7 +559,7 @@
           "6": 4,
           "7": 4,
           "8": 3,
-          "9": 1
+          "9": 2
         }
       }
     },
@@ -723,7 +724,7 @@
             13
           ],
           "lineupSlotId": 5,
-          "injuryStatus": "OUT"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4395651,
@@ -2928,7 +2929,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2947,7 +2948,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2964,7 +2965,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "DAY_TO_DAY"
         },
         {
@@ -3019,7 +3020,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -3052,7 +3053,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -3067,26 +3068,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
-        },
-        {
-          "id": 4576087,
-          "name": "Peyton Watson",
-          "proTeamId": 5,
-          "eligibleSlots": [
-            2,
-            3,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -3126,10 +3108,27 @@
           ],
           "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4278355,
+          "name": "Obi Toppin",
+          "proTeamId": 11,
+          "eligibleSlots": [
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 27,
+        "acquisitions": 28,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -3138,7 +3137,8 @@
           "5": 4,
           "6": 4,
           "7": 1,
-          "8": 3
+          "8": 3,
+          "9": 1
         }
       }
     }
