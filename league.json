@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2026-12-15T15:43:46.579123+00:00",
+  "collectedAt": "2026-12-16T01:09:44.407302+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
@@ -31,7 +31,7 @@
     ],
     "standingsUpdateDate": 1797324156417,
     "teamsJoined": 12,
-    "transactionScoringPeriod": 57,
+    "transactionScoringPeriod": 58,
     "waiverLastExecutionDate": 1792136292910,
     "waiverProcessStatus": {}
   },
@@ -123,7 +123,7 @@
             13
           ],
           "lineupSlotId": 13,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 4397424,
@@ -584,7 +584,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 3136195,
@@ -706,7 +706,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "OUT"
         },
         {
           "id": 5037871,
@@ -723,7 +723,7 @@
             13
           ],
           "lineupSlotId": 5,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "OUT"
         },
         {
           "id": 4395651,
@@ -777,7 +777,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4432181,
@@ -968,7 +968,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "OUT"
         },
         {
           "id": 4066261,
@@ -1645,7 +1645,7 @@
             13
           ],
           "lineupSlotId": 4,
-          "injuryStatus": "ACTIVE"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4395630,
@@ -1903,7 +1903,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1996,23 +1996,6 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4683689,
-          "name": "Jordan Walsh",
-          "proTeamId": 2,
-          "eligibleSlots": [
-            2,
-            6,
-            7,
-            8,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
-        },
-        {
           "id": 6430,
           "name": "Jimmy Butler III",
           "proTeamId": 9,
@@ -2064,10 +2047,25 @@
           ],
           "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5107968,
+          "name": "Ja'Kobi Gillespie",
+          "proTeamId": 24,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 28,
+        "acquisitions": 29,
         "matchupAcquisitionTotals": {
           "1": 3,
           "2": 4,
@@ -2076,7 +2074,8 @@
           "5": 4,
           "6": 2,
           "7": 4,
-          "8": 4
+          "8": 4,
+          "9": 1
         }
       }
     },
@@ -2365,7 +2364,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "DAY_TO_DAY"
         },
         {
@@ -2417,7 +2416,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2436,7 +2435,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2506,7 +2505,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2521,7 +2520,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2765,7 +2764,7 @@
             13
           ],
           "lineupSlotId": 13,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 2595516,
@@ -2966,7 +2965,7 @@
             13
           ],
           "lineupSlotId": 5,
-          "injuryStatus": "ACTIVE"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 5061575,
@@ -3021,7 +3020,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 5142620,
