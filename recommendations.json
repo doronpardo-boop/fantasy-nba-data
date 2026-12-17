@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:14:47.926985-05:00",
+  "generatedAt": "2026-12-17T06:40:12.480294-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2026-12-17",
@@ -575,23 +575,24 @@
       }
     },
     {
-      "name": "Tristan da Silva",
-      "id": 4702382,
-      "proTeamId": 19,
-      "mappedNBATeam": "ORL",
-      "scheduledGames": 2,
+      "name": "Luguentz Dort",
+      "id": 4397020,
+      "proTeamId": 1,
+      "mappedNBATeam": "ATL",
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-18",
-        "2026-12-19"
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
+        1,
         2,
-        3,
+        5,
         6,
         7,
         8,
-        9,
         10,
         11,
         12,
@@ -599,25 +600,7 @@
       ],
       "percentOwned": null,
       "availability": null,
-      "projection": {
-        "bmPlayerId": "6964",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 12.6761,
-          "3PM": 2.3099,
-          "REB": 3.8592,
-          "AST": 1.831,
-          "STL": 0.8873,
-          "BLK": 0.3944,
-          "TO": 0.9014,
-          "FGM": 4.2676,
-          "FGA": 9.7042,
-          "FTM": 1.831,
-          "FTA": 2.1408
-        },
-        "seasonFGPct": 43.98,
-        "seasonFTPct": 85.53
-      }
+      "projection": null
     }
   ],
   "freeAgentWatchlistBySchedule": [
@@ -643,7 +626,7 @@
         12,
         13
       ],
-      "percentOwned": 56.86,
+      "percentOwned": 56.84,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3723",
@@ -666,34 +649,6 @@
       }
     },
     {
-      "name": "Luguentz Dort",
-      "id": 4397020,
-      "proTeamId": 1,
-      "mappedNBATeam": "ATL",
-      "scheduledGames": 3,
-      "scheduledDates": [
-        "2026-12-17",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 3.17,
-      "availability": "FREEAGENT",
-      "projection": null
-    },
-    {
       "name": "Jock Landale",
       "id": 3146557,
       "proTeamId": 1,
@@ -713,7 +668,7 @@
         12,
         13
       ],
-      "percentOwned": 0.45,
+      "percentOwned": 0.47,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5728",
@@ -757,7 +712,7 @@
         12,
         13
       ],
-      "percentOwned": 0.33,
+      "percentOwned": 0.35,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7434",
@@ -1021,7 +976,7 @@
         12,
         13
       ],
-      "percentOwned": 60.11,
+      "percentOwned": 60.1,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6280",
@@ -1064,7 +1019,7 @@
         12,
         13
       ],
-      "percentOwned": 47.55,
+      "percentOwned": 47.51,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6936",
@@ -1107,7 +1062,7 @@
         12,
         13
       ],
-      "percentOwned": 47.06,
+      "percentOwned": 47.03,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6537",
@@ -1150,7 +1105,7 @@
         12,
         13
       ],
-      "percentOwned": 45.22,
+      "percentOwned": 45.18,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3004",
@@ -1195,7 +1150,7 @@
         12,
         13
       ],
-      "percentOwned": 42.5,
+      "percentOwned": 42.41,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3367",
@@ -1240,7 +1195,7 @@
         12,
         13
       ],
-      "percentOwned": 38.97,
+      "percentOwned": 38.93,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3957",
@@ -1283,7 +1238,7 @@
         12,
         13
       ],
-      "percentOwned": 38.26,
+      "percentOwned": 38.17,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3920",
@@ -1328,7 +1283,7 @@
         12,
         13
       ],
-      "percentOwned": 38.23,
+      "percentOwned": 38.16,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6159",
@@ -1373,7 +1328,7 @@
         12,
         13
       ],
-      "percentOwned": 35.66,
+      "percentOwned": 35.45,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6531",
@@ -1416,7 +1371,7 @@
         12,
         13
       ],
-      "percentOwned": 34.77,
+      "percentOwned": 34.76,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1488,7 +1443,7 @@
         12,
         13
       ],
-      "percentOwned": 34.04,
+      "percentOwned": 33.98,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6322",
@@ -1529,7 +1484,7 @@
         12,
         13
       ],
-      "percentOwned": 33.78,
+      "percentOwned": 33.76,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5053",
@@ -1570,7 +1525,7 @@
         12,
         13
       ],
-      "percentOwned": 32.8,
+      "percentOwned": 32.76,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1593,7 +1548,7 @@
         12,
         13
       ],
-      "percentOwned": 32.62,
+      "percentOwned": 32.58,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6559",
@@ -1636,7 +1591,7 @@
         12,
         13
       ],
-      "percentOwned": 31.85,
+      "percentOwned": 31.82,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6949",
@@ -1680,7 +1635,7 @@
         12,
         13
       ],
-      "percentOwned": 30.13,
+      "percentOwned": 30.12,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5043",
@@ -1721,7 +1676,7 @@
         12,
         13
       ],
-      "percentOwned": 29.26,
+      "percentOwned": 29.13,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "2846",
@@ -1762,7 +1717,7 @@
         12,
         13
       ],
-      "percentOwned": 28.81,
+      "percentOwned": 28.8,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3404",
@@ -1807,7 +1762,7 @@
         12,
         13
       ],
-      "percentOwned": 27.11,
+      "percentOwned": 27.21,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6032",
@@ -1850,7 +1805,7 @@
         12,
         13
       ],
-      "percentOwned": 24.64,
+      "percentOwned": 24.63,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7152",
@@ -1894,7 +1849,7 @@
         12,
         13
       ],
-      "percentOwned": 24.55,
+      "percentOwned": 24.49,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6193",
@@ -1937,7 +1892,7 @@
         12,
         13
       ],
-      "percentOwned": 22.24,
+      "percentOwned": 22.19,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6274",
@@ -1981,7 +1936,7 @@
         12,
         13
       ],
-      "percentOwned": 19.73,
+      "percentOwned": 19.71,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3487",
@@ -2024,7 +1979,7 @@
         12,
         13
       ],
-      "percentOwned": 16.81,
+      "percentOwned": 16.8,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -2066,7 +2021,7 @@
         12,
         13
       ],
-      "percentOwned": 15.38,
+      "percentOwned": 15.44,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7397",
@@ -2109,7 +2064,7 @@
         12,
         13
       ],
-      "percentOwned": 14.94,
+      "percentOwned": 14.99,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5342",
@@ -2152,7 +2107,7 @@
         12,
         13
       ],
-      "percentOwned": 14.76,
+      "percentOwned": 14.69,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5936",
@@ -2195,7 +2150,7 @@
         12,
         13
       ],
-      "percentOwned": 14.35,
+      "percentOwned": 14.26,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -2236,7 +2191,7 @@
         12,
         13
       ],
-      "percentOwned": 12.5,
+      "percentOwned": 12.51,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6165",
@@ -2256,6 +2211,51 @@
         },
         "seasonFGPct": 54.76,
         "seasonFTPct": 84.62
+      }
+    },
+    {
+      "name": "Tristan da Silva",
+      "id": 4702382,
+      "proTeamId": 19,
+      "mappedNBATeam": "ORL",
+      "scheduledGames": 2,
+      "scheduledDates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 12.46,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6964",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 12.6761,
+          "3PM": 2.3099,
+          "REB": 3.8592,
+          "AST": 1.831,
+          "STL": 0.8873,
+          "BLK": 0.3944,
+          "TO": 0.9014,
+          "FGM": 4.2676,
+          "FGA": 9.7042,
+          "FTM": 1.831,
+          "FTA": 2.1408
+        },
+        "seasonFGPct": 43.98,
+        "seasonFTPct": 85.53
       }
     },
     {
@@ -2303,15 +2303,15 @@
     }
   ],
   "rosterProjectedNineCategoriesIfAllGamesCount": {
-    "PTS": 354.89,
-    "3PM": 36.22,
-    "REB": 128.84,
-    "AST": 68.71,
-    "STL": 19.88,
-    "BLK": 13.56,
-    "TO": 37.84,
-    "FG%": 50.18,
-    "FT%": 77.9
+    "PTS": 329.54,
+    "3PM": 31.6,
+    "REB": 121.12,
+    "AST": 65.05,
+    "STL": 18.11,
+    "BLK": 12.77,
+    "TO": 36.04,
+    "FG%": 50.69,
+    "FT%": 77.46
   },
   "addDropComparisons": [
     {
@@ -2326,10 +2326,10 @@
         "REB": 6.13,
         "AST": 1.14,
         "STL": 0.31,
-        "BLK": 1.36,
+        "BLK": 1.37,
         "TO": 0.71,
         "FG%": 0.33,
-        "FT%": -0.75
+        "FT%": -0.78
       }
     },
     {
@@ -2339,15 +2339,15 @@
       "addGames": 3,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 7.78,
+        "PTS": 7.77,
         "3PM": -1.06,
         "REB": 8.22,
         "AST": -2.39,
         "STL": 0.2,
         "BLK": 1.29,
         "TO": -0.67,
-        "FG%": 0.7,
-        "FT%": -1.27
+        "FG%": 0.75,
+        "FT%": -1.34
       }
     },
     {
@@ -2361,10 +2361,10 @@
         "3PM": 2.3,
         "REB": -0.39,
         "AST": -1.47,
-        "STL": 0.4,
+        "STL": 0.39,
         "BLK": 0.5,
-        "TO": 0.05,
-        "FG%": -0.31,
+        "TO": 0.04,
+        "FG%": -0.34,
         "FT%": 0.07
       }
     },
@@ -2377,13 +2377,13 @@
       "nineCategoryDelta": {
         "PTS": 1.14,
         "3PM": -0.37,
-        "REB": -0.53,
-        "AST": -2.1,
-        "STL": -0.1,
+        "REB": -0.52,
+        "AST": -2.11,
+        "STL": -0.11,
         "BLK": 1.11,
         "TO": 0.11,
         "FG%": 0.03,
-        "FT%": -0.17
+        "FT%": -0.18
       }
     },
     {
@@ -2400,8 +2400,8 @@
         "STL": -0.39,
         "BLK": -0.18,
         "TO": -0.46,
-        "FG%": -0.19,
-        "FT%": 0.13
+        "FG%": -0.21,
+        "FT%": 0.14
       }
     },
     {
@@ -2411,15 +2411,15 @@
       "addGames": 3,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": -5.72,
+        "PTS": -5.73,
         "3PM": -0.19,
         "REB": 1.7,
         "AST": -5.0,
         "STL": 0.29,
         "BLK": 0.42,
         "TO": -1.33,
-        "FG%": 0.06,
-        "FT%": -0.47
+        "FG%": 0.07,
+        "FT%": -0.51
       }
     },
     {
@@ -2431,13 +2431,13 @@
       "nineCategoryDelta": {
         "PTS": -8.55,
         "3PM": -2.86,
-        "REB": 1.56,
-        "AST": -5.63,
-        "STL": -0.21,
+        "REB": 1.57,
+        "AST": -5.64,
+        "STL": -0.22,
         "BLK": 1.03,
         "TO": -1.27,
-        "FG%": 0.41,
-        "FT%": -0.7
+        "FG%": 0.46,
+        "FT%": -0.74
       }
     },
     {
@@ -2454,8 +2454,8 @@
         "STL": -0.5,
         "BLK": -0.25,
         "TO": -1.84,
-        "FG%": 0.18,
-        "FT%": -0.4
+        "FG%": 0.21,
+        "FT%": -0.43
       }
     },
     {
@@ -2469,11 +2469,11 @@
         "3PM": 3.59,
         "REB": 1.15,
         "AST": 2.26,
-        "STL": 0.7,
+        "STL": 0.69,
         "BLK": 0.44,
         "TO": 3.13,
-        "FG%": -0.75,
-        "FT%": 0.07
+        "FG%": -0.86,
+        "FT%": 0.09
       }
     },
     {
@@ -2483,15 +2483,15 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 24.12,
+        "PTS": 24.11,
         "3PM": 3.71,
-        "REB": 1.07,
+        "REB": 1.08,
         "AST": 7.98,
-        "STL": 1.7,
+        "STL": 1.69,
         "BLK": 0.62,
         "TO": 4.34,
-        "FG%": -0.25,
-        "FT%": 0.38
+        "FG%": -0.31,
+        "FT%": 0.42
       }
     },
     {
@@ -2504,12 +2504,12 @@
         "PTS": 22.64,
         "3PM": 2.48,
         "REB": 3.87,
-        "AST": 1.22,
-        "STL": -0.03,
+        "AST": 1.21,
+        "STL": -0.04,
         "BLK": 0.43,
         "TO": 0.75,
-        "FG%": -0.06,
-        "FT%": 0.11
+        "FG%": -0.1,
+        "FT%": 0.15
       }
     },
     {
@@ -2521,13 +2521,13 @@
       "nineCategoryDelta": {
         "PTS": 22.6,
         "3PM": 5.44,
-        "REB": -0.43,
+        "REB": -0.42,
         "AST": 2.46,
-        "STL": 0.9,
+        "STL": 0.89,
         "BLK": 0.7,
-        "TO": 1.37,
-        "FG%": -0.7,
-        "FT%": 0.45
+        "TO": 1.36,
+        "FG%": -0.79,
+        "FT%": 0.49
       }
     },
     {
@@ -2538,14 +2538,14 @@
       "dropGames": 1,
       "nineCategoryDelta": {
         "PTS": 20.33,
-        "3PM": 3.16,
+        "3PM": 3.17,
         "REB": 4.22,
         "AST": -1.8,
         "STL": 0.22,
         "BLK": 0.58,
         "TO": 0.2,
-        "FG%": -0.03,
-        "FT%": -0.2
+        "FG%": -0.07,
+        "FT%": -0.21
       }
     },
     {
@@ -2560,9 +2560,9 @@
         "REB": 2.27,
         "AST": 0.7,
         "STL": 0.74,
-        "BLK": 2.03,
-        "TO": 2.31,
-        "FG%": -0.04,
+        "BLK": 2.04,
+        "TO": 2.3,
+        "FG%": -0.07,
         "FT%": -0.51
       }
     },
@@ -2577,11 +2577,11 @@
         "3PM": 1.68,
         "REB": -0.78,
         "AST": 3.12,
-        "STL": 1.44,
+        "STL": 1.43,
         "BLK": 0.74,
         "TO": 1.94,
-        "FG%": -0.3,
-        "FT%": 0.24
+        "FG%": -0.35,
+        "FT%": 0.28
       }
     },
     {
@@ -2595,11 +2595,11 @@
         "3PM": 2.89,
         "REB": -2.03,
         "AST": -0.33,
-        "STL": 0.11,
-        "BLK": 1.09,
+        "STL": 0.1,
+        "BLK": 1.1,
         "TO": 1.94,
-        "FG%": -0.29,
-        "FT%": 0.37
+        "FG%": -0.34,
+        "FT%": 0.42
       }
     },
     {
@@ -2616,8 +2616,8 @@
         "STL": 0.59,
         "BLK": 0.37,
         "TO": 1.75,
-        "FG%": -0.43,
-        "FT%": -0.44
+        "FG%": -0.5,
+        "FT%": -0.45
       }
     },
     {
@@ -2630,12 +2630,12 @@
         "PTS": 17.36,
         "3PM": 3.7,
         "REB": 0.69,
-        "AST": 7.72,
-        "STL": 2.72,
+        "AST": 7.71,
+        "STL": 2.71,
         "BLK": 1.29,
         "TO": 4.25,
-        "FG%": -0.5,
-        "FT%": 0.36
+        "FG%": -0.57,
+        "FT%": 0.39
       }
     },
     {
@@ -2651,9 +2651,9 @@
         "AST": 0.15,
         "STL": 1.12,
         "BLK": 1.39,
-        "TO": 1.0,
-        "FG%": -0.29,
-        "FT%": 0.27
+        "TO": 0.99,
+        "FG%": -0.35,
+        "FT%": 0.3
       }
     },
     {
@@ -2665,13 +2665,13 @@
       "nineCategoryDelta": {
         "PTS": 17.25,
         "3PM": 5.06,
-        "REB": 2.47,
-        "AST": 1.9,
+        "REB": 2.48,
+        "AST": 1.89,
         "STL": -0.07,
         "BLK": 0.14,
         "TO": 0.61,
-        "FG%": -0.22,
-        "FT%": 0.27
+        "FG%": -0.26,
+        "FT%": 0.28
       }
     },
     {
@@ -2688,8 +2688,8 @@
         "STL": 0.35,
         "BLK": 0.0,
         "TO": 1.12,
-        "FG%": -0.01,
-        "FT%": 0.58
+        "FG%": -0.03,
+        "FT%": 0.62
       }
     },
     {
@@ -2706,8 +2706,8 @@
         "STL": 0.33,
         "BLK": 0.41,
         "TO": 2.51,
-        "FG%": -0.69,
-        "FT%": 0.23
+        "FG%": -0.77,
+        "FT%": 0.26
       }
     },
     {
@@ -2724,8 +2724,26 @@
         "STL": 0.92,
         "BLK": 0.59,
         "TO": 2.08,
-        "FG%": 0.15,
-        "FT%": -0.17
+        "FG%": 0.14,
+        "FT%": -0.16
+      }
+    },
+    {
+      "add": "Tristan da Silva",
+      "drop": "Josh Hart",
+      "availability": "FREEAGENT",
+      "addGames": 2,
+      "dropGames": 1,
+      "nineCategoryDelta": {
+        "PTS": 14.92,
+        "3PM": 3.39,
+        "REB": 0.05,
+        "AST": -0.73,
+        "STL": 0.67,
+        "BLK": 0.61,
+        "TO": 0.2,
+        "FG%": -0.39,
+        "FT%": 0.58
       }
     },
     {
@@ -2743,7 +2761,7 @@
         "BLK": 0.34,
         "TO": 1.68,
         "FG%": 0.32,
-        "FT%": 0.34
+        "FT%": 0.37
       }
     },
     {
@@ -2757,11 +2775,11 @@
         "3PM": 1.93,
         "REB": -0.99,
         "AST": 0.57,
-        "STL": 0.53,
+        "STL": 0.52,
         "BLK": 0.44,
         "TO": 1.13,
-        "FG%": -0.09,
-        "FT%": 0.39
+        "FG%": -0.13,
+        "FT%": 0.42
       }
     },
     {
@@ -2773,12 +2791,12 @@
       "nineCategoryDelta": {
         "PTS": 14.42,
         "3PM": 1.23,
-        "REB": 3.16,
+        "REB": 3.17,
         "AST": 4.45,
         "STL": 1.59,
         "BLK": 0.55,
         "TO": 2.96,
-        "FG%": 0.1,
+        "FG%": 0.08,
         "FT%": -0.13
       }
     },
@@ -2789,15 +2807,15 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 13.72,
+        "PTS": 13.71,
         "3PM": 1.97,
         "REB": 5.33,
         "AST": -0.82,
-        "STL": 0.3,
-        "BLK": 0.36,
+        "STL": 0.29,
+        "BLK": 0.37,
         "TO": 0.48,
-        "FG%": -0.2,
-        "FT%": 0.03
+        "FG%": -0.24,
+        "FT%": 0.02
       }
     },
     {
@@ -2810,12 +2828,12 @@
         "PTS": 13.63,
         "3PM": 2.42,
         "REB": -1.2,
-        "AST": 3.69,
-        "STL": 0.19,
+        "AST": 3.68,
+        "STL": 0.18,
         "BLK": -1.38,
-        "TO": 0.63,
-        "FG%": -0.38,
-        "FT%": -0.47
+        "TO": 0.62,
+        "FG%": -0.44,
+        "FT%": -0.49
       }
     },
     {
@@ -2832,8 +2850,8 @@
         "STL": 0.41,
         "BLK": 0.05,
         "TO": 0.31,
-        "FG%": -0.22,
-        "FT%": 0.49
+        "FG%": -0.27,
+        "FT%": 0.53
       }
     },
     {
@@ -2847,11 +2865,11 @@
         "3PM": 1.41,
         "REB": 2.0,
         "AST": -1.57,
-        "STL": 0.96,
+        "STL": 0.95,
         "BLK": 1.28,
-        "TO": 0.22,
-        "FG%": 0.15,
-        "FT%": -0.11
+        "TO": 0.21,
+        "FG%": 0.14,
+        "FT%": -0.1
       }
     },
     {
@@ -2865,11 +2883,11 @@
         "3PM": 2.38,
         "REB": -4.12,
         "AST": 3.55,
-        "STL": -0.04,
+        "STL": -0.05,
         "BLK": 0.61,
         "TO": 1.67,
-        "FG%": -0.25,
-        "FT%": 0.57
+        "FG%": -0.29,
+        "FT%": 0.61
       }
     },
     {
@@ -2885,9 +2903,9 @@
         "AST": 4.44,
         "STL": 0.58,
         "BLK": 0.14,
-        "TO": 0.83,
-        "FG%": 0.41,
-        "FT%": 0.51
+        "TO": 0.82,
+        "FG%": 0.42,
+        "FT%": 0.55
       }
     },
     {
@@ -2900,12 +2918,12 @@
         "PTS": 12.95,
         "3PM": 0.0,
         "REB": 5.96,
-        "AST": -2.31,
+        "AST": -2.32,
         "STL": -0.14,
         "BLK": 0.35,
-        "TO": -0.62,
+        "TO": -0.63,
         "FG%": 0.3,
-        "FT%": -0.38
+        "FT%": -0.37
       }
     },
     {
@@ -2915,15 +2933,15 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 12.94,
+        "PTS": 12.93,
         "3PM": 0.86,
         "REB": 3.15,
         "AST": -1.63,
-        "STL": 0.05,
+        "STL": 0.04,
         "BLK": 0.73,
         "TO": 0.46,
-        "FG%": 0.43,
-        "FT%": 0.11
+        "FG%": 0.44,
+        "FT%": 0.13
       }
     },
     {
@@ -2933,14 +2951,14 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 12.91,
+        "PTS": 12.9,
         "3PM": 2.95,
-        "REB": 1.66,
+        "REB": 1.67,
         "AST": -1.07,
         "STL": 0.79,
-        "BLK": 0.62,
+        "BLK": 0.63,
         "TO": -0.01,
-        "FG%": -0.37,
+        "FG%": -0.42,
         "FT%": -0.06
       }
     },
@@ -2953,13 +2971,13 @@
       "nineCategoryDelta": {
         "PTS": 12.81,
         "3PM": 2.52,
-        "REB": -2.04,
+        "REB": -2.03,
         "AST": -1.24,
-        "STL": 0.7,
+        "STL": 0.69,
         "BLK": 0.16,
         "TO": 0.09,
-        "FG%": -0.3,
-        "FT%": 0.08
+        "FG%": -0.35,
+        "FT%": 0.1
       }
     },
     {
@@ -2972,11 +2990,11 @@
         "PTS": 12.59,
         "3PM": 5.02,
         "REB": 0.25,
-        "AST": -1.88,
-        "STL": -0.2,
+        "AST": -1.89,
+        "STL": -0.21,
         "BLK": 0.36,
         "TO": -0.45,
-        "FG%": -0.34,
+        "FG%": -0.39,
         "FT%": 0.19
       }
     },
@@ -2994,8 +3012,8 @@
         "STL": 0.61,
         "BLK": 0.19,
         "TO": 1.54,
-        "FG%": -0.38,
-        "FT%": 0.11
+        "FG%": -0.44,
+        "FT%": 0.12
       }
     },
     {
@@ -3009,11 +3027,11 @@
         "3PM": 3.56,
         "REB": -1.33,
         "AST": -1.21,
-        "STL": 1.18,
+        "STL": 1.17,
         "BLK": 0.33,
         "TO": -0.39,
-        "FG%": -0.31,
-        "FT%": 0.16
+        "FG%": -0.36,
+        "FT%": 0.18
       }
     },
     {
@@ -3028,10 +3046,10 @@
         "REB": -2.75,
         "AST": 0.41,
         "STL": 1.21,
-        "BLK": 0.96,
+        "BLK": 0.97,
         "TO": 0.45,
-        "FG%": -0.31,
-        "FT%": 0.25
+        "FG%": -0.36,
+        "FT%": 0.26
       }
     },
     {
@@ -3041,14 +3059,14 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 12.0,
+        "PTS": 11.99,
         "3PM": 1.98,
         "REB": 2.22,
         "AST": 0.06,
         "STL": 0.47,
         "BLK": 0.81,
         "TO": 0.14,
-        "FG%": 0.11,
+        "FG%": 0.1,
         "FT%": -0.09
       }
     },
@@ -3063,11 +3081,11 @@
         "3PM": 2.8,
         "REB": -3.03,
         "AST": -1.6,
-        "STL": 0.02,
+        "STL": 0.01,
         "BLK": 0.0,
         "TO": 0.43,
-        "FG%": -0.24,
-        "FT%": 0.39
+        "FG%": -0.29,
+        "FT%": 0.41
       }
     },
     {
@@ -3077,15 +3095,15 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 11.12,
+        "PTS": 11.11,
         "3PM": 3.37,
         "REB": -2.67,
         "AST": -0.76,
         "STL": 0.15,
         "BLK": 0.51,
-        "TO": 0.8,
-        "FG%": -0.37,
-        "FT%": 0.54
+        "TO": 0.79,
+        "FG%": -0.43,
+        "FT%": 0.58
       }
     },
     {
@@ -3097,13 +3115,13 @@
       "nineCategoryDelta": {
         "PTS": 10.83,
         "3PM": -0.38,
-        "REB": 4.36,
+        "REB": 4.37,
         "AST": -2.46,
         "STL": -0.26,
         "BLK": 0.64,
         "TO": 0.6,
-        "FG%": 0.61,
-        "FT%": 0.26
+        "FG%": 0.64,
+        "FT%": 0.29
       }
     },
     {
@@ -3116,12 +3134,12 @@
         "PTS": 10.66,
         "3PM": -0.08,
         "REB": 2.09,
-        "AST": -1.66,
+        "AST": -1.67,
         "STL": -0.41,
         "BLK": 2.43,
         "TO": 0.67,
-        "FG%": 0.48,
-        "FT%": -0.03
+        "FG%": 0.5,
+        "FT%": -0.02
       }
     },
     {
@@ -3131,7 +3149,7 @@
       "addGames": 2,
       "dropGames": 1,
       "nineCategoryDelta": {
-        "PTS": 10.64,
+        "PTS": 10.63,
         "3PM": 0.68,
         "REB": 6.31,
         "AST": -5.33,
@@ -3139,7 +3157,7 @@
         "BLK": 0.51,
         "TO": -1.18,
         "FG%": 0.33,
-        "FT%": -0.73
+        "FT%": -0.77
       }
     },
     {
@@ -3153,11 +3171,11 @@
         "3PM": -0.87,
         "REB": 4.36,
         "AST": -2.83,
-        "STL": 0.64,
+        "STL": 0.63,
         "BLK": 1.96,
         "TO": 0.93,
-        "FG%": 0.32,
-        "FT%": -1.01
+        "FG%": 0.33,
+        "FT%": -1.05
       }
     },
     {
@@ -3173,9 +3191,9 @@
         "AST": -1.24,
         "STL": 0.68,
         "BLK": 2.73,
-        "TO": 1.28,
-        "FG%": 0.97,
-        "FT%": -0.83
+        "TO": 1.27,
+        "FG%": 1.03,
+        "FT%": -0.86
       }
     },
     {
@@ -3189,29 +3207,11 @@
         "3PM": 0.34,
         "REB": -2.81,
         "AST": 5.18,
-        "STL": 0.44,
+        "STL": 0.43,
         "BLK": 0.11,
         "TO": 1.48,
-        "FG%": -0.42,
-        "FT%": 0.55
-      }
-    },
-    {
-      "add": "Brandon Williams",
-      "drop": "Josh Hart",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": 1,
-      "nineCategoryDelta": {
-        "PTS": 10.2,
-        "3PM": -0.03,
-        "REB": -2.67,
-        "AST": 1.78,
-        "STL": 0.3,
-        "BLK": 0.34,
-        "TO": 1.31,
-        "FG%": 0.03,
-        "FT%": 0.21
+        "FG%": -0.48,
+        "FT%": 0.6
       }
     }
   ],

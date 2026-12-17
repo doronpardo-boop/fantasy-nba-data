@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2026-12-17T09:14:46.786284+00:00",
+  "collectedAt": "2026-12-17T11:40:11.701493+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
@@ -2130,7 +2130,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2313,27 +2313,27 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4702382,
-          "name": "Tristan da Silva",
-          "proTeamId": 19,
+          "id": 4397020,
+          "name": "Luguentz Dort",
+          "proTeamId": 1,
           "eligibleSlots": [
+            1,
             2,
-            3,
+            5,
             6,
             7,
             8,
-            9,
             10,
             11,
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 30,
+        "acquisitions": 31,
         "matchupAcquisitionTotals": {
           "1": 2,
           "2": 4,
@@ -2343,7 +2343,7 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 1
+          "9": 2
         }
       }
     },
@@ -7468,8 +7468,8 @@
       "myTeam": {
         "matchupPeriodId": 9,
         "limit": 4,
-        "used": 1,
-        "remaining": 3,
+        "used": 2,
+        "remaining": 2,
         "unlimited": false,
         "limitPerScoringPeriod": false,
         "status": "VERIFIED_FIELDS",
