@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T07:06:05.806582+00:00",
+  "collectedAt": "2026-12-18T11:17:48.440906+00:00",
   "players": [
     {
       "id": 5144091,
@@ -16,7 +16,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 72.6,
+      "percentOwned": 72.66,
       "status": "FREEAGENT"
     },
     {
@@ -36,7 +36,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 61.42,
+      "percentOwned": 61.37,
       "status": "FREEAGENT"
     },
     {
@@ -56,25 +56,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 60.23,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 2490149,
-      "name": "CJ McCollum",
-      "proTeamId": 1,
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "OUT",
-      "percentOwned": 56.62,
+      "percentOwned": 60.31,
       "status": "FREEAGENT"
     },
     {
@@ -93,7 +75,25 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 56.53,
+      "percentOwned": 56.62,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 2490149,
+      "name": "CJ McCollum",
+      "proTeamId": 1,
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "OUT",
+      "percentOwned": 56.6,
       "status": "FREEAGENT"
     },
     {
@@ -129,7 +129,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 47.12,
+      "percentOwned": 47.19,
       "status": "FREEAGENT"
     },
     {
@@ -147,7 +147,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 44.62,
+      "percentOwned": 44.59,
       "status": "FREEAGENT"
     },
     {
@@ -171,6 +171,26 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 4592479,
+      "name": "Julian Champagnie",
+      "proTeamId": 24,
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 40.4,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 3059319,
       "name": "Andrew Wiggins",
       "proTeamId": 14,
@@ -187,7 +207,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 38.54,
+      "percentOwned": 38.52,
       "status": "FREEAGENT"
     },
     {
@@ -207,7 +227,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 37.57,
+      "percentOwned": 37.6,
       "status": "FREEAGENT"
     },
     {
@@ -243,7 +263,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 35.1,
+      "percentOwned": 35.19,
       "status": "FREEAGENT"
     },
     {
@@ -263,7 +283,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 34.45,
+      "percentOwned": 34.44,
       "status": "FREEAGENT"
     },
     {
@@ -283,7 +303,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 34.27,
+      "percentOwned": 34.22,
       "status": "FREEAGENT"
     },
     {
@@ -299,7 +319,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 33.47,
+      "percentOwned": 33.45,
       "status": "FREEAGENT"
     },
     {
@@ -331,7 +351,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 32.41,
+      "percentOwned": 32.36,
       "status": "FREEAGENT"
     },
     {
@@ -349,7 +369,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 31.72,
+      "percentOwned": 31.77,
       "status": "FREEAGENT"
     },
     {
@@ -368,7 +388,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 30.03,
+      "percentOwned": 30.02,
       "status": "FREEAGENT"
     },
     {
@@ -384,7 +404,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 28.68,
+      "percentOwned": 28.67,
       "status": "FREEAGENT"
     },
     {
@@ -400,7 +420,27 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 28.58,
+      "percentOwned": 28.55,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4278078,
+      "name": "P.J. Washington",
+      "proTeamId": 6,
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "OUT",
+      "percentOwned": 26.63,
       "status": "FREEAGENT"
     },
     {
@@ -420,7 +460,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 26.4,
+      "percentOwned": 26.27,
       "status": "FREEAGENT"
     },
     {
@@ -457,25 +497,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 23.89,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4432165,
-      "name": "Jalen Suggs",
-      "proTeamId": 19,
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 22.12,
+      "percentOwned": 23.84,
       "status": "FREEAGENT"
     },
     {
@@ -494,7 +516,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 19.53,
+      "percentOwned": 19.51,
       "status": "FREEAGENT"
     },
     {
@@ -511,7 +533,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 16.73,
+      "percentOwned": 17.09,
       "status": "FREEAGENT"
     },
     {
@@ -529,7 +551,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 16.7,
+      "percentOwned": 16.69,
       "status": "FREEAGENT"
     },
     {
@@ -547,7 +569,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 14.52,
+      "percentOwned": 14.45,
       "status": "FREEAGENT"
     },
     {
@@ -565,7 +587,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 14.2,
+      "percentOwned": 14.17,
       "status": "FREEAGENT"
     },
     {
@@ -583,7 +605,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 13.56,
+      "percentOwned": 13.49,
       "status": "FREEAGENT"
     },
     {
@@ -599,7 +621,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 12.66,
+      "percentOwned": 12.75,
       "status": "FREEAGENT"
     },
     {
@@ -619,7 +641,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 11.99,
+      "percentOwned": 11.97,
       "status": "FREEAGENT"
     },
     {
@@ -637,7 +659,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 11.77,
+      "percentOwned": 11.78,
       "status": "FREEAGENT"
     },
     {
@@ -655,7 +677,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 10.76,
+      "percentOwned": 10.7,
       "status": "FREEAGENT"
     },
     {
@@ -671,7 +693,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 10.4,
+      "percentOwned": 10.38,
       "status": "FREEAGENT"
     },
     {
@@ -691,7 +713,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 9.92,
+      "percentOwned": 9.91,
       "status": "FREEAGENT"
     },
     {
@@ -726,7 +748,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 9.34,
+      "percentOwned": 9.36,
       "status": "FREEAGENT"
     },
     {
@@ -746,7 +768,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 9.15,
+      "percentOwned": 9.07,
       "status": "FREEAGENT"
     },
     {
@@ -766,7 +788,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 9.01,
+      "percentOwned": 9.07,
       "status": "FREEAGENT"
     },
     {
@@ -822,7 +844,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 7.9,
+      "percentOwned": 7.87,
       "status": "FREEAGENT"
     },
     {
@@ -840,7 +862,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 7.69,
+      "percentOwned": 7.76,
       "status": "FREEAGENT"
     },
     {
@@ -857,7 +879,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 7.36,
+      "percentOwned": 7.44,
       "status": "FREEAGENT"
     },
     {
@@ -889,7 +911,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 7.07,
+      "percentOwned": 7.06,
       "status": "FREEAGENT"
     },
     {
@@ -907,7 +929,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 6.95,
+      "percentOwned": 6.94,
       "status": "FREEAGENT"
     },
     {
@@ -925,7 +947,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 6.94,
+      "percentOwned": 6.92,
       "status": "FREEAGENT"
     },
     {
@@ -945,7 +967,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 6.83,
+      "percentOwned": 6.82,
       "status": "FREEAGENT"
     },
     {
@@ -965,7 +987,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 6.4,
+      "percentOwned": 6.45,
       "status": "FREEAGENT"
     },
     {
@@ -1020,7 +1042,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 5.85,
+      "percentOwned": 5.83,
       "status": "FREEAGENT"
     },
     {
@@ -1037,7 +1059,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 5.79,
+      "percentOwned": 5.77,
       "status": "FREEAGENT"
     },
     {
@@ -1151,7 +1173,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 4.85,
+      "percentOwned": 4.9,
       "status": "FREEAGENT"
     },
     {
@@ -1203,7 +1225,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 4.33,
+      "percentOwned": 4.35,
       "status": "FREEAGENT"
     },
     {
@@ -1255,7 +1277,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 3.93,
+      "percentOwned": 3.91,
       "status": "FREEAGENT"
     },
     {
@@ -1292,7 +1314,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 3.63,
+      "percentOwned": 3.65,
       "status": "FREEAGENT"
     },
     {
@@ -1309,7 +1331,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 3.53,
+      "percentOwned": 3.59,
       "status": "FREEAGENT"
     },
     {
@@ -1328,23 +1350,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 3.44,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4277919,
-      "name": "Mo Bamba",
-      "proTeamId": 26,
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 3.4,
+      "percentOwned": 3.46,
       "status": "FREEAGENT"
     },
     {
@@ -1367,6 +1373,22 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 4277919,
+      "name": "Mo Bamba",
+      "proTeamId": 26,
+      "eligibleSlots": [
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 3.39,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 5203685,
       "name": "Khaman Maluach",
       "proTeamId": 21,
@@ -1379,7 +1401,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 3.32,
+      "percentOwned": 3.34,
       "status": "FREEAGENT"
     },
     {
@@ -1395,7 +1417,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 2.8,
+      "percentOwned": 2.81,
       "status": "FREEAGENT"
     },
     {
@@ -1432,7 +1454,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 2.75,
+      "percentOwned": 2.74,
       "status": "FREEAGENT"
     },
     {
@@ -1488,7 +1510,7 @@
         10
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 2.57,
+      "percentOwned": 2.56,
       "status": "FREEAGENT"
     },
     {
@@ -1508,7 +1530,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 2.44,
+      "percentOwned": 2.41,
       "status": "FREEAGENT"
     },
     {
@@ -1528,7 +1550,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 2.36,
+      "percentOwned": 2.37,
       "status": "FREEAGENT"
     },
     {
@@ -1598,23 +1620,7 @@
         13
       ],
       "injuryStatus": "OUT",
-      "percentOwned": 2.09,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4683766,
-      "name": "Isaiah Collier",
-      "proTeamId": 26,
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.84,
+      "percentOwned": 2.07,
       "status": "FREEAGENT"
     },
     {
@@ -1629,6 +1635,22 @@
         7,
         8,
         10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 1.85,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4683766,
+      "name": "Isaiah Collier",
+      "proTeamId": 26,
+      "eligibleSlots": [
+        0,
+        5,
+        8,
         11,
         12,
         13
@@ -1672,7 +1694,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 1.75,
+      "percentOwned": 1.73,
       "status": "FREEAGENT"
     },
     {
@@ -1690,7 +1712,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 1.69,
+      "percentOwned": 1.68,
       "status": "FREEAGENT"
     },
     {
@@ -1700,6 +1722,24 @@
       "eligibleSlots": [
         0,
         5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 1.5,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4278402,
+      "name": "Jordan Goodwin",
+      "proTeamId": 21,
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
         8,
         11,
         12,
@@ -1726,25 +1766,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 1.5,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4278402,
-      "name": "Jordan Goodwin",
-      "proTeamId": 21,
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.48,
+      "percentOwned": 1.49,
       "status": "FREEAGENT"
     },
     {
@@ -1761,7 +1783,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 1.37,
+      "percentOwned": 1.36,
       "status": "FREEAGENT"
     },
     {
@@ -1770,6 +1792,26 @@
       "proTeamId": 15,
       "eligibleSlots": [
         2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 1.35,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4432822,
+      "name": "Isaac Okoro",
+      "proTeamId": 4,
+      "eligibleSlots": [
+        1,
+        2,
+        5,
         6,
         7,
         8,
@@ -1795,27 +1837,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 1.31,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4432822,
-      "name": "Isaac Okoro",
-      "proTeamId": 4,
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.26,
+      "percentOwned": 1.32,
       "status": "FREEAGENT"
     },
     {
@@ -1875,22 +1897,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 5107968,
-      "name": "Ja'Kobi Gillespie",
-      "proTeamId": 24,
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.19,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 4432582,
       "name": "Max Christie",
       "proTeamId": 6,
@@ -1908,6 +1914,22 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 5107968,
+      "name": "Ja'Kobi Gillespie",
+      "proTeamId": 24,
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 1.15,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 4431893,
       "name": "Jamison Battle",
       "proTeamId": 28,
@@ -1922,7 +1944,7 @@
         13
       ],
       "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 1.13,
+      "percentOwned": 1.14,
       "status": "FREEAGENT"
     },
     {
@@ -2015,24 +2037,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 4997528,
-      "name": "Nikola Jovic",
-      "proTeamId": 14,
-      "eligibleSlots": [
-        3,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.07,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 5106258,
       "name": "Gradey Dick",
       "proTeamId": 12,
@@ -2050,6 +2054,24 @@
       ],
       "injuryStatus": "ACTIVE",
       "percentOwned": 1.07,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4997528,
+      "name": "Nikola Jovic",
+      "proTeamId": 14,
+      "eligibleSlots": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 1.06,
       "status": "FREEAGENT"
     },
     {
@@ -2126,24 +2148,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 4712896,
-      "name": "Noah Clowney",
-      "proTeamId": 17,
-      "eligibleSlots": [
-        3,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 1.0,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 3213,
       "name": "Al Horford",
       "proTeamId": 9,
@@ -2163,6 +2167,24 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 4712896,
+      "name": "Noah Clowney",
+      "proTeamId": 17,
+      "eligibleSlots": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.99,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 5149115,
       "name": "Allen Graves",
       "proTeamId": 28,
@@ -2177,7 +2199,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.97,
+      "percentOwned": 0.98,
       "status": "FREEAGENT"
     },
     {
@@ -2249,6 +2271,22 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 4781746,
+      "name": "Javon Small",
+      "proTeamId": 29,
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.9,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 4431823,
       "name": "Miles McBride",
       "proTeamId": 18,
@@ -2267,22 +2305,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 4781746,
-      "name": "Javon Small",
-      "proTeamId": 29,
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 0.88,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 3136196,
       "name": "Trey Lyles",
       "proTeamId": 16,
@@ -2297,7 +2319,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.83,
+      "percentOwned": 0.86,
       "status": "FREEAGENT"
     },
     {
@@ -2333,7 +2355,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.75,
+      "percentOwned": 0.76,
       "status": "FREEAGENT"
     },
     {
@@ -2368,7 +2390,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.73,
+      "percentOwned": 0.72,
       "status": "FREEAGENT"
     },
     {
@@ -2385,7 +2407,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.7,
+      "percentOwned": 0.71,
       "status": "FREEAGENT"
     },
     {
@@ -2509,6 +2531,22 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 5060701,
+      "name": "Christian Anderson",
+      "proTeamId": 30,
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.6,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 4432907,
       "name": "Justin Champagnie",
       "proTeamId": 27,
@@ -2529,22 +2567,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 5060701,
-      "name": "Christian Anderson",
-      "proTeamId": 30,
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 0.59,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 3146557,
       "name": "Jock Landale",
       "proTeamId": 1,
@@ -2557,7 +2579,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.58,
+      "percentOwned": 0.56,
       "status": "FREEAGENT"
     },
     {
@@ -2595,7 +2617,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.53,
+      "percentOwned": 0.52,
       "status": "FREEAGENT"
     },
     {
@@ -2710,24 +2732,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 2596112,
-      "name": "Javonte Green",
-      "proTeamId": 8,
-      "eligibleSlots": [
-        2,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "OUT",
-      "percentOwned": 0.43,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 4703889,
       "name": "Jayson Kent",
       "proTeamId": 22,
@@ -2804,6 +2808,24 @@
       "status": "FREEAGENT"
     },
     {
+      "id": 2596112,
+      "name": "Javonte Green",
+      "proTeamId": 8,
+      "eligibleSlots": [
+        2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "OUT",
+      "percentOwned": 0.42,
+      "status": "FREEAGENT"
+    },
+    {
       "id": 4066421,
       "name": "Lonzo Ball",
       "proTeamId": 0,
@@ -2818,7 +2840,7 @@
         13
       ],
       "injuryStatus": "ACTIVE",
-      "percentOwned": 0.41,
+      "percentOwned": 0.4,
       "status": "FREEAGENT"
     },
     {
@@ -2966,22 +2988,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 5105854,
-      "name": "Braden Smith",
-      "proTeamId": 11,
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 0.33,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 4432171,
       "name": "Moses Moody",
       "proTeamId": 9,
@@ -3027,6 +3033,22 @@
         1,
         5,
         7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.32,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 5105854,
+      "name": "Braden Smith",
+      "proTeamId": 11,
+      "eligibleSlots": [
+        0,
+        5,
         8,
         11,
         12,
@@ -3550,23 +3572,6 @@
       "status": "FREEAGENT"
     },
     {
-      "id": 4576086,
-      "name": "Bryce McGowens",
-      "proTeamId": 3,
-      "eligibleSlots": [
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "DAY_TO_DAY",
-      "percentOwned": 0.2,
-      "status": "FREEAGENT"
-    },
-    {
       "id": 4610139,
       "name": "Jeremy Sochan",
       "proTeamId": 0,
@@ -3655,6 +3660,23 @@
         13
       ],
       "injuryStatus": "ACTIVE",
+      "percentOwned": 0.19,
+      "status": "FREEAGENT"
+    },
+    {
+      "id": 4576086,
+      "name": "Bryce McGowens",
+      "proTeamId": 3,
+      "eligibleSlots": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "injuryStatus": "DAY_TO_DAY",
       "percentOwned": 0.19,
       "status": "FREEAGENT"
     },
@@ -5336,23 +5358,6 @@
         8,
         9,
         10,
-        11,
-        12,
-        13
-      ],
-      "injuryStatus": "ACTIVE",
-      "percentOwned": 0.05,
-      "status": "FREEAGENT"
-    },
-    {
-      "id": 4702656,
-      "name": "Alijah Martin",
-      "proTeamId": 28,
-      "eligibleSlots": [
-        1,
-        5,
-        7,
-        8,
         11,
         12,
         13
