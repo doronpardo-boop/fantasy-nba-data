@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2026-12-19T10:45:38.150238+00:00",
+  "collectedAt": "2026-12-19T19:00:24.704780+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
@@ -947,7 +947,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1055,10 +1055,28 @@
           ],
           "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 3908845,
+          "name": "John Collins",
+          "proTeamId": 8,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 31,
+        "acquisitions": 32,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -1068,7 +1086,7 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 1
+          "9": 2
         }
       }
     },
@@ -1221,25 +1239,6 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4397183,
-          "name": "Aaron Wiggins",
-          "proTeamId": 1,
-          "eligibleSlots": [
-            1,
-            2,
-            5,
-            6,
-            7,
-            8,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 6,
-          "injuryStatus": "OUT"
-        },
-        {
           "id": 4280151,
           "name": "Corey Kispert",
           "proTeamId": 1,
@@ -1259,21 +1258,6 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 2530530,
-          "name": "T.J. McConnell",
-          "proTeamId": 11,
-          "eligibleSlots": [
-            0,
-            5,
-            8,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
-        },
-        {
           "id": 4896372,
           "name": "Walter Clayton Jr.",
           "proTeamId": 6,
@@ -1289,10 +1273,44 @@
           ],
           "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4432822,
+          "name": "Isaac Okoro",
+          "proTeamId": 4,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5241364,
+          "name": "Bennett Stirtz",
+          "proTeamId": 25,
+          "eligibleSlots": [
+            0,
+            5,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 32,
+        "acquisitions": 34,
         "matchupAcquisitionTotals": {
           "1": 2,
           "2": 5,
@@ -1302,7 +1320,7 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 2
+          "9": 4
         }
       }
     },
@@ -2008,21 +2026,6 @@
           "injuryStatus": "OUT"
         },
         {
-          "id": 4592492,
-          "name": "Bones Hyland",
-          "proTeamId": 16,
-          "eligibleSlots": [
-            0,
-            5,
-            8,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 13,
-          "injuryStatus": "ACTIVE"
-        },
-        {
           "id": 4433192,
           "name": "Tari Eason",
           "proTeamId": 10,
@@ -2042,13 +2045,14 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4873153,
-          "name": "Morez Johnson Jr.",
+          "id": 4593125,
+          "name": "Santi Aldama",
           "proTeamId": 6,
           "eligibleSlots": [
+            2,
             3,
-            4,
             6,
+            7,
             8,
             9,
             10,
@@ -2061,7 +2065,7 @@
         }
       ],
       "transactionCounter": {
-        "acquisitions": 31,
+        "acquisitions": 32,
         "matchupAcquisitionTotals": {
           "1": 3,
           "2": 4,
@@ -2071,7 +2075,7 @@
           "6": 2,
           "7": 4,
           "8": 4,
-          "9": 3
+          "9": 4
         }
       }
     },
@@ -3059,9 +3063,26 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 3978,
-          "name": "DeMar DeRozan",
-          "proTeamId": 7,
+          "id": 4397140,
+          "name": "Kevin Porter Jr.",
+          "proTeamId": 19,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4702382,
+          "name": "Tristan da Silva",
+          "proTeamId": 19,
           "eligibleSlots": [
             2,
             3,
@@ -3076,27 +3097,10 @@
           ],
           "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
-        },
-        {
-          "id": 4278355,
-          "name": "Obi Toppin",
-          "proTeamId": 11,
-          "eligibleSlots": [
-            3,
-            6,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 28,
+        "acquisitions": 30,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -3106,7 +3110,7 @@
           "6": 4,
           "7": 1,
           "8": 3,
-          "9": 1
+          "9": 3
         }
       }
     }
@@ -7477,8 +7481,8 @@
       "opponent": {
         "matchupPeriodId": 9,
         "limit": 4,
-        "used": 2,
-        "remaining": 2,
+        "used": 4,
+        "remaining": 0,
         "unlimited": false,
         "limitPerScoringPeriod": false,
         "status": "VERIFIED_FIELDS",
