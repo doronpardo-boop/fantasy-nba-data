@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:55:28.826188-05:00",
+  "generatedAt": "2026-12-20T05:49:27.894741-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2026-12-21",
@@ -648,7 +648,7 @@
         12,
         13
       ],
-      "percentOwned": 49.48,
+      "percentOwned": 49.26,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3006",
@@ -693,7 +693,7 @@
         12,
         13
       ],
-      "percentOwned": 45.16,
+      "percentOwned": 43.83,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6973",
@@ -740,7 +740,7 @@
         12,
         13
       ],
-      "percentOwned": 41.76,
+      "percentOwned": 41.71,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3367",
@@ -787,7 +787,7 @@
         12,
         13
       ],
-      "percentOwned": 39.98,
+      "percentOwned": 40.04,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6566",
@@ -834,7 +834,7 @@
         12,
         13
       ],
-      "percentOwned": 37.79,
+      "percentOwned": 37.76,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3957",
@@ -879,7 +879,7 @@
         12,
         13
       ],
-      "percentOwned": 36.07,
+      "percentOwned": 36.04,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3920",
@@ -900,6 +900,33 @@
         "seasonFGPct": 48.15,
         "seasonFTPct": 77.78
       }
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "id": 4397140,
+      "proTeamId": 19,
+      "mappedNBATeam": "ORL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 34.52,
+      "availability": "FREEAGENT",
+      "projection": null
     },
     {
       "name": "Jalen Williams",
@@ -1015,7 +1042,7 @@
         12,
         13
       ],
-      "percentOwned": 28.94,
+      "percentOwned": 28.92,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3404",
@@ -1035,49 +1062,6 @@
         },
         "seasonFGPct": 47.57,
         "seasonFTPct": 83.61
-      }
-    },
-    {
-      "name": "Brook Lopez",
-      "id": 3448,
-      "proTeamId": 12,
-      "mappedNBATeam": "LAC",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 27.76,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "2846",
-        "projectionGames": 43.0,
-        "perGame": {
-          "PTS": 7.2093,
-          "3PM": 1.1395,
-          "REB": 2.907,
-          "AST": 1.1628,
-          "STL": 0.3488,
-          "BLK": 0.9535,
-          "TO": 0.6047,
-          "FGM": 2.7209,
-          "FGA": 5.9535,
-          "FTM": 0.6279,
-          "FTA": 0.8372
-        },
-        "seasonFGPct": 45.7,
-        "seasonFTPct": 75.0
       }
     },
     {
@@ -1105,7 +1089,7 @@
         12,
         13
       ],
-      "percentOwned": 25.87,
+      "percentOwned": 25.65,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6032",
@@ -1148,7 +1132,7 @@
         12,
         13
       ],
-      "percentOwned": 24.55,
+      "percentOwned": 24.45,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6293",
@@ -1193,7 +1177,7 @@
         12,
         13
       ],
-      "percentOwned": 24.31,
+      "percentOwned": 24.35,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7152",
@@ -1239,7 +1223,7 @@
         12,
         13
       ],
-      "percentOwned": 22.87,
+      "percentOwned": 22.84,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6193",
@@ -1259,53 +1243,6 @@
         },
         "seasonFGPct": 60.48,
         "seasonFTPct": 68.05
-      }
-    },
-    {
-      "name": "Kelly Oubre Jr.",
-      "id": 3133603,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 21.98,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5039",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 12.3662,
-          "3PM": 1.338,
-          "REB": 3.7606,
-          "AST": 1.2254,
-          "STL": 1.0986,
-          "BLK": 0.3239,
-          "TO": 1.0704,
-          "FGM": 4.5915,
-          "FGA": 9.7746,
-          "FTM": 1.8451,
-          "FTA": 2.4507
-        },
-        "seasonFGPct": 46.97,
-        "seasonFTPct": 75.29
       }
     },
     {
@@ -1332,7 +1269,7 @@
         12,
         13
       ],
-      "percentOwned": 19.2,
+      "percentOwned": 19.18,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3487",
@@ -1377,7 +1314,7 @@
         12,
         13
       ],
-      "percentOwned": 16.94,
+      "percentOwned": 16.91,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -1422,7 +1359,7 @@
         12,
         13
       ],
-      "percentOwned": 14.03,
+      "percentOwned": 13.98,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5342",
@@ -1512,7 +1449,7 @@
         12,
         13
       ],
-      "percentOwned": 12.95,
+      "percentOwned": 12.94,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -1557,7 +1494,7 @@
         12,
         13
       ],
-      "percentOwned": 10.24,
+      "percentOwned": 10.22,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5720",
@@ -1604,7 +1541,7 @@
         12,
         13
       ],
-      "percentOwned": 8.97,
+      "percentOwned": 8.9,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5442",
@@ -1695,7 +1632,7 @@
         12,
         13
       ],
-      "percentOwned": 8.49,
+      "percentOwned": 8.57,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7430",
@@ -1715,6 +1652,49 @@
         },
         "seasonFGPct": 40.43,
         "seasonFTPct": 79.37
+      }
+    },
+    {
+      "name": "T.J. McConnell",
+      "id": 2530530,
+      "proTeamId": 11,
+      "mappedNBATeam": "IND",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 7.68,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5098",
+        "projectionGames": 67.0,
+        "perGame": {
+          "PTS": 8.194,
+          "3PM": 0.209,
+          "REB": 2.0746,
+          "AST": 4.8209,
+          "STL": 0.8507,
+          "BLK": 0.209,
+          "TO": 1.0896,
+          "FGM": 3.6866,
+          "FGA": 6.9403,
+          "FTM": 0.6119,
+          "FTA": 0.7612
+        },
+        "seasonFGPct": 53.12,
+        "seasonFTPct": 80.39
       }
     },
     {
@@ -1742,7 +1722,7 @@
         12,
         13
       ],
-      "percentOwned": 7.72,
+      "percentOwned": 7.6,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6525",
@@ -1762,49 +1742,6 @@
         },
         "seasonFGPct": 45.6,
         "seasonFTPct": 77.06
-      }
-    },
-    {
-      "name": "T.J. McConnell",
-      "id": 2530530,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 7.65,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5098",
-        "projectionGames": 67.0,
-        "perGame": {
-          "PTS": 8.194,
-          "3PM": 0.209,
-          "REB": 2.0746,
-          "AST": 4.8209,
-          "STL": 0.8507,
-          "BLK": 0.209,
-          "TO": 1.0896,
-          "FGM": 3.6866,
-          "FGA": 6.9403,
-          "FTM": 0.6119,
-          "FTA": 0.7612
-        },
-        "seasonFGPct": 53.12,
-        "seasonFTPct": 80.39
       }
     },
     {
@@ -1828,7 +1765,7 @@
         12,
         13
       ],
-      "percentOwned": 7.16,
+      "percentOwned": 7.19,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5716",
@@ -1874,7 +1811,7 @@
         12,
         13
       ],
-      "percentOwned": 6.89,
+      "percentOwned": 6.9,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7151",
@@ -1966,7 +1903,7 @@
         12,
         13
       ],
-      "percentOwned": 6.69,
+      "percentOwned": 6.68,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5902",
@@ -2103,7 +2040,7 @@
         12,
         13
       ],
-      "percentOwned": 5.91,
+      "percentOwned": 5.9,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6974",
@@ -2148,7 +2085,7 @@
         12,
         13
       ],
-      "percentOwned": 5.84,
+      "percentOwned": 5.85,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6148",
@@ -2239,7 +2176,7 @@
         12,
         13
       ],
-      "percentOwned": 5.42,
+      "percentOwned": 5.41,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6960",
@@ -2307,6 +2244,51 @@
       }
     },
     {
+      "name": "Matisse Thybulle",
+      "id": 3907498,
+      "proTeamId": 13,
+      "mappedNBATeam": "LAL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 5.18,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5961",
+        "projectionGames": 62.0,
+        "perGame": {
+          "PTS": 5.629,
+          "3PM": 1.1613,
+          "REB": 2.6774,
+          "AST": 1.129,
+          "STL": 1.8226,
+          "BLK": 0.7258,
+          "TO": 1.0,
+          "FGM": 1.9839,
+          "FGA": 4.6774,
+          "FTM": 0.5,
+          "FTA": 0.6935
+        },
+        "seasonFGPct": 42.41,
+        "seasonFTPct": 72.09
+      }
+    },
+    {
       "name": "Pelle Larsson",
       "id": 4601025,
       "proTeamId": 14,
@@ -2331,7 +2313,7 @@
         12,
         13
       ],
-      "percentOwned": 5.04,
+      "percentOwned": 5.12,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6979",
@@ -2421,7 +2403,7 @@
         12,
         13
       ],
-      "percentOwned": 4.14,
+      "percentOwned": 4.2,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5662",
@@ -2652,24 +2634,6 @@
         "TO": 2.93,
         "FG%": -0.03,
         "FT%": -0.08
-      }
-    },
-    {
-      "add": "Kelly Oubre Jr.",
-      "drop": "Tre Jones",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 3,
-      "nineCategoryDelta": {
-        "PTS": 13.94,
-        "3PM": 3.59,
-        "REB": 6.99,
-        "AST": -8.34,
-        "STL": 1.86,
-        "BLK": 0.83,
-        "TO": 0.64,
-        "FG%": -0.53,
-        "FT%": -0.53
       }
     },
     {
@@ -3354,6 +3318,24 @@
         "TO": -5.02,
         "FG%": 0.21,
         "FT%": -1.1
+      }
+    },
+    {
+      "add": "Rui Hachimura",
+      "drop": "Zion Williamson",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 3,
+      "nineCategoryDelta": {
+        "PTS": -1.05,
+        "3PM": 8.79,
+        "REB": 7.68,
+        "AST": -3.24,
+        "STL": -0.02,
+        "BLK": -0.19,
+        "TO": -1.15,
+        "FG%": -1.11,
+        "FT%": 0.7
       }
     }
   ],
