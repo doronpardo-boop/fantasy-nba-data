@@ -1,13 +1,13 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2026-12-20T10:49:26.958056+00:00",
+  "collectedAt": "2026-12-21T12:57:28.232729+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
     "activatedDate": 1792136292910,
     "createdAsLeagueType": 0,
     "currentLeagueType": 0,
-    "currentMatchupPeriod": 9,
+    "currentMatchupPeriod": 10,
     "finalScoringPeriod": 153,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -17,7 +17,7 @@
     "isToBeDeleted": false,
     "isViewable": true,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 62,
+    "latestScoringPeriod": 63,
     "previousSeasons": [
       2018,
       2019,
@@ -29,13 +29,13 @@
       2025,
       2026
     ],
-    "standingsUpdateDate": 1797755167982,
+    "standingsUpdateDate": 1797841570776,
     "teamsJoined": 12,
-    "transactionScoringPeriod": 62,
+    "transactionScoringPeriod": 63,
     "waiverLastExecutionDate": 1792136292910,
     "waiverProcessStatus": {}
   },
-  "scoringPeriodId": 62,
+  "scoringPeriodId": 63,
   "teams": [
     {
       "id": 1,
@@ -54,7 +54,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -69,8 +69,8 @@
             12,
             13
           ],
-          "lineupSlotId": 13,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 4433627,
@@ -86,7 +86,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -122,7 +122,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -138,7 +138,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "OUT"
         },
         {
           "id": 4594327,
@@ -175,7 +175,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -194,7 +194,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -229,7 +229,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -244,13 +244,13 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
         },
         {
-          "id": 4066757,
-          "name": "Sam Merrill",
-          "proTeamId": 5,
+          "id": 4684272,
+          "name": "Ja'Kobe Walter",
+          "proTeamId": 28,
           "eligibleSlots": [
             1,
             5,
@@ -264,9 +264,9 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4277848,
-          "name": "Marvin Bagley III",
-          "proTeamId": 7,
+          "id": 4431679,
+          "name": "Precious Achiuwa",
+          "proTeamId": 23,
           "eligibleSlots": [
             3,
             4,
@@ -278,12 +278,12 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 22,
+        "acquisitions": 24,
         "matchupAcquisitionTotals": {
           "1": 1,
           "2": 4,
@@ -293,7 +293,7 @@
           "6": 3,
           "7": 4,
           "8": 2,
-          "9": 2
+          "9": 4
         }
       }
     },
@@ -314,7 +314,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -333,7 +333,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -367,7 +367,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -386,7 +386,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -455,7 +455,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -491,7 +491,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -510,7 +510,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -531,15 +531,13 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 3995,
-          "name": "Jrue Holiday",
-          "proTeamId": 22,
+          "id": 4397886,
+          "name": "Charles Bassey",
+          "proTeamId": 9,
           "eligibleSlots": [
-            0,
-            1,
-            5,
-            7,
-            8,
+            4,
+            9,
+            10,
             11,
             12,
             13
@@ -549,7 +547,7 @@
         }
       ],
       "transactionCounter": {
-        "acquisitions": 29,
+        "acquisitions": 30,
         "matchupAcquisitionTotals": {
           "1": 1,
           "2": 2,
@@ -559,7 +557,7 @@
           "6": 4,
           "7": 4,
           "8": 3,
-          "9": 3
+          "9": 4
         }
       }
     },
@@ -584,7 +582,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -599,7 +597,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -618,7 +616,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -636,8 +634,8 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 3917376,
@@ -655,7 +653,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -672,8 +670,8 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
-          "injuryStatus": "ACTIVE"
+          "lineupSlotId": 12,
+          "injuryStatus": "OUT"
         },
         {
           "id": 4066259,
@@ -740,7 +738,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -759,7 +757,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -777,7 +775,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -798,25 +796,25 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 5106262,
-          "name": "Zuby Ejiofor",
-          "proTeamId": 1,
+          "id": 3133626,
+          "name": "Kenrich Williams",
+          "proTeamId": 25,
           "eligibleSlots": [
-            3,
+            2,
             6,
+            7,
             8,
-            9,
             10,
             11,
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 34,
+        "acquisitions": 35,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -826,7 +824,8 @@
           "6": 4,
           "7": 2,
           "8": 4,
-          "9": 4
+          "9": 4,
+          "10": 1
         }
       }
     },
@@ -847,7 +846,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -895,7 +894,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -929,7 +928,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -947,7 +946,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -984,7 +983,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1000,7 +999,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1019,7 +1018,7 @@
             13
           ],
           "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 2990984,
@@ -1037,7 +1036,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1142,7 +1141,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1157,7 +1156,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1172,8 +1171,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 3934672,
@@ -1187,8 +1186,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
         },
         {
           "id": 4278049,
@@ -1217,7 +1216,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1235,8 +1234,8 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
-          "injuryStatus": "ACTIVE"
+          "lineupSlotId": 12,
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4280151,
@@ -1254,7 +1253,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1290,7 +1289,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1305,12 +1304,31 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4437244,
+          "name": "Jalen Green",
+          "proTeamId": 3,
+          "eligibleSlots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 34,
+        "acquisitions": 35,
         "matchupAcquisitionTotals": {
           "1": 2,
           "2": 5,
@@ -1320,7 +1338,8 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 4
+          "9": 4,
+          "10": 1
         }
       }
     },
@@ -1360,7 +1379,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1375,7 +1394,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1394,7 +1413,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1411,7 +1430,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1426,8 +1445,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
         },
         {
           "id": 4433287,
@@ -1445,7 +1464,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1481,7 +1500,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1500,7 +1519,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1532,23 +1551,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
-        },
-        {
-          "id": 4348700,
-          "name": "Goga Bitadze",
-          "proTeamId": 19,
-          "eligibleSlots": [
-            4,
-            9,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 13,
-          "injuryStatus": "OUT"
         },
         {
           "id": 4433247,
@@ -1566,12 +1570,30 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
+          "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 5107173,
+          "name": "Danny Wolf",
+          "proTeamId": 17,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 32,
+        "acquisitions": 33,
         "matchupAcquisitionTotals": {
           "1": 3,
           "2": 3,
@@ -1581,7 +1603,8 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 2
+          "9": 2,
+          "10": 1
         }
       }
     },
@@ -1642,7 +1665,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1691,23 +1714,6 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
-          "injuryStatus": "ACTIVE"
-        },
-        {
-          "id": 4683678,
-          "name": "Scoot Henderson",
-          "proTeamId": 22,
-          "eligibleSlots": [
-            0,
-            1,
-            5,
-            7,
-            8,
-            11,
-            12,
-            13
-          ],
           "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
@@ -1727,7 +1733,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1744,7 +1750,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1778,7 +1784,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1816,10 +1822,28 @@
           ],
           "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4873153,
+          "name": "Morez Johnson Jr.",
+          "proTeamId": 6,
+          "eligibleSlots": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 30,
+        "acquisitions": 31,
         "matchupAcquisitionTotals": {
           "1": 3,
           "2": 4,
@@ -1829,7 +1853,7 @@
           "6": 4,
           "7": 4,
           "8": 3,
-          "9": 3
+          "9": 4
         }
       }
     },
@@ -1850,8 +1874,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "OUT"
+          "lineupSlotId": 5,
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 4871145,
@@ -1884,7 +1908,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1916,7 +1940,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1933,7 +1957,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1952,7 +1976,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1971,7 +1995,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -1989,7 +2013,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2005,7 +2029,7 @@
             13,
             15
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2043,7 +2067,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2098,7 +2122,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2147,7 +2171,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2165,7 +2189,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 4,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2239,7 +2263,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2253,21 +2277,6 @@
             6,
             7,
             8,
-            10,
-            11,
-            12,
-            13
-          ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
-        },
-        {
-          "id": 4066211,
-          "name": "Robert Williams III",
-          "proTeamId": 22,
-          "eligibleSlots": [
-            4,
-            9,
             10,
             11,
             12,
@@ -2311,7 +2320,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2328,10 +2337,27 @@
           ],
           "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
+        },
+        {
+          "id": 4591725,
+          "name": "Ryan Rollins",
+          "proTeamId": 15,
+          "eligibleSlots": [
+            0,
+            1,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
+          "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 32,
+        "acquisitions": 33,
         "matchupAcquisitionTotals": {
           "1": 2,
           "2": 4,
@@ -2341,7 +2367,7 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 3
+          "9": 4
         }
       }
     },
@@ -2363,7 +2389,7 @@
             13
           ],
           "lineupSlotId": 13,
-          "injuryStatus": "OUT"
+          "injuryStatus": "DAY_TO_DAY"
         },
         {
           "id": 4396993,
@@ -2414,7 +2440,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2433,7 +2459,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2452,7 +2478,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2467,8 +2493,8 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
-          "injuryStatus": "ACTIVE"
+          "lineupSlotId": 4,
+          "injuryStatus": "OUT"
         },
         {
           "id": 4395724,
@@ -2503,7 +2529,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2518,7 +2544,7 @@
             12,
             13
           ],
-          "lineupSlotId": 4,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2533,7 +2559,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2550,7 +2576,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2569,7 +2595,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2646,7 +2672,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2680,7 +2706,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2712,7 +2738,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2732,7 +2758,7 @@
             13
           ],
           "lineupSlotId": 6,
-          "injuryStatus": "DAY_TO_DAY"
+          "injuryStatus": "ACTIVE"
         },
         {
           "id": 4277847,
@@ -2763,7 +2789,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2782,7 +2808,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2801,8 +2827,8 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
-          "injuryStatus": "DAY_TO_DAY"
+          "lineupSlotId": 13,
+          "injuryStatus": "OUT"
         },
         {
           "id": 4432165,
@@ -2818,14 +2844,15 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 5082206,
-          "name": "Brayden Burries",
-          "proTeamId": 15,
+          "id": 4066436,
+          "name": "De'Anthony Melton",
+          "proTeamId": 9,
           "eligibleSlots": [
+            0,
             1,
             5,
             7,
@@ -2834,12 +2861,29 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
+          "injuryStatus": "OUT"
+        },
+        {
+          "id": 4997536,
+          "name": "Gui Santos",
+          "proTeamId": 9,
+          "eligibleSlots": [
+            2,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 36,
+        "acquisitions": 38,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -2849,7 +2893,8 @@
           "6": 4,
           "7": 4,
           "8": 4,
-          "9": 4
+          "9": 4,
+          "10": 2
         }
       }
     },
@@ -2872,7 +2917,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 5,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2905,7 +2950,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 6,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2941,7 +2986,7 @@
             12,
             13
           ],
-          "lineupSlotId": 5,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -2996,7 +3041,7 @@
             12,
             13
           ],
-          "lineupSlotId": 6,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         },
         {
@@ -3029,7 +3074,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "OUT"
         },
         {
@@ -3067,9 +3112,9 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 4702382,
-          "name": "Tristan da Silva",
-          "proTeamId": 19,
+          "id": 4592479,
+          "name": "Julian Champagnie",
+          "proTeamId": 24,
           "eligibleSlots": [
             2,
             3,
@@ -3086,23 +3131,26 @@
           "injuryStatus": "ACTIVE"
         },
         {
-          "id": 3448,
-          "name": "Brook Lopez",
-          "proTeamId": 12,
+          "id": 4278562,
+          "name": "Paul Reed",
+          "proTeamId": 8,
           "eligibleSlots": [
+            3,
             4,
+            6,
+            8,
             9,
             10,
             11,
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "ACTIVE"
         }
       ],
       "transactionCounter": {
-        "acquisitions": 31,
+        "acquisitions": 33,
         "matchupAcquisitionTotals": {
           "1": 4,
           "2": 4,
@@ -3112,7 +3160,8 @@
           "6": 4,
           "7": 1,
           "8": 3,
-          "9": 4
+          "9": 4,
+          "10": 2
         }
       }
     }
@@ -5331,90 +5380,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 5,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 484.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 15.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 27.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 108.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 171.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 62.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 174.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 359.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 92.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 130.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 44.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.48467967
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.70769231
-            }
-          },
+          "losses": 6,
           "statBySlot": null,
           "ties": 0,
-          "wins": 4
+          "wins": 3
         },
         "tiebreak": 0.0
       },
@@ -5432,90 +5401,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 4,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 427.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 24.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 30.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 104.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 160.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 42.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 145.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 317.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 80.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 100.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 57.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.45741325
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.8
-            }
-          },
+          "losses": 3,
           "statBySlot": null,
           "ties": 0,
-          "wins": 5
+          "wins": 6
         },
         "tiebreak": 0.0
       }
@@ -5537,90 +5426,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 3,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 476.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 16.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 27.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 79.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 132.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 51.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 168.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 367.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 94.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 110.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 46.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.45776567
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.85454545
-            }
-          },
+          "losses": 2,
           "statBySlot": null,
           "ties": 0,
-          "wins": 6
+          "wins": 7
         },
         "tiebreak": 0.0
       },
@@ -5638,90 +5447,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 6,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 470.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 14.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 24.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 99.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 158.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 62.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 167.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 389.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 92.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 106.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 44.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.42930591
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.86792453
-            }
-          },
+          "losses": 7,
           "statBySlot": null,
           "ties": 0,
-          "wins": 3
+          "wins": 2
         },
         "tiebreak": 0.0
       }
@@ -5743,89 +5472,9 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 4,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 451.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 20.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 20.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 128.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 168.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 68.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 162.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 343.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 80.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 104.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 47.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.47230321
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.76923077
-            }
-          },
+          "losses": 3,
           "statBySlot": null,
-          "ties": 0,
+          "ties": 1,
           "wins": 5
         },
         "tiebreak": 0.0
@@ -5845,89 +5494,9 @@
         "pointsByStat": null,
         "cumulativeScore": {
           "losses": 5,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 472.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 8.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 19.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 99.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 149.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 63.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 157.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 358.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 106.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 128.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 52.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.43854749
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.828125
-            }
-          },
           "statBySlot": null,
-          "ties": 0,
-          "wins": 4
+          "ties": 1,
+          "wins": 3
         },
         "tiebreak": 0.0
       }
@@ -5949,90 +5518,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 7,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 328.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 5.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 16.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 91.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 103.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 39.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 120.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 267.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 56.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 70.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 32.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.4494382
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.8
-            }
-          },
+          "losses": 8,
           "statBySlot": null,
           "ties": 0,
-          "wins": 2
+          "wins": 1
         },
         "tiebreak": 0.0
       },
@@ -6050,90 +5539,10 @@
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 2,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 470.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 19.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 53.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 146.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 189.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 63.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 164.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 347.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 106.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 135.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 36.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.47262248
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.78518519
-            }
-          },
+          "losses": 1,
           "statBySlot": null,
           "ties": 0,
-          "wins": 7
+          "wins": 8
         },
         "tiebreak": 0.0
       }
@@ -6156,86 +5565,6 @@
         "pointsByStat": null,
         "cumulativeScore": {
           "losses": 5,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 448.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 17.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 22.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 89.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 109.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 55.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 156.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 333.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 81.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 106.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 55.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.46846847
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.76415094
-            }
-          },
           "statBySlot": null,
           "ties": 0,
           "wins": 4
@@ -6257,86 +5586,6 @@
         "pointsByStat": null,
         "cumulativeScore": {
           "losses": 4,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 338.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 32.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 28.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 72.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 162.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 42.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 125.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 241.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 50.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 67.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 38.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.5186722
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.74626866
-            }
-          },
           "statBySlot": null,
           "ties": 0,
           "wins": 5
@@ -6362,86 +5611,6 @@
         "pointsByStat": null,
         "cumulativeScore": {
           "losses": 4,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 518.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 25.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 20.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 121.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 175.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 63.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 194.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 399.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 87.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 105.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 43.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.48621554
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.82857143
-            }
-          },
           "statBySlot": null,
           "ties": 0,
           "wins": 5
@@ -6463,86 +5632,6 @@
         "pointsByStat": null,
         "cumulativeScore": {
           "losses": 5,
-          "scoreByStat": {
-            "0": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 504.0
-            },
-            "1": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 20.0
-            },
-            "2": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 22.0
-            },
-            "3": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 115.0
-            },
-            "6": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 149.0
-            },
-            "11": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 60.0
-            },
-            "13": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 170.0
-            },
-            "14": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 355.0
-            },
-            "15": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 99.0
-            },
-            "16": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": null,
-              "score": 118.0
-            },
-            "17": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 65.0
-            },
-            "19": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.47887324
-            },
-            "20": {
-              "ineligible": false,
-              "rank": 0.0,
-              "result": "WIN",
-              "score": 0.83898305
-            }
-          },
           "statBySlot": null,
           "ties": 0,
           "wins": 4
@@ -6556,17 +5645,191 @@
       "home": {
         "teamId": 15,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 17,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -6576,17 +5839,191 @@
       "home": {
         "teamId": 6,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 16,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -6596,17 +6033,191 @@
       "home": {
         "teamId": 10,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 5,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -6616,17 +6227,191 @@
       "home": {
         "teamId": 7,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 12,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -6636,17 +6421,191 @@
       "home": {
         "teamId": 14,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 9,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -6656,17 +6615,191 @@
       "home": {
         "teamId": 8,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       },
       "away": {
         "teamId": 1,
         "totalPoints": 0.0,
-        "pointsByScoringPeriod": null,
+        "pointsByScoringPeriod": {
+          "63": 0.0
+        },
         "pointsByStat": null,
-        "cumulativeScore": null,
+        "cumulativeScore": {
+          "losses": 0,
+          "scoreByStat": {
+            "0": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "1": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "2": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "3": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "6": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "11": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "13": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "14": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "15": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "16": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": null,
+              "score": 0.0
+            },
+            "17": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "19": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            },
+            "20": {
+              "ineligible": false,
+              "rank": 0.0,
+              "result": "TIE",
+              "score": 0.0
+            }
+          },
+          "statBySlot": null,
+          "ties": 9,
+          "wins": 0
+        },
         "tiebreak": 0.0
       }
     },
@@ -7272,212 +7405,200 @@
     }
   ],
   "currentMatchup": {
-    "matchupPeriodId": 9,
+    "matchupPeriodId": 10,
     "myTeamId": 14,
-    "opponentTeamId": 8,
-    "opponentName": "Croque Madame",
+    "opponentTeamId": 9,
+    "opponentName": "Michael's Magnificent Team",
     "matchup": {
-      "id": 54,
-      "matchupPeriodId": 9,
+      "id": 59,
+      "matchupPeriodId": 10,
       "home": {
-        "teamId": 8,
+        "teamId": 14,
         "totalPoints": 0.0,
         "pointsByScoringPeriod": {
-          "56": 0.0,
-          "57": 0.0,
-          "58": 0.0,
-          "59": 0.0,
-          "60": 0.0,
-          "61": 0.0,
-          "62": 0.0
+          "63": 0.0
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 4,
+          "losses": 0,
           "scoreByStat": {
             "0": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 518.0
+              "result": "TIE",
+              "score": 0.0
             },
             "1": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 25.0
+              "result": "TIE",
+              "score": 0.0
             },
             "2": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 20.0
+              "result": "TIE",
+              "score": 0.0
             },
             "3": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 121.0
+              "result": "TIE",
+              "score": 0.0
             },
             "6": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 175.0
+              "result": "TIE",
+              "score": 0.0
             },
             "11": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 63.0
+              "result": "TIE",
+              "score": 0.0
             },
             "13": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 194.0
+              "score": 0.0
             },
             "14": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 399.0
+              "score": 0.0
             },
             "15": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 87.0
+              "score": 0.0
             },
             "16": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 105.0
+              "score": 0.0
             },
             "17": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 43.0
+              "result": "TIE",
+              "score": 0.0
             },
             "19": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 0.48621554
+              "result": "TIE",
+              "score": 0.0
             },
             "20": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.82857143
+              "result": "TIE",
+              "score": 0.0
             }
           },
           "statBySlot": null,
-          "ties": 0,
-          "wins": 5
+          "ties": 9,
+          "wins": 0
         },
         "tiebreak": 0.0
       },
       "away": {
-        "teamId": 14,
+        "teamId": 9,
         "totalPoints": 0.0,
         "pointsByScoringPeriod": {
-          "56": 0.0,
-          "57": 0.0,
-          "58": 0.0,
-          "59": 0.0,
-          "60": 0.0,
-          "61": 0.0,
-          "62": 0.0
+          "63": 0.0
         },
         "pointsByStat": null,
         "cumulativeScore": {
-          "losses": 5,
+          "losses": 0,
           "scoreByStat": {
             "0": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 504.0
+              "result": "TIE",
+              "score": 0.0
             },
             "1": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 20.0
+              "result": "TIE",
+              "score": 0.0
             },
             "2": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 22.0
+              "result": "TIE",
+              "score": 0.0
             },
             "3": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 115.0
+              "result": "TIE",
+              "score": 0.0
             },
             "6": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 149.0
+              "result": "TIE",
+              "score": 0.0
             },
             "11": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 60.0
+              "result": "TIE",
+              "score": 0.0
             },
             "13": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 170.0
+              "score": 0.0
             },
             "14": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 355.0
+              "score": 0.0
             },
             "15": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 99.0
+              "score": 0.0
             },
             "16": {
               "ineligible": false,
               "rank": 0.0,
               "result": null,
-              "score": 118.0
+              "score": 0.0
             },
             "17": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 65.0
+              "result": "TIE",
+              "score": 0.0
             },
             "19": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "LOSS",
-              "score": 0.47887324
+              "result": "TIE",
+              "score": 0.0
             },
             "20": {
               "ineligible": false,
               "rank": 0.0,
-              "result": "WIN",
-              "score": 0.83898305
+              "result": "TIE",
+              "score": 0.0
             }
           },
           "statBySlot": null,
-          "ties": 0,
-          "wins": 4
+          "ties": 9,
+          "wins": 0
         },
         "tiebreak": 0.0
       }
@@ -7485,20 +7606,20 @@
     "status": "FOUND",
     "acquisitions": {
       "myTeam": {
-        "matchupPeriodId": 9,
+        "matchupPeriodId": 10,
         "limit": 4,
-        "used": 3,
-        "remaining": 1,
+        "used": null,
+        "remaining": null,
         "unlimited": false,
         "limitPerScoringPeriod": false,
-        "status": "VERIFIED_FIELDS",
+        "status": "USED_COUNT_UNAVAILABLE",
         "source": "teams[].transactionCounter.matchupAcquisitionTotals"
       },
       "opponent": {
-        "matchupPeriodId": 9,
+        "matchupPeriodId": 10,
         "limit": 4,
-        "used": 4,
-        "remaining": 0,
+        "used": 1,
+        "remaining": 3,
         "unlimited": false,
         "limitPerScoringPeriod": false,
         "status": "VERIFIED_FIELDS",
@@ -7507,108 +7628,108 @@
     },
     "categoryTotals": {
       "myTeam": {
-        "FG%": 0.47887324,
-        "FT%": 0.83898305,
-        "3PM": 65.0,
-        "PTS": 504.0,
-        "REB": 149.0,
-        "AST": 115.0,
-        "STL": 22.0,
-        "BLK": 20.0,
-        "TO": 60.0,
-        "FGM": 170.0,
-        "FGA": 355.0,
-        "FTM": 99.0,
-        "FTA": 118.0
+        "FG%": 0.0,
+        "FT%": 0.0,
+        "3PM": 0.0,
+        "PTS": 0.0,
+        "REB": 0.0,
+        "AST": 0.0,
+        "STL": 0.0,
+        "BLK": 0.0,
+        "TO": 0.0,
+        "FGM": 0.0,
+        "FGA": 0.0,
+        "FTM": 0.0,
+        "FTA": 0.0
       },
       "opponent": {
-        "FG%": 0.48621554,
-        "FT%": 0.82857143,
-        "3PM": 43.0,
-        "PTS": 518.0,
-        "REB": 175.0,
-        "AST": 121.0,
-        "STL": 20.0,
-        "BLK": 25.0,
-        "TO": 63.0,
-        "FGM": 194.0,
-        "FGA": 399.0,
-        "FTM": 87.0,
-        "FTA": 105.0
+        "FG%": 0.0,
+        "FT%": 0.0,
+        "3PM": 0.0,
+        "PTS": 0.0,
+        "REB": 0.0,
+        "AST": 0.0,
+        "STL": 0.0,
+        "BLK": 0.0,
+        "TO": 0.0,
+        "FGM": 0.0,
+        "FGA": 0.0,
+        "FTM": 0.0,
+        "FTA": 0.0
       }
     },
     "categories": {
       "FG%": {
         "statId": 19,
-        "myValue": 0.47887324,
-        "opponentValue": 0.48621554,
-        "difference": -0.007342300000000024,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "LOSS"
+        "result": "TIE"
       },
       "FT%": {
         "statId": 20,
-        "myValue": 0.83898305,
-        "opponentValue": 0.82857143,
-        "difference": 0.010411619999999955,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "WIN"
+        "result": "TIE"
       },
       "3PM": {
         "statId": 17,
-        "myValue": 65.0,
-        "opponentValue": 43.0,
-        "difference": 22.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "WIN"
+        "result": "TIE"
       },
       "PTS": {
         "statId": 0,
-        "myValue": 504.0,
-        "opponentValue": 518.0,
-        "difference": -14.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "LOSS"
+        "result": "TIE"
       },
       "REB": {
         "statId": 6,
-        "myValue": 149.0,
-        "opponentValue": 175.0,
-        "difference": -26.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "LOSS"
+        "result": "TIE"
       },
       "AST": {
         "statId": 3,
-        "myValue": 115.0,
-        "opponentValue": 121.0,
-        "difference": -6.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "LOSS"
+        "result": "TIE"
       },
       "STL": {
         "statId": 2,
-        "myValue": 22.0,
-        "opponentValue": 20.0,
-        "difference": 2.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "WIN"
+        "result": "TIE"
       },
       "BLK": {
         "statId": 1,
-        "myValue": 20.0,
-        "opponentValue": 25.0,
-        "difference": -5.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": false,
-        "result": "LOSS"
+        "result": "TIE"
       },
       "TO": {
         "statId": 11,
-        "myValue": 60.0,
-        "opponentValue": 63.0,
-        "difference": -3.0,
+        "myValue": 0.0,
+        "opponentValue": 0.0,
+        "difference": 0.0,
         "lowerIsBetter": true,
-        "result": "WIN"
+        "result": "TIE"
       }
     },
     "categoryDataStatus": "COMPLETE",
@@ -7824,5 +7945,7 @@
     ],
     "waiverProcessHour": 11
   },
-  "collectionWarnings": []
+  "collectionWarnings": [
+    "ACQUISITIONS_INCOMPLETE_DO_NOT_ASSUME_ZERO"
+  ]
 }
