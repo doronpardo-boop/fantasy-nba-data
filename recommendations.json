@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T06:40:09.046471-05:00",
+  "generatedAt": "2026-12-27T06:47:07.205306-05:00",
   "leagueId": "88735",
   "window": {
-    "start": "2026-12-26",
-    "end": "2026-12-27"
+    "start": "2026-12-28",
+    "end": "2027-01-03"
   },
   "team": "Harden My Balls",
   "teamId": 14,
@@ -15,9 +15,12 @@
       "id": 4432816,
       "proTeamId": 16,
       "mappedNBATeam": "MIN",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -55,10 +58,11 @@
       "id": 3149673,
       "proTeamId": 11,
       "mappedNBATeam": "IND",
-      "scheduledGames": 2,
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -98,9 +102,12 @@
       "id": 3992,
       "proTeamId": 5,
       "mappedNBATeam": "CLE",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -140,10 +147,11 @@
       "id": 4017837,
       "proTeamId": 11,
       "mappedNBATeam": "IND",
-      "scheduledGames": 2,
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -181,9 +189,12 @@
       "id": 4395628,
       "proTeamId": 3,
       "mappedNBATeam": "NOP",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26"
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -226,8 +237,8 @@
       "mappedNBATeam": "MEM",
       "scheduledGames": 2,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
       "eligibleSlots": [
@@ -267,9 +278,11 @@
       "id": 4711294,
       "proTeamId": 4,
       "mappedNBATeam": "CHI",
-      "scheduledGames": 1,
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-26"
+        "2026-12-29",
+        "2026-12-30",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -311,10 +324,12 @@
       "id": 4566434,
       "proTeamId": 19,
       "mappedNBATeam": "ORL",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
       "eligibleSlots": [
@@ -356,9 +371,12 @@
       "id": 3064440,
       "proTeamId": 23,
       "mappedNBATeam": "SAC",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -400,9 +418,11 @@
       "id": 3062679,
       "proTeamId": 18,
       "mappedNBATeam": "NYK",
-      "scheduledGames": 1,
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-27"
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -444,9 +464,11 @@
       "id": 4395626,
       "proTeamId": 4,
       "mappedNBATeam": "CHI",
-      "scheduledGames": 1,
+      "scheduledGames": 3,
       "scheduledDates": [
-        "2026-12-26"
+        "2026-12-29",
+        "2026-12-30",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -484,9 +506,12 @@
       "id": 4591725,
       "proTeamId": 15,
       "mappedNBATeam": "MIL",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -526,9 +551,12 @@
       "id": 4432241,
       "proTeamId": 28,
       "mappedNBATeam": "TOR",
-      "scheduledGames": 1,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26"
+        "2026-12-28",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -562,16 +590,24 @@
       }
     },
     {
-      "name": "Mitchell Robinson",
-      "id": 4351852,
-      "proTeamId": 2,
-      "mappedNBATeam": "BOS",
-      "scheduledGames": null,
-      "scheduledDates": [],
+      "name": "Kelly Oubre Jr.",
+      "id": 3133603,
+      "proTeamId": 11,
+      "mappedNBATeam": "IND",
+      "scheduledGames": 3,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02"
+      ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
-        4,
-        9,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
         10,
         11,
         12,
@@ -580,38 +616,87 @@
       "percentOwned": null,
       "availability": null,
       "projection": {
-        "bmPlayerId": "5706",
-        "projectionGames": 62.0,
+        "bmPlayerId": "5039",
+        "projectionGames": 71.0,
         "perGame": {
-          "PTS": 9.1774,
-          "3PM": 0.0,
-          "REB": 9.3548,
-          "AST": 1.0645,
-          "STL": 1.2258,
-          "BLK": 1.4355,
-          "TO": 0.8387,
-          "FGM": 3.9677,
-          "FGA": 5.4516,
-          "FTM": 1.2419,
-          "FTA": 2.5
+          "PTS": 12.3662,
+          "3PM": 1.338,
+          "REB": 3.7606,
+          "AST": 1.2254,
+          "STL": 1.0986,
+          "BLK": 0.3239,
+          "TO": 1.0704,
+          "FGM": 4.5915,
+          "FGA": 9.7746,
+          "FTM": 1.8451,
+          "FTA": 2.4507
         },
-        "seasonFGPct": 72.78,
-        "seasonFTPct": 49.68
+        "seasonFGPct": 46.97,
+        "seasonFTPct": 75.29
       }
     }
   ],
   "freeAgentWatchlistBySchedule": [
     {
-      "name": "CJ McCollum",
-      "id": 2490149,
-      "proTeamId": 1,
-      "mappedNBATeam": "ATL",
-      "scheduledGames": 2,
+      "name": "Jonathan Kuminga",
+      "id": 4433247,
+      "proTeamId": 16,
+      "mappedNBATeam": "MIN",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
-      "injuryStatus": "OUT",
+      "injuryStatus": "DAY_TO_DAY",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 59.98,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6289",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 13.6667,
+          "3PM": 1.0758,
+          "REB": 5.6515,
+          "AST": 2.8333,
+          "STL": 0.9848,
+          "BLK": 0.4242,
+          "TO": 1.8788,
+          "FGM": 5.0758,
+          "FGA": 10.7424,
+          "FTM": 2.4394,
+          "FTA": 3.4394
+        },
+        "seasonFGPct": 47.25,
+        "seasonFTPct": 70.93
+      }
+    },
+    {
+      "name": "Reed Sheppard",
+      "id": 4711272,
+      "proTeamId": 10,
+      "mappedNBATeam": "HOU",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
       "eligibleSlots": [
         0,
         1,
@@ -622,26 +707,167 @@
         12,
         13
       ],
-      "percentOwned": 55.57,
+      "percentOwned": 46.22,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "3723",
+        "bmPlayerId": "6936",
         "projectionGames": 70.0,
         "perGame": {
-          "PTS": 19.0857,
-          "3PM": 2.6429,
-          "REB": 2.9286,
-          "AST": 4.7857,
-          "STL": 0.8714,
-          "BLK": 0.4286,
-          "TO": 1.8,
-          "FGM": 7.2857,
-          "FGA": 16.1857,
-          "FTM": 1.8714,
-          "FTA": 2.4286
+          "PTS": 11.3,
+          "3PM": 2.4857,
+          "REB": 2.4571,
+          "AST": 2.4,
+          "STL": 1.1571,
+          "BLK": 0.5714,
+          "TO": 1.0286,
+          "FGM": 4.0286,
+          "FGA": 9.1714,
+          "FTM": 0.7571,
+          "FTA": 0.9143
         },
-        "seasonFGPct": 45.01,
-        "seasonFTPct": 77.06
+        "seasonFGPct": 43.93,
+        "seasonFTPct": 82.81
+      }
+    },
+    {
+      "name": "DeMar DeRozan",
+      "id": 3978,
+      "proTeamId": 7,
+      "mappedNBATeam": "DEN",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 44.84,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "3006",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 14.5634,
+          "3PM": 0.4648,
+          "REB": 2.3521,
+          "AST": 3.7746,
+          "STL": 0.7042,
+          "BLK": 0.2817,
+          "TO": 1.2113,
+          "FGM": 5.1831,
+          "FGA": 10.7183,
+          "FTM": 3.7324,
+          "FTA": 4.2958
+        },
+        "seasonFGPct": 48.36,
+        "seasonFTPct": 86.89
+      }
+    },
+    {
+      "name": "Tobias Harris",
+      "id": 6440,
+      "proTeamId": 24,
+      "mappedNBATeam": "SAS",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 43.02,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "3367",
+        "projectionGames": 69.0,
+        "perGame": {
+          "PTS": 11.058,
+          "3PM": 1.0145,
+          "REB": 4.7826,
+          "AST": 2.2464,
+          "STL": 0.913,
+          "BLK": 0.4638,
+          "TO": 0.8841,
+          "FGM": 4.2319,
+          "FGA": 9.1014,
+          "FTM": 1.5797,
+          "FTA": 1.8261
+        },
+        "seasonFGPct": 46.5,
+        "seasonFTPct": 86.51
+      }
+    },
+    {
+      "name": "Julian Champagnie",
+      "id": 4592479,
+      "proTeamId": 24,
+      "mappedNBATeam": "SAS",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 41.22,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6566",
+        "projectionGames": 70.0,
+        "perGame": {
+          "PTS": 10.4286,
+          "3PM": 2.3143,
+          "REB": 4.9286,
+          "AST": 1.4714,
+          "STL": 0.6429,
+          "BLK": 0.5,
+          "TO": 0.7143,
+          "FGM": 3.6,
+          "FGA": 8.1,
+          "FTM": 0.9143,
+          "FTA": 1.0571
+        },
+        "seasonFGPct": 44.44,
+        "seasonFTPct": 86.49
       }
     },
     {
@@ -649,10 +875,12 @@
       "id": 3064290,
       "proTeamId": 12,
       "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -665,7 +893,7 @@
         12,
         13
       ],
-      "percentOwned": 36.24,
+      "percentOwned": 36.74,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3920",
@@ -688,14 +916,63 @@
       }
     },
     {
+      "name": "Quentin Grimes",
+      "id": 4397014,
+      "proTeamId": 13,
+      "mappedNBATeam": "LAL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 35.82,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6322",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 12.6056,
+          "3PM": 1.5775,
+          "REB": 3.338,
+          "AST": 2.4789,
+          "STL": 0.8169,
+          "BLK": 0.3099,
+          "TO": 1.3662,
+          "FGM": 4.5634,
+          "FGA": 9.6479,
+          "FTM": 1.9014,
+          "FTA": 2.3099
+        },
+        "seasonFGPct": 47.3,
+        "seasonFTPct": 82.32
+      }
+    },
+    {
       "name": "Nikola Vucevic",
       "id": 6478,
       "proTeamId": 19,
       "mappedNBATeam": "ORL",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -706,7 +983,7 @@
         12,
         13
       ],
-      "percentOwned": 33.76,
+      "percentOwned": 34.73,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3404",
@@ -729,16 +1006,108 @@
       }
     },
     {
+      "name": "Jalen Williams",
+      "id": 4593803,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 33.3,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6518",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 20.7424,
+          "3PM": 1.197,
+          "REB": 5.0606,
+          "AST": 4.9091,
+          "STL": 1.4394,
+          "BLK": 0.3939,
+          "TO": 2.0,
+          "FGM": 7.8636,
+          "FGA": 15.4848,
+          "FTM": 3.8182,
+          "FTA": 4.6364
+        },
+        "seasonFGPct": 50.78,
+        "seasonFTPct": 82.35
+      }
+    },
+    {
+      "name": "Myles Turner",
+      "id": 3133628,
+      "proTeamId": 15,
+      "mappedNBATeam": "MIL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 31.7,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5053",
+        "projectionGames": 70.0,
+        "perGame": {
+          "PTS": 14.1286,
+          "3PM": 2.1714,
+          "REB": 6.1,
+          "AST": 1.5571,
+          "STL": 0.8,
+          "BLK": 1.9429,
+          "TO": 1.5429,
+          "FGM": 4.9,
+          "FGA": 10.7286,
+          "FTM": 2.1571,
+          "FTA": 2.9143
+        },
+        "seasonFGPct": 45.67,
+        "seasonFTPct": 74.02
+      }
+    },
+    {
       "name": "Kevin Porter Jr.",
       "id": 4397140,
       "proTeamId": 19,
       "mappedNBATeam": "ORL",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "DAY_TO_DAY",
       "eligibleSlots": [
         0,
         1,
@@ -749,152 +1118,200 @@
         12,
         13
       ],
-      "percentOwned": 31.79,
+      "percentOwned": 31.35,
       "availability": "FREEAGENT",
       "projection": null
     },
     {
-      "name": "Egor Demin",
-      "id": 5175643,
-      "proTeamId": 17,
-      "mappedNBATeam": "BKN",
-      "scheduledGames": 2,
+      "name": "Keegan Murray",
+      "id": 4594327,
+      "proTeamId": 23,
+      "mappedNBATeam": "SAC",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 26.01,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "7152",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 16.5152,
-          "3PM": 3.3333,
-          "REB": 3.6212,
-          "AST": 3.4242,
-          "STL": 1.0,
-          "BLK": 0.4394,
-          "TO": 1.4848,
-          "FGM": 5.5,
-          "FGA": 13.1818,
-          "FTM": 2.1818,
-          "FTA": 2.6364
-        },
-        "seasonFGPct": 41.72,
-        "seasonFTPct": 82.76
-      }
-    },
-    {
-      "name": "Kelly Oubre Jr.",
-      "id": 3133603,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 19.23,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5039",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 12.3662,
-          "3PM": 1.338,
-          "REB": 3.7606,
-          "AST": 1.2254,
-          "STL": 1.0986,
-          "BLK": 0.3239,
-          "TO": 1.0704,
-          "FGM": 4.5915,
-          "FGA": 9.7746,
-          "FTM": 1.8451,
-          "FTA": 2.4507
-        },
-        "seasonFGPct": 46.97,
-        "seasonFTPct": 75.29
-      }
-    },
-    {
-      "name": "Aaron Wiggins",
-      "id": 4397183,
-      "proTeamId": 1,
-      "mappedNBATeam": "ATL",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
       "eligibleSlots": [
-        1,
         2,
-        5,
+        3,
         6,
         7,
         8,
+        9,
         10,
         11,
         12,
         13
       ],
-      "percentOwned": 18.44,
+      "percentOwned": 27.02,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6339",
-        "projectionGames": 70.0,
+        "bmPlayerId": "6502",
+        "projectionGames": 71.0,
         "perGame": {
-          "PTS": 12.8143,
-          "3PM": 1.8286,
-          "REB": 3.4714,
-          "AST": 2.0429,
-          "STL": 1.2143,
-          "BLK": 0.4714,
-          "TO": 1.5143,
-          "FGM": 4.9429,
-          "FGA": 10.9429,
-          "FTM": 1.1,
-          "FTA": 1.4286
+          "PTS": 13.2254,
+          "3PM": 1.507,
+          "REB": 5.338,
+          "AST": 1.8732,
+          "STL": 0.9859,
+          "BLK": 1.0423,
+          "TO": 1.2535,
+          "FGM": 5.0704,
+          "FGA": 11.1127,
+          "FTM": 1.5775,
+          "FTA": 2.0
         },
-        "seasonFGPct": 45.17,
-        "seasonFTPct": 77.0
+        "seasonFGPct": 45.63,
+        "seasonFTPct": 78.87
       }
     },
     {
-      "name": "Jordan Poole",
-      "id": 4277956,
-      "proTeamId": 17,
-      "mappedNBATeam": "BKN",
-      "scheduledGames": 2,
+      "name": "Ajay Mitchell",
+      "id": 4900671,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 25.32,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6973",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 12.6338,
+          "3PM": 1.338,
+          "REB": 3.2254,
+          "AST": 3.662,
+          "STL": 1.169,
+          "BLK": 0.3239,
+          "TO": 1.2535,
+          "FGM": 4.6901,
+          "FGA": 9.7324,
+          "FTM": 1.9155,
+          "FTA": 2.2394
+        },
+        "seasonFGPct": 48.19,
+        "seasonFTPct": 85.53
+      }
+    },
+    {
+      "name": "Brayden Burries",
+      "id": 5082206,
+      "proTeamId": 15,
+      "mappedNBATeam": "MIL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 21.82,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "7397",
+        "projectionGames": 70.0,
+        "perGame": {
+          "PTS": 11.3857,
+          "3PM": 1.3571,
+          "REB": 3.0429,
+          "AST": 2.5714,
+          "STL": 0.8571,
+          "BLK": 0.1857,
+          "TO": 1.5714,
+          "FGM": 4.2571,
+          "FGA": 9.8143,
+          "FTM": 1.5143,
+          "FTA": 1.9571
+        },
+        "seasonFGPct": 43.38,
+        "seasonFTPct": 77.37
+      }
+    },
+    {
+      "name": "Bones Hyland",
+      "id": 4592492,
+      "proTeamId": 16,
+      "mappedNBATeam": "MIN",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 17.76,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6293",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 8.8592,
+          "3PM": 1.7887,
+          "REB": 2.0282,
+          "AST": 2.4507,
+          "STL": 0.7465,
+          "BLK": 0.2676,
+          "TO": 0.9718,
+          "FGM": 2.9859,
+          "FGA": 6.9437,
+          "FTM": 1.0986,
+          "FTA": 1.3944
+        },
+        "seasonFGPct": 43.0,
+        "seasonFTPct": 78.79
+      }
+    },
+    {
+      "name": "Collin Sexton",
+      "id": 4277811,
+      "proTeamId": 13,
+      "mappedNBATeam": "LAL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -907,80 +1324,221 @@
         12,
         13
       ],
-      "percentOwned": 12.58,
+      "percentOwned": 16.7,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "5936",
-        "projectionGames": 70.0,
-        "perGame": {
-          "PTS": 10.0857,
-          "3PM": 1.9286,
-          "REB": 1.7429,
-          "AST": 2.2286,
-          "STL": 0.5,
-          "BLK": 0.2857,
-          "TO": 1.3714,
-          "FGM": 3.2571,
-          "FGA": 8.1571,
-          "FTM": 1.6429,
-          "FTA": 1.8714
-        },
-        "seasonFGPct": 39.93,
-        "seasonFTPct": 87.79
-      }
-    },
-    {
-      "name": "Scoot Henderson",
-      "id": 4683678,
-      "proTeamId": 22,
-      "mappedNBATeam": "POR",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 10.46,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6729",
+        "bmPlayerId": "5677",
         "projectionGames": 66.0,
         "perGame": {
-          "PTS": 13.8788,
-          "3PM": 1.8788,
-          "REB": 2.7424,
-          "AST": 3.6212,
-          "STL": 0.9242,
-          "BLK": 0.2273,
-          "TO": 1.9545,
+          "PTS": 13.3939,
+          "3PM": 1.5,
+          "REB": 2.0,
+          "AST": 2.1364,
+          "STL": 0.7273,
+          "BLK": 0.0909,
+          "TO": 1.3636,
           "FGM": 4.8485,
-          "FGA": 11.5303,
-          "FTM": 2.303,
-          "FTA": 2.7727
+          "FGA": 9.9848,
+          "FTM": 2.197,
+          "FTA": 2.5909
         },
-        "seasonFGPct": 42.05,
-        "seasonFTPct": 83.06
+        "seasonFGPct": 48.56,
+        "seasonFTPct": 84.8
       }
     },
     {
-      "name": "Jaxson Hayes",
-      "id": 4397077,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
+      "name": "Donte DiVincenzo",
+      "id": 3934673,
+      "proTeamId": 16,
+      "mappedNBATeam": "MIN",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 15.37,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5700",
+        "projectionGames": 2.0,
+        "perGame": {
+          "PTS": 7.5,
+          "3PM": 2.0,
+          "REB": 2.5,
+          "AST": 2.0,
+          "STL": 1.0,
+          "BLK": 0.5,
+          "TO": 1.0,
+          "FGM": 2.5,
+          "FGA": 6.0,
+          "FTM": 0.5,
+          "FTA": 0.5
+        },
+        "seasonFGPct": 41.67,
+        "seasonFTPct": 100.0
+      }
+    },
+    {
+      "name": "De'Andre Hunter",
+      "id": 4065732,
+      "proTeamId": 23,
+      "mappedNBATeam": "SAC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 13.35,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6047",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 11.3788,
+          "3PM": 1.5,
+          "REB": 3.6364,
+          "AST": 1.697,
+          "STL": 0.7576,
+          "BLK": 0.1667,
+          "TO": 1.303,
+          "FGM": 3.7273,
+          "FGA": 8.5152,
+          "FTM": 2.4242,
+          "FTA": 2.8182
+        },
+        "seasonFGPct": 43.77,
+        "seasonFTPct": 86.02
+      }
+    },
+    {
+      "name": "Alex Caruso",
+      "id": 2991350,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 12.56,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5274",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 5.7879,
+          "3PM": 1.1364,
+          "REB": 2.4545,
+          "AST": 1.8939,
+          "STL": 1.1364,
+          "BLK": 0.3485,
+          "TO": 0.803,
+          "FGM": 2.0303,
+          "FGA": 4.8788,
+          "FTM": 0.5909,
+          "FTA": 0.7273
+        },
+        "seasonFGPct": 41.61,
+        "seasonFTPct": 81.25
+      }
+    },
+    {
+      "name": "Oso Ighodaro",
+      "id": 4601023,
+      "proTeamId": 21,
+      "mappedNBATeam": "PHX",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 11.67,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6975",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 7.6338,
+          "3PM": 0.0,
+          "REB": 5.4085,
+          "AST": 2.831,
+          "STL": 0.9014,
+          "BLK": 0.8732,
+          "TO": 1.0845,
+          "FGM": 3.3944,
+          "FGA": 5.0986,
+          "FTM": 0.8451,
+          "FTA": 1.831
+        },
+        "seasonFGPct": 66.57,
+        "seasonFTPct": 46.15
+      }
+    },
+    {
+      "name": "Mitchell Robinson",
+      "id": 4351852,
+      "proTeamId": 2,
+      "mappedNBATeam": "BOS",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -991,112 +1549,118 @@
         12,
         13
       ],
-      "percentOwned": 9.0,
+      "percentOwned": 10.19,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6079",
-        "projectionGames": 71.0,
+        "bmPlayerId": "5706",
+        "projectionGames": 62.0,
         "perGame": {
-          "PTS": 8.5915,
-          "3PM": 0.0282,
-          "REB": 5.3239,
-          "AST": 1.1268,
-          "STL": 0.5915,
-          "BLK": 1.169,
-          "TO": 0.6901,
-          "FGM": 3.507,
-          "FGA": 4.7465,
-          "FTM": 1.5493,
-          "FTA": 2.3662
+          "PTS": 9.1774,
+          "3PM": 0.0,
+          "REB": 9.3548,
+          "AST": 1.0645,
+          "STL": 1.2258,
+          "BLK": 1.4355,
+          "TO": 0.8387,
+          "FGM": 3.9677,
+          "FGA": 5.4516,
+          "FTM": 1.2419,
+          "FTA": 2.5
         },
-        "seasonFGPct": 73.89,
-        "seasonFTPct": 65.48
+        "seasonFGPct": 72.78,
+        "seasonFTPct": 49.68
       }
     },
     {
-      "name": "T.J. McConnell",
-      "id": 2530530,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 2,
+      "name": "Kyle Kuzma",
+      "id": 3134907,
+      "proTeamId": 15,
+      "mappedNBATeam": "MIL",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "OUT",
       "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 7.65,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5098",
-        "projectionGames": 67.0,
-        "perGame": {
-          "PTS": 8.194,
-          "3PM": 0.209,
-          "REB": 2.0746,
-          "AST": 4.8209,
-          "STL": 0.8507,
-          "BLK": 0.209,
-          "TO": 1.0896,
-          "FGM": 3.6866,
-          "FGA": 6.9403,
-          "FTM": 0.6119,
-          "FTA": 0.7612
-        },
-        "seasonFGPct": 53.12,
-        "seasonFTPct": 80.39
-      }
-    },
-    {
-      "name": "Brice Sensabaugh",
-      "id": 5105839,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
         2,
-        5,
+        3,
         6,
         7,
         8,
+        9,
         10,
         11,
         12,
         13
       ],
-      "percentOwned": 7.61,
+      "percentOwned": 9.84,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6743",
+        "bmPlayerId": "5473",
+        "projectionGames": 55.0,
+        "perGame": {
+          "PTS": 12.8909,
+          "3PM": 1.3818,
+          "REB": 5.0727,
+          "AST": 2.5273,
+          "STL": 0.6727,
+          "BLK": 0.3455,
+          "TO": 1.8,
+          "FGM": 4.9091,
+          "FGA": 10.4727,
+          "FTM": 1.6909,
+          "FTA": 2.4182
+        },
+        "seasonFGPct": 46.88,
+        "seasonFTPct": 69.92
+      }
+    },
+    {
+      "name": "Malik Monk",
+      "id": 4066262,
+      "proTeamId": 23,
+      "mappedNBATeam": "SAC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 8.74,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5458",
         "projectionGames": 66.0,
         "perGame": {
-          "PTS": 9.9394,
-          "3PM": 1.5455,
-          "REB": 2.2273,
-          "AST": 1.5303,
-          "STL": 0.5455,
-          "BLK": 0.1212,
-          "TO": 1.4091,
-          "FGM": 3.6061,
-          "FGA": 7.6364,
-          "FTM": 1.1818,
-          "FTA": 1.4545
+          "PTS": 11.8636,
+          "3PM": 1.803,
+          "REB": 1.7727,
+          "AST": 3.9697,
+          "STL": 0.5303,
+          "BLK": 0.3939,
+          "TO": 1.6364,
+          "FGM": 4.2121,
+          "FGA": 9.3636,
+          "FTM": 1.6364,
+          "FTA": 1.8788
         },
-        "seasonFGPct": 47.22,
-        "seasonFTPct": 81.25
+        "seasonFGPct": 44.98,
+        "seasonFTPct": 87.1
       }
     },
     {
@@ -1104,10 +1668,12 @@
       "id": 5254165,
       "proTeamId": 12,
       "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -1120,7 +1686,7 @@
         12,
         13
       ],
-      "percentOwned": 7.61,
+      "percentOwned": 7.66,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7430",
@@ -1143,57 +1709,16 @@
       }
     },
     {
-      "name": "Obi Toppin",
-      "id": 4278355,
-      "proTeamId": 11,
-      "mappedNBATeam": "IND",
-      "scheduledGames": 2,
+      "name": "Yves Missi",
+      "id": 5061589,
+      "proTeamId": 3,
+      "mappedNBATeam": "NOP",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        3,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 7.16,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6148",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 11.7746,
-          "3PM": 1.4789,
-          "REB": 4.493,
-          "AST": 1.7324,
-          "STL": 0.6197,
-          "BLK": 0.2817,
-          "TO": 1.0704,
-          "FGM": 4.5211,
-          "FGA": 8.507,
-          "FTM": 1.2535,
-          "FTA": 1.5352
-        },
-        "seasonFGPct": 53.15,
-        "seasonFTPct": 81.65
-      }
-    },
-    {
-      "name": "Deandre Ayton",
-      "id": 4278129,
-      "proTeamId": 27,
-      "mappedNBATeam": "WAS",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -1204,311 +1729,86 @@
         12,
         13
       ],
-      "percentOwned": 7.15,
+      "percentOwned": 6.46,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "5716",
-        "projectionGames": 70.0,
+        "bmPlayerId": "6954",
+        "projectionGames": 63.0,
         "perGame": {
-          "PTS": 7.8,
+          "PTS": 7.3333,
           "3PM": 0.0,
-          "REB": 5.6571,
-          "AST": 0.6429,
-          "STL": 0.3714,
-          "BLK": 0.7286,
-          "TO": 0.7714,
-          "FGM": 3.5429,
-          "FGA": 5.6143,
-          "FTM": 0.7143,
-          "FTA": 1.0714
+          "REB": 8.2698,
+          "AST": 1.8889,
+          "STL": 0.4127,
+          "BLK": 2.3016,
+          "TO": 1.0794,
+          "FGM": 2.9841,
+          "FGA": 5.5079,
+          "FTM": 1.3651,
+          "FTA": 2.4286
         },
-        "seasonFGPct": 63.1,
-        "seasonFTPct": 66.67
+        "seasonFGPct": 54.18,
+        "seasonFTPct": 56.21
       }
     },
     {
-      "name": "Scotty Pippen Jr.",
-      "id": 4431785,
-      "proTeamId": 29,
-      "mappedNBATeam": "MEM",
-      "scheduledGames": 2,
+      "name": "Keldon Johnson",
+      "id": 4395723,
+      "proTeamId": 24,
+      "mappedNBATeam": "SAS",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 6.85,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6565",
-        "projectionGames": 60.0,
-        "perGame": {
-          "PTS": 8.6167,
-          "3PM": 0.95,
-          "REB": 2.2667,
-          "AST": 3.9833,
-          "STL": 1.4167,
-          "BLK": 0.35,
-          "TO": 1.75,
-          "FGM": 3.15,
-          "FGA": 6.5833,
-          "FTM": 1.3667,
-          "FTA": 1.7833
-        },
-        "seasonFGPct": 47.85,
-        "seasonFTPct": 76.64
-      }
-    },
-    {
-      "name": "Jerami Grant",
-      "id": 2991070,
-      "proTeamId": 29,
-      "mappedNBATeam": "MEM",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        3,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 6.33,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "3921",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 14.9545,
-          "3PM": 2.0606,
-          "REB": 2.8182,
-          "AST": 2.0303,
-          "STL": 0.6061,
-          "BLK": 0.6364,
-          "TO": 1.7727,
-          "FGM": 4.7727,
-          "FGA": 10.5909,
-          "FTM": 3.3485,
-          "FTA": 4.1667
-        },
-        "seasonFGPct": 45.06,
-        "seasonFTPct": 80.36
-      }
-    },
-    {
-      "name": "Danny Wolf",
-      "id": 5107173,
-      "proTeamId": 17,
-      "mappedNBATeam": "BKN",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        3,
-        4,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 5.66,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "7151",
-        "projectionGames": 43.0,
-        "perGame": {
-          "PTS": 7.0233,
-          "3PM": 0.8837,
-          "REB": 4.3023,
-          "AST": 1.907,
-          "STL": 0.4884,
-          "BLK": 0.5349,
-          "TO": 1.093,
-          "FGM": 2.4884,
-          "FGA": 5.6977,
-          "FTM": 1.1628,
-          "FTA": 1.5349
-        },
-        "seasonFGPct": 43.67,
-        "seasonFTPct": 75.76
-      }
-    },
-    {
-      "name": "Shaedon Sharpe",
-      "id": 4914336,
-      "proTeamId": 22,
-      "mappedNBATeam": "POR",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
       "eligibleSlots": [
-        1,
         2,
-        5,
+        3,
         6,
         7,
         8,
+        9,
         10,
         11,
         12,
         13
       ],
-      "percentOwned": 5.49,
+      "percentOwned": 6.31,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6504",
-        "projectionGames": 15.0,
+        "bmPlayerId": "5902",
+        "projectionGames": 70.0,
         "perGame": {
-          "PTS": 13.4,
-          "3PM": 1.5333,
-          "REB": 3.5333,
-          "AST": 2.2,
-          "STL": 0.7333,
-          "BLK": 0.1333,
-          "TO": 2.0667,
-          "FGM": 5.2,
-          "FGA": 11.5333,
-          "FTM": 1.4667,
-          "FTA": 1.8667
+          "PTS": 10.5143,
+          "3PM": 0.9714,
+          "REB": 4.0,
+          "AST": 1.1857,
+          "STL": 0.4571,
+          "BLK": 0.1714,
+          "TO": 0.7143,
+          "FGM": 4.0429,
+          "FGA": 8.3286,
+          "FTM": 1.4571,
+          "FTA": 1.8
         },
-        "seasonFGPct": 45.09,
-        "seasonFTPct": 78.57
+        "seasonFGPct": 48.54,
+        "seasonFTPct": 80.95
       }
-    },
-    {
-      "name": "Jaylen Wells",
-      "id": 5112087,
-      "proTeamId": 29,
-      "mappedNBATeam": "MEM",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 5.44,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6974",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 11.6197,
-          "3PM": 1.8732,
-          "REB": 2.8169,
-          "AST": 1.5775,
-          "STL": 0.9014,
-          "BLK": 0.169,
-          "TO": 0.8451,
-          "FGM": 4.0,
-          "FGA": 9.0704,
-          "FTM": 1.7465,
-          "FTA": 2.2676
-        },
-        "seasonFGPct": 44.1,
-        "seasonFTPct": 77.02
-      }
-    },
-    {
-      "name": "Cam Thomas",
-      "id": 4432174,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 5.1,
-      "availability": "FREEAGENT",
-      "projection": null
-    },
-    {
-      "name": "Luguentz Dort",
-      "id": 4397020,
-      "proTeamId": 1,
-      "mappedNBATeam": "ATL",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 4.86,
-      "availability": "FREEAGENT",
-      "projection": null
     },
     {
       "name": "Ryan Kalkbrenner",
       "id": 4576060,
       "proTeamId": 30,
       "mappedNBATeam": "CHA",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -1519,7 +1819,7 @@
         12,
         13
       ],
-      "percentOwned": 4.31,
+      "percentOwned": 5.39,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7192",
@@ -1542,132 +1842,271 @@
       }
     },
     {
-      "name": "Isaiah Stewart",
-      "id": 4432810,
-      "proTeamId": 29,
-      "mappedNBATeam": "MEM",
-      "scheduledGames": 2,
+      "name": "Cason Wallace",
+      "id": 4683692,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        3,
-        4,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 3.46,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6170",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 10.5455,
-          "3PM": 0.5758,
-          "REB": 4.8788,
-          "AST": 1.3636,
-          "STL": 0.3485,
-          "BLK": 1.303,
-          "TO": 1.1364,
-          "FGM": 3.9848,
-          "FGA": 6.9848,
-          "FTM": 2.0,
-          "FTA": 2.6515
-        },
-        "seasonFGPct": 57.05,
-        "seasonFTPct": 75.43
-      }
-    },
-    {
-      "name": "Mo Bamba",
-      "id": 4277919,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 2.86,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5711",
-        "projectionGames": 19.0,
-        "perGame": {
-          "PTS": 4.1579,
-          "3PM": 0.3684,
-          "REB": 4.1053,
-          "AST": 0.4737,
-          "STL": 0.2632,
-          "BLK": 0.7895,
-          "TO": 0.5789,
-          "FGM": 1.6842,
-          "FGA": 3.2632,
-          "FTM": 0.4211,
-          "FTA": 0.6316
-        },
-        "seasonFGPct": 51.61,
-        "seasonFTPct": 66.67
-      }
-    },
-    {
-      "name": "Isaiah Jackson",
-      "id": 4432170,
-      "proTeamId": 12,
-      "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
       "eligibleSlots": [
-        3,
-        4,
-        6,
+        0,
+        1,
+        5,
+        7,
         8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 5.18,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6736",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 9.2676,
+          "3PM": 1.5915,
+          "REB": 3.169,
+          "AST": 2.493,
+          "STL": 1.7042,
+          "BLK": 0.4507,
+          "TO": 0.7887,
+          "FGM": 3.4507,
+          "FGA": 7.9014,
+          "FTM": 0.7746,
+          "FTA": 0.9437
+        },
+        "seasonFGPct": 43.67,
+        "seasonFTPct": 82.09
+      }
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "id": 4683634,
+      "proTeamId": 3,
+      "mappedNBATeam": "NOP",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 5.02,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6505",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 11.9848,
+          "3PM": 0.8636,
+          "REB": 3.9545,
+          "AST": 1.6515,
+          "STL": 0.5303,
+          "BLK": 0.1818,
+          "TO": 1.4394,
+          "FGM": 3.803,
+          "FGA": 8.3333,
+          "FTM": 3.5152,
+          "FTA": 4.0303
+        },
+        "seasonFGPct": 45.64,
+        "seasonFTPct": 87.22
+      }
+    },
+    {
+      "name": "Mark Williams",
+      "id": 4701232,
+      "proTeamId": 21,
+      "mappedNBATeam": "PHX",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        4,
         9,
         10,
         11,
         12,
         13
       ],
-      "percentOwned": 2.85,
+      "percentOwned": 4.94,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6305",
+        "bmPlayerId": "6511",
+        "projectionGames": 17.0,
+        "perGame": {
+          "PTS": 9.8235,
+          "3PM": 0.0,
+          "REB": 6.8824,
+          "AST": 0.5882,
+          "STL": 0.6471,
+          "BLK": 0.8235,
+          "TO": 1.0588,
+          "FGM": 4.0588,
+          "FGA": 6.4118,
+          "FTM": 1.7059,
+          "FTA": 2.1765
+        },
+        "seasonFGPct": 63.3,
+        "seasonFTPct": 78.38
+      }
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "id": 4432847,
+      "proTeamId": 16,
+      "mappedNBATeam": "MIN",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 4.71,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6960",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 10.1268,
+          "3PM": 1.0563,
+          "REB": 2.4366,
+          "AST": 1.8169,
+          "STL": 0.5634,
+          "BLK": 0.1408,
+          "TO": 0.7606,
+          "FGM": 3.338,
+          "FGA": 7.0563,
+          "FTM": 2.3944,
+          "FTA": 3.0282
+        },
+        "seasonFGPct": 47.31,
+        "seasonFTPct": 79.07
+      }
+    },
+    {
+      "name": "Meleek Thomas",
+      "id": 5041951,
+      "proTeamId": 5,
+      "mappedNBATeam": "CLE",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 4.53,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "7401",
+        "projectionGames": 46.0,
+        "perGame": {
+          "PTS": 6.6522,
+          "3PM": 0.9565,
+          "REB": 1.913,
+          "AST": 1.3043,
+          "STL": 0.5435,
+          "BLK": 0.1087,
+          "TO": 0.9348,
+          "FGM": 2.4783,
+          "FGA": 6.0652,
+          "FTM": 0.7391,
+          "FTA": 0.913
+        },
+        "seasonFGPct": 40.86,
+        "seasonFTPct": 80.95
+      }
+    },
+    {
+      "name": "Kenrich Williams",
+      "id": 3133626,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 3.78,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5856",
         "projectionGames": 66.0,
         "perGame": {
-          "PTS": 10.3485,
-          "3PM": 0.0152,
-          "REB": 7.0,
-          "AST": 1.5758,
-          "STL": 0.8939,
-          "BLK": 1.4545,
-          "TO": 1.4394,
-          "FGM": 4.2121,
-          "FGA": 6.1818,
-          "FTM": 1.9091,
-          "FTA": 2.9545
+          "PTS": 4.9242,
+          "3PM": 0.697,
+          "REB": 2.7879,
+          "AST": 1.1061,
+          "STL": 0.4848,
+          "BLK": 0.0758,
+          "TO": 0.5758,
+          "FGM": 1.9242,
+          "FGA": 4.0455,
+          "FTM": 0.3788,
+          "FTA": 0.5909
         },
-        "seasonFGPct": 68.14,
-        "seasonFTPct": 64.62
+        "seasonFGPct": 47.57,
+        "seasonFTPct": 64.1
       }
     },
     {
@@ -1675,10 +2114,12 @@
       "id": 3032979,
       "proTeamId": 30,
       "mappedNBATeam": "CHA",
-      "scheduledGames": 2,
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -1689,7 +2130,7 @@
         12,
         13
       ],
-      "percentOwned": 2.81,
+      "percentOwned": 3.37,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3674",
@@ -1712,100 +2153,16 @@
       }
     },
     {
-      "name": "Bilal Coulibaly",
-      "id": 5104155,
-      "proTeamId": 27,
-      "mappedNBATeam": "WAS",
-      "scheduledGames": 2,
+      "name": "Sandro Mamukelashvili",
+      "id": 4278580,
+      "proTeamId": 13,
+      "mappedNBATeam": "LAL",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 2.8,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6746",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 7.7879,
-          "3PM": 0.8333,
-          "REB": 3.4091,
-          "AST": 1.9545,
-          "STL": 1.1061,
-          "BLK": 0.5303,
-          "TO": 1.1212,
-          "FGM": 2.8939,
-          "FGA": 6.5909,
-          "FTM": 1.1667,
-          "FTA": 1.5909
-        },
-        "seasonFGPct": 43.91,
-        "seasonFTPct": 73.33
-      }
-    },
-    {
-      "name": "Robert Williams III",
-      "id": 4066211,
-      "proTeamId": 22,
-      "mappedNBATeam": "POR",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 2.71,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5668",
-        "projectionGames": 52.0,
-        "perGame": {
-          "PTS": 7.1346,
-          "3PM": 0.1154,
-          "REB": 7.5,
-          "AST": 0.9231,
-          "STL": 0.6154,
-          "BLK": 1.4615,
-          "TO": 0.8462,
-          "FGM": 3.1731,
-          "FGA": 4.7115,
-          "FTM": 0.6731,
-          "FTA": 1.0769
-        },
-        "seasonFGPct": 67.35,
-        "seasonFTPct": 62.5
-      }
-    },
-    {
-      "name": "Kyle Filipowski",
-      "id": 4684793,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "injuryStatus": "ACTIVE",
       "eligibleSlots": [
@@ -1819,43 +2176,227 @@
         12,
         13
       ],
-      "percentOwned": 2.63,
+      "percentOwned": 2.99,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "6968",
-        "projectionGames": 66.0,
+        "bmPlayerId": "6328",
+        "projectionGames": 71.0,
         "perGame": {
-          "PTS": 6.3182,
-          "3PM": 0.6061,
-          "REB": 4.7273,
-          "AST": 1.7576,
-          "STL": 0.5455,
-          "BLK": 0.3333,
-          "TO": 1.0152,
-          "FGM": 2.4242,
-          "FGA": 4.7424,
-          "FTM": 0.8636,
-          "FTA": 1.1364
+          "PTS": 11.2113,
+          "3PM": 1.6056,
+          "REB": 4.9437,
+          "AST": 2.2254,
+          "STL": 0.7887,
+          "BLK": 0.493,
+          "TO": 0.8732,
+          "FGM": 4.1127,
+          "FGA": 8.2113,
+          "FTM": 1.3803,
+          "FTA": 1.8873
         },
-        "seasonFGPct": 51.12,
-        "seasonFTPct": 76.0
+        "seasonFGPct": 50.09,
+        "seasonFTPct": 73.13
       }
     },
     {
-      "name": "Nolan Traore",
-      "id": 5279130,
-      "proTeamId": 17,
-      "mappedNBATeam": "BKN",
-      "scheduledGames": 2,
+      "name": "Isaiah Jackson",
+      "id": 4432170,
+      "proTeamId": 12,
+      "mappedNBATeam": "LAC",
+      "scheduledGames": 4,
       "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-03"
       ],
       "injuryStatus": "OUT",
+      "eligibleSlots": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 2.77,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6305",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 10.3485,
+          "3PM": 0.0152,
+          "REB": 7.0,
+          "AST": 1.5758,
+          "STL": 0.8939,
+          "BLK": 1.4545,
+          "TO": 1.4394,
+          "FGM": 4.2121,
+          "FGA": 6.1818,
+          "FTM": 1.9091,
+          "FTA": 2.9545
+        },
+        "seasonFGPct": 68.14,
+        "seasonFTPct": 64.62
+      }
+    },
+    {
+      "name": "Bennett Stirtz",
+      "id": 5241364,
+      "proTeamId": 25,
+      "mappedNBATeam": "OKC",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
       "eligibleSlots": [
         0,
         5,
         8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 2.74,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "7392",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 5.2394,
+          "3PM": 1.0141,
+          "REB": 1.2958,
+          "AST": 1.8028,
+          "STL": 0.507,
+          "BLK": 0.1127,
+          "TO": 0.9718,
+          "FGM": 1.8169,
+          "FGA": 4.4507,
+          "FTM": 0.5915,
+          "FTA": 0.7606
+        },
+        "seasonFGPct": 40.82,
+        "seasonFTPct": 77.78
+      }
+    },
+    {
+      "name": "Bronny James",
+      "id": 4683774,
+      "proTeamId": 13,
+      "mappedNBATeam": "LAL",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 2.26,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6988",
+        "projectionGames": 46.0,
+        "perGame": {
+          "PTS": 3.8478,
+          "3PM": 0.6957,
+          "REB": 0.7609,
+          "AST": 1.4783,
+          "STL": 0.5,
+          "BLK": 0.1304,
+          "TO": 0.6739,
+          "FGM": 1.4348,
+          "FGA": 3.5435,
+          "FTM": 0.2826,
+          "FTA": 0.3478
+        },
+        "seasonFGPct": 40.49,
+        "seasonFTPct": 81.25
+      }
+    },
+    {
+      "name": "Sam Merrill",
+      "id": 4066757,
+      "proTeamId": 5,
+      "mappedNBATeam": "CLE",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 2.21,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6181",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 11.1549,
+          "3PM": 2.6197,
+          "REB": 2.7887,
+          "AST": 2.3803,
+          "STL": 0.7465,
+          "BLK": 0.169,
+          "TO": 0.7887,
+          "FGM": 3.7887,
+          "FGA": 8.5211,
+          "FTM": 0.9577,
+          "FTA": 1.1268
+        },
+        "seasonFGPct": 44.46,
+        "seasonFTPct": 85.0
+      }
+    },
+    {
+      "name": "Sam Hauser",
+      "id": 4065804,
+      "proTeamId": 2,
+      "mappedNBATeam": "BOS",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
         11,
         12,
         13
@@ -1863,1328 +2404,936 @@
       "percentOwned": 2.14,
       "availability": "FREEAGENT",
       "projection": {
-        "bmPlayerId": "7150",
-        "projectionGames": 66.0,
-        "perGame": {
-          "PTS": 7.7273,
-          "3PM": 0.9242,
-          "REB": 1.5303,
-          "AST": 3.0758,
-          "STL": 0.7879,
-          "BLK": 0.3636,
-          "TO": 1.8182,
-          "FGM": 2.8485,
-          "FGA": 6.803,
-          "FTM": 1.1061,
-          "FTA": 1.3636
-        },
-        "seasonFGPct": 41.87,
-        "seasonFTPct": 81.11
-      }
-    },
-    {
-      "name": "Max Strus",
-      "id": 4065778,
-      "proTeamId": 12,
-      "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        2,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 2.07,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6076",
-        "projectionGames": 56.0,
-        "perGame": {
-          "PTS": 13.8393,
-          "3PM": 3.1429,
-          "REB": 5.0714,
-          "AST": 3.1429,
-          "STL": 0.5179,
-          "BLK": 0.1607,
-          "TO": 1.1071,
-          "FGM": 4.8571,
-          "FGA": 10.5714,
-          "FTM": 0.9821,
-          "FTA": 1.1964
-        },
-        "seasonFGPct": 45.95,
-        "seasonFTPct": 82.09
-      }
-    },
-    {
-      "name": "Isaiah Collier",
-      "id": 4683766,
-      "proTeamId": 26,
-      "mappedNBATeam": "UTA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.75,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6962",
+        "bmPlayerId": "6345",
         "projectionGames": 71.0,
         "perGame": {
-          "PTS": 7.7042,
-          "3PM": 0.2958,
-          "REB": 1.6761,
-          "AST": 4.5915,
-          "STL": 0.7606,
-          "BLK": 0.2394,
-          "TO": 1.7606,
-          "FGM": 2.9718,
-          "FGA": 5.9296,
-          "FTM": 1.4648,
-          "FTA": 2.0282
+          "PTS": 11.507,
+          "3PM": 3.1268,
+          "REB": 3.9577,
+          "AST": 1.2535,
+          "STL": 0.4507,
+          "BLK": 0.2676,
+          "TO": 0.5775,
+          "FGM": 4.0,
+          "FGA": 9.169,
+          "FTM": 0.3803,
+          "FTA": 0.4648
         },
-        "seasonFGPct": 50.12,
-        "seasonFTPct": 72.22
-      }
-    },
-    {
-      "name": "Kris Murray",
-      "id": 4594326,
-      "proTeamId": 29,
-      "mappedNBATeam": "MEM",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        3,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.21,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6758",
-        "projectionGames": 46.0,
-        "perGame": {
-          "PTS": 0.0,
-          "3PM": 0.0,
-          "REB": 0.0,
-          "AST": 0.0,
-          "STL": 0.0,
-          "BLK": 0.0,
-          "TO": 0.0,
-          "FGM": 0.0,
-          "FGA": 0.0,
-          "FTM": 0.0,
-          "FTA": 0.0
-        },
-        "seasonFGPct": null,
-        "seasonFTPct": null
-      }
-    },
-    {
-      "name": "Bub Carrington",
-      "id": 4845374,
-      "proTeamId": 27,
-      "mappedNBATeam": "WAS",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.19,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6947",
-        "projectionGames": 74.0,
-        "perGame": {
-          "PTS": 5.3649,
-          "3PM": 1.0,
-          "REB": 1.527,
-          "AST": 2.5135,
-          "STL": 0.4324,
-          "BLK": 0.1216,
-          "TO": 1.1486,
-          "FGM": 1.9865,
-          "FGA": 4.7027,
-          "FTM": 0.3919,
-          "FTA": 0.5135
-        },
-        "seasonFGPct": 42.24,
-        "seasonFTPct": 76.32
-      }
-    },
-    {
-      "name": "Bradley Beal",
-      "id": 6580,
-      "proTeamId": 12,
-      "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "OUT",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.19,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "3439",
-        "projectionGames": 49.0,
-        "perGame": {
-          "PTS": 11.3673,
-          "3PM": 1.3673,
-          "REB": 2.7551,
-          "AST": 2.4286,
-          "STL": 0.5918,
-          "BLK": 0.3265,
-          "TO": 1.551,
-          "FGM": 4.2857,
-          "FGA": 8.9388,
-          "FTM": 1.4286,
-          "FTA": 1.7347
-        },
-        "seasonFGPct": 47.95,
-        "seasonFTPct": 82.35
-      }
-    },
-    {
-      "name": "Gradey Dick",
-      "id": 5106258,
-      "proTeamId": 12,
-      "mappedNBATeam": "LAC",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.05,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6747",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 9.3239,
-          "3PM": 1.0563,
-          "REB": 2.5775,
-          "AST": 0.9296,
-          "STL": 0.7042,
-          "BLK": 0.1127,
-          "TO": 0.831,
-          "FGM": 3.4225,
-          "FGA": 7.4366,
-          "FTM": 1.4225,
-          "FTA": 1.6338
-        },
-        "seasonFGPct": 46.02,
-        "seasonFTPct": 87.07
-      }
-    },
-    {
-      "name": "Tre Johnson",
-      "id": 5238230,
-      "proTeamId": 27,
-      "mappedNBATeam": "WAS",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.02,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "7177",
-        "projectionGames": 70.0,
-        "perGame": {
-          "PTS": 9.3714,
-          "3PM": 1.5143,
-          "REB": 2.5143,
-          "AST": 1.9143,
-          "STL": 0.5143,
-          "BLK": 0.2286,
-          "TO": 1.1714,
-          "FGM": 3.5286,
-          "FGA": 8.1857,
-          "FTM": 0.8,
-          "FTA": 0.9
-        },
-        "seasonFGPct": 43.11,
-        "seasonFTPct": 88.89
-      }
-    },
-    {
-      "name": "Corey Kispert",
-      "id": 4280151,
-      "proTeamId": 1,
-      "mappedNBATeam": "ATL",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        2,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.01,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6301",
-        "projectionGames": 45.0,
-        "perGame": {
-          "PTS": 7.4889,
-          "3PM": 1.2667,
-          "REB": 1.6889,
-          "AST": 1.2,
-          "STL": 0.2,
-          "BLK": 0.1333,
-          "TO": 0.5778,
-          "FGM": 2.6444,
-          "FGA": 5.6222,
-          "FTM": 0.9333,
-          "FTA": 1.1556
-        },
-        "seasonFGPct": 47.04,
-        "seasonFTPct": 80.77
-      }
-    },
-    {
-      "name": "Royce O'Neale",
-      "id": 2583632,
-      "proTeamId": 30,
-      "mappedNBATeam": "CHA",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        2,
-        3,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 1.01,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5105",
-        "projectionGames": 70.0,
-        "perGame": {
-          "PTS": 6.6,
-          "3PM": 1.8429,
-          "REB": 3.0286,
-          "AST": 1.7143,
-          "STL": 0.6857,
-          "BLK": 0.3429,
-          "TO": 0.7143,
-          "FGM": 2.2429,
-          "FGA": 5.4714,
-          "FTM": 0.2714,
-          "FTA": 0.3571
-        },
-        "seasonFGPct": 40.99,
-        "seasonFTPct": 76.0
+        "seasonFGPct": 43.63,
+        "seasonFTPct": 81.82
       }
     }
   ],
   "rosterProjectedNineCategoriesIfAllGamesCount": {
-    "PTS": 224.64,
-    "3PM": 20.0,
-    "REB": 77.44,
-    "AST": 55.46,
-    "STL": 11.72,
-    "BLK": 6.56,
-    "TO": 26.3,
-    "FG%": 50.81,
-    "FT%": 77.95
+    "PTS": 701.45,
+    "3PM": 72.04,
+    "REB": 213.55,
+    "AST": 188.56,
+    "STL": 40.26,
+    "BLK": 18.48,
+    "TO": 85.41,
+    "FG%": 49.17,
+    "FT%": 79.4
   },
   "addDropComparisons": [
     {
       "add": "Aaron Gordon",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 33.07,
-        "3PM": 3.71,
-        "REB": 11.54,
-        "AST": 5.61,
-        "STL": 1.07,
-        "BLK": 0.61,
-        "TO": 2.35,
-        "FG%": -0.33,
-        "FT%": -0.03
+        "PTS": 20.87,
+        "3PM": 1.43,
+        "REB": 16.8,
+        "AST": -1.09,
+        "STL": -0.38,
+        "BLK": 0.85,
+        "TO": 0.93,
+        "FG%": 0.1,
+        "FT%": -0.61
       }
     },
     {
-      "add": "Egor Demin",
-      "drop": "Mitchell Robinson",
+      "add": "Jonathan Kuminga",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 33.03,
-        "3PM": 6.66,
-        "REB": 7.24,
-        "AST": 6.85,
-        "STL": 2.0,
-        "BLK": 0.88,
-        "TO": 2.97,
-        "FG%": -1.26,
-        "FT%": 0.46
+        "PTS": 9.39,
+        "3PM": -1.7,
+        "REB": 16.33,
+        "AST": -0.97,
+        "STL": 1.42,
+        "BLK": 1.33,
+        "TO": 3.73,
+        "FG%": 0.03,
+        "FT%": -1.18
       }
     },
     {
-      "add": "Jerami Grant",
-      "drop": "Mitchell Robinson",
+      "add": "Collin Sexton",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 29.91,
-        "3PM": 4.12,
-        "REB": 5.64,
-        "AST": 4.06,
-        "STL": 1.21,
-        "BLK": 1.28,
-        "TO": 3.54,
-        "FG%": -0.66,
-        "FT%": 0.35
-      }
-    },
-    {
-      "add": "Scoot Henderson",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 27.76,
-        "3PM": 3.75,
-        "REB": 5.49,
-        "AST": 7.24,
-        "STL": 1.85,
-        "BLK": 0.46,
-        "TO": 3.91,
-        "FG%": -1.08,
-        "FT%": 0.52
-      }
-    },
-    {
-      "add": "Max Strus",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 27.68,
-        "3PM": 6.28,
-        "REB": 10.14,
-        "AST": 6.29,
-        "STL": 1.03,
-        "BLK": 0.32,
-        "TO": 2.21,
-        "FG%": -0.56,
-        "FT%": 0.19
+        "PTS": 8.3,
+        "3PM": 0.0,
+        "REB": 1.73,
+        "AST": -3.76,
+        "STL": 0.39,
+        "BLK": 0.0,
+        "TO": 1.67,
+        "FG%": 0.14,
+        "FT%": -0.09
       }
     },
     {
       "add": "Keaton Wagler",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 26.39,
-        "3PM": 4.19,
-        "REB": 6.65,
-        "AST": 7.02,
-        "STL": 1.43,
-        "BLK": 0.6,
-        "TO": 4.11,
-        "FG%": -1.24,
-        "FT%": 0.13
+        "PTS": 7.52,
+        "3PM": 2.4,
+        "REB": 7.02,
+        "AST": 1.72,
+        "STL": 0.35,
+        "BLK": 0.82,
+        "TO": 4.44,
+        "FG%": -0.55,
+        "FT%": -0.46
       }
     },
     {
-      "add": "Kelly Oubre Jr.",
-      "drop": "Mitchell Robinson",
+      "add": "Quentin Grimes",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 24.73,
-        "3PM": 2.67,
-        "REB": 7.52,
-        "AST": 2.45,
-        "STL": 2.19,
-        "BLK": 0.65,
-        "TO": 2.14,
-        "FG%": -0.41,
-        "FT%": -0.25
+        "PTS": 5.15,
+        "3PM": 0.31,
+        "REB": 7.08,
+        "AST": -2.39,
+        "STL": 0.75,
+        "BLK": 0.88,
+        "TO": 1.68,
+        "FG%": 0.05,
+        "FT%": -0.28
       }
     },
     {
-      "add": "Obi Toppin",
-      "drop": "Mitchell Robinson",
+      "add": "Bennedict Mathurin",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 23.55,
-        "3PM": 2.95,
-        "REB": 8.99,
-        "AST": 3.47,
-        "STL": 1.24,
-        "BLK": 0.57,
-        "TO": 2.14,
-        "FG%": 0.22,
-        "FT%": 0.21
+        "PTS": 2.67,
+        "3PM": -2.54,
+        "REB": 9.55,
+        "AST": -5.7,
+        "STL": -0.4,
+        "BLK": 0.36,
+        "TO": 1.97,
+        "FG%": -0.04,
+        "FT%": 0.35
       }
     },
     {
-      "add": "Jaylen Wells",
-      "drop": "Mitchell Robinson",
+      "add": "Malik Monk",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 23.24,
-        "3PM": 3.74,
-        "REB": 5.64,
-        "AST": 3.16,
-        "STL": 1.8,
-        "BLK": 0.34,
-        "TO": 1.69,
-        "FG%": -0.67,
+        "PTS": 2.18,
+        "3PM": 1.21,
+        "REB": 0.82,
+        "AST": 3.58,
+        "STL": -0.4,
+        "BLK": 1.21,
+        "TO": 2.76,
+        "FG%": -0.11,
         "FT%": -0.08
       }
     },
     {
-      "add": "Isaiah Stewart",
-      "drop": "Mitchell Robinson",
+      "add": "Sam Hauser",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 21.09,
-        "3PM": 1.15,
-        "REB": 9.76,
-        "AST": 2.73,
-        "STL": 0.69,
-        "BLK": 2.61,
-        "TO": 2.27,
-        "FG%": 0.49,
-        "FT%": -0.25
+        "PTS": 0.76,
+        "3PM": 6.51,
+        "REB": 9.56,
+        "AST": -7.29,
+        "STL": -0.72,
+        "BLK": 0.71,
+        "TO": -1.47,
+        "FG%": -0.2,
+        "FT%": -0.45
+      }
+    },
+    {
+      "add": "Brayden Burries",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": 0.27,
+        "3PM": -0.57,
+        "REB": 5.9,
+        "AST": -2.02,
+        "STL": 0.91,
+        "BLK": 0.38,
+        "TO": 2.5,
+        "FG%": -0.25,
+        "FT%": -0.57
+      }
+    },
+    {
+      "add": "De'Andre Hunter",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": 0.24,
+        "3PM": 0.0,
+        "REB": 8.27,
+        "AST": -5.52,
+        "STL": 0.51,
+        "BLK": 0.3,
+        "TO": 1.43,
+        "FG%": -0.17,
+        "FT%": 0.03
+      }
+    },
+    {
+      "add": "Reed Sheppard",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -0.07,
+        "3PM": 3.94,
+        "REB": 3.56,
+        "AST": -2.7,
+        "STL": 2.11,
+        "BLK": 1.92,
+        "TO": 0.33,
+        "FG%": -0.18,
+        "FT%": -0.39
+      }
+    },
+    {
+      "add": "Sandro Mamukelashvili",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -0.43,
+        "3PM": 0.42,
+        "REB": 13.5,
+        "AST": -3.4,
+        "STL": 0.64,
+        "BLK": 1.61,
+        "TO": -0.29,
+        "FG%": 0.25,
+        "FT%": -0.77
+      }
+    },
+    {
+      "add": "Sam Merrill",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -0.65,
+        "3PM": 4.48,
+        "REB": 4.88,
+        "AST": -2.78,
+        "STL": 0.47,
+        "BLK": 0.31,
+        "TO": -0.63,
+        "FG%": -0.12,
+        "FT%": -0.3
+      }
+    },
+    {
+      "add": "Tobias Harris",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -1.04,
+        "3PM": -1.94,
+        "REB": 12.86,
+        "AST": -3.32,
+        "STL": 1.13,
+        "BLK": 1.49,
+        "TO": -0.25,
+        "FG%": 0.0,
+        "FT%": -0.12
+      }
+    },
+    {
+      "add": "Maxime Raynaud",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -2.76,
+        "3PM": -4.3,
+        "REB": 17.8,
+        "AST": -8.44,
+        "STL": -0.82,
+        "BLK": 1.26,
+        "TO": 0.62,
+        "FG%": 0.76,
+        "FT%": -0.41
+      }
+    },
+    {
+      "add": "Julian Champagnie",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -3.56,
+        "3PM": 3.26,
+        "REB": 13.44,
+        "AST": -6.42,
+        "STL": 0.05,
+        "BLK": 1.64,
+        "TO": -0.93,
+        "FG%": -0.11,
+        "FT%": -0.27
       }
     },
     {
       "add": "Dennis Schroder",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 20.66,
-        "3PM": 1.57,
-        "REB": 4.86,
-        "AST": 9.57,
-        "STL": 1.54,
-        "BLK": 0.29,
-        "TO": 3.08,
-        "FG%": -0.85,
-        "FT%": 0.61
-      }
-    },
-    {
-      "add": "Kobe Sanders",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 20.31,
-        "3PM": 3.26,
-        "REB": 5.16,
-        "AST": 4.06,
-        "STL": 2.0,
-        "BLK": 0.37,
-        "TO": 2.0,
-        "FG%": -0.32,
-        "FT%": 0.37
-      }
-    },
-    {
-      "add": "Jordan Poole",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 20.17,
-        "3PM": 3.85,
-        "REB": 3.49,
-        "AST": 4.46,
-        "STL": 1.0,
-        "BLK": 0.57,
-        "TO": 2.74,
-        "FG%": -0.99,
-        "FT%": 0.69
-      }
-    },
-    {
-      "add": "Brice Sensabaugh",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 19.88,
-        "3PM": 3.09,
-        "REB": 4.46,
-        "AST": 3.06,
-        "STL": 1.09,
-        "BLK": 0.25,
-        "TO": 2.81,
-        "FG%": -0.31,
-        "FT%": 0.18
-      }
-    },
-    {
-      "add": "Moritz Wagner",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 19.84,
-        "3PM": 1.51,
-        "REB": 9.39,
-        "AST": 2.32,
-        "STL": 1.19,
-        "BLK": 0.52,
-        "TO": 2.03,
-        "FG%": 0.27,
-        "FT%": 0.06
-      }
-    },
-    {
-      "add": "Tre Johnson",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 18.74,
-        "3PM": 3.02,
-        "REB": 5.03,
-        "AST": 3.83,
-        "STL": 1.03,
-        "BLK": 0.46,
-        "TO": 2.34,
-        "FG%": -0.7,
-        "FT%": 0.38
-      }
-    },
-    {
-      "add": "Gradey Dick",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 18.65,
-        "3PM": 2.11,
-        "REB": 5.16,
-        "AST": 1.86,
-        "STL": 1.41,
-        "BLK": 0.23,
-        "TO": 1.66,
-        "FG%": -0.4,
-        "FT%": 0.57
-      }
-    },
-    {
-      "add": "Jock Landale",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 18.6,
-        "3PM": 1.77,
-        "REB": 9.2,
-        "AST": 3.69,
-        "STL": 0.94,
-        "BLK": 1.03,
-        "TO": 1.54,
-        "FG%": 0.17,
-        "FT%": -0.91
-      }
-    },
-    {
-      "add": "Nikola Vucevic",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 17.92,
-        "3PM": 2.11,
-        "REB": 9.95,
-        "AST": 3.92,
-        "STL": 0.67,
-        "BLK": 0.9,
-        "TO": 1.57,
-        "FG%": -0.27,
-        "FT%": 0.19
-      }
-    },
-    {
-      "add": "Noah Clowney",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 17.49,
-        "3PM": 2.93,
-        "REB": 8.33,
-        "AST": 2.21,
-        "STL": 1.42,
-        "BLK": 1.34,
-        "TO": 2.0,
-        "FG%": -0.8,
-        "FT%": 0.18
-      }
-    },
-    {
-      "add": "Scotty Pippen Jr.",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 17.23,
-        "3PM": 1.9,
-        "REB": 4.53,
-        "AST": 7.97,
-        "STL": 2.83,
-        "BLK": 0.7,
-        "TO": 3.5,
-        "FG%": -0.22,
-        "FT%": -0.09
-      }
-    },
-    {
-      "add": "Jaxson Hayes",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 17.18,
-        "3PM": 0.05,
-        "REB": 10.65,
-        "AST": 2.25,
-        "STL": 1.18,
-        "BLK": 2.34,
-        "TO": 1.38,
-        "FG%": 1.26,
-        "FT%": -1.1
-      }
-    },
-    {
-      "add": "Yanic Konan Niederhauser",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 17.12,
-        "3PM": 0.07,
-        "REB": 11.08,
-        "AST": 1.23,
-        "STL": 0.61,
-        "BLK": 2.85,
-        "TO": 1.88,
-        "FG%": 0.81,
-        "FT%": -0.21
-      }
-    },
-    {
-      "add": "T.J. McConnell",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 16.39,
-        "3PM": 0.41,
-        "REB": 4.15,
-        "AST": 9.64,
-        "STL": 1.7,
-        "BLK": 0.42,
-        "TO": 2.18,
-        "FG%": 0.18,
-        "FT%": 0.07
-      }
-    },
-    {
-      "add": "Keon Ellis",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 16.17,
-        "3PM": 3.01,
-        "REB": 4.79,
-        "AST": 2.71,
-        "STL": 2.7,
-        "BLK": 1.55,
-        "TO": 1.46,
-        "FG%": -0.4,
-        "FT%": -0.01
-      }
-    },
-    {
-      "add": "Jarace Walker",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 15.97,
-        "3PM": 2.36,
-        "REB": 7.33,
-        "AST": 3.75,
-        "STL": 1.15,
-        "BLK": 0.48,
-        "TO": 2.67,
-        "FG%": -0.37,
-        "FT%": -0.35
-      }
-    },
-    {
-      "add": "Jamal Cain",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 15.64,
-        "3PM": 2.09,
-        "REB": 6.43,
-        "AST": 2.18,
-        "STL": 1.21,
-        "BLK": 0.49,
-        "TO": 1.54,
-        "FG%": -0.04,
-        "FT%": 0.2
-      }
-    },
-    {
-      "add": "Deandre Ayton",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 15.6,
-        "3PM": 0.0,
-        "REB": 11.32,
-        "AST": 1.29,
-        "STL": 0.74,
-        "BLK": 1.46,
-        "TO": 1.54,
-        "FG%": 0.79,
-        "FT%": -0.48
-      }
-    },
-    {
-      "add": "Bilal Coulibaly",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 15.58,
-        "3PM": 1.66,
-        "REB": 6.82,
-        "AST": 3.91,
-        "STL": 2.21,
-        "BLK": 1.06,
-        "TO": 2.24,
-        "FG%": -0.52,
-        "FT%": -0.29
-      }
-    },
-    {
-      "add": "Isaiah Collier",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 15.41,
-        "3PM": 0.59,
-        "REB": 3.35,
-        "AST": 9.18,
-        "STL": 1.52,
-        "BLK": 0.48,
-        "TO": 3.52,
-        "FG%": -0.05,
-        "FT%": -0.44
-      }
-    },
-    {
-      "add": "Corey Kispert",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.98,
-        "3PM": 2.53,
-        "REB": 3.38,
-        "AST": 2.4,
-        "STL": 0.4,
-        "BLK": 0.27,
-        "TO": 1.15,
-        "FG%": -0.24,
-        "FT%": 0.12
-      }
-    },
-    {
-      "add": "Javonte Green",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.59,
-        "3PM": 2.67,
-        "REB": 6.37,
-        "AST": 1.44,
-        "STL": 2.05,
-        "BLK": 0.62,
-        "TO": 1.07,
-        "FG%": -0.48,
-        "FT%": 0.26
-      }
-    },
-    {
-      "add": "Jay Huff",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.45,
-        "3PM": 2.22,
-        "REB": 5.44,
-        "AST": 1.52,
-        "STL": 0.76,
-        "BLK": 2.12,
-        "TO": 0.95,
-        "FG%": -0.13,
-        "FT%": 0.13
-      }
-    },
-    {
-      "add": "Robert Williams III",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.27,
-        "3PM": 0.23,
-        "REB": 15.0,
-        "AST": 1.85,
-        "STL": 1.23,
-        "BLK": 2.93,
-        "TO": 1.69,
-        "FG%": 0.9,
-        "FT%": -0.65
-      }
-    },
-    {
-      "add": "Tre Mann",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.09,
-        "3PM": 2.46,
-        "REB": 3.58,
-        "AST": 4.05,
-        "STL": 1.11,
-        "BLK": 0.24,
-        "TO": 2.14,
-        "FG%": -0.98,
-        "FT%": 0.22
-      }
-    },
-    {
-      "add": "Danny Wolf",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 14.05,
-        "3PM": 1.76,
-        "REB": 8.61,
-        "AST": 3.82,
-        "STL": 0.97,
-        "BLK": 1.07,
-        "TO": 2.18,
-        "FG%": -0.47,
+        "PTS": -3.96,
+        "3PM": -2.86,
+        "REB": 3.44,
+        "AST": 6.84,
+        "STL": 0.57,
+        "BLK": 0.21,
+        "TO": 2.39,
+        "FG%": -0.3,
         "FT%": -0.13
       }
     },
     {
-      "add": "Will Riley",
-      "drop": "Mitchell Robinson",
+      "add": "Kobe Sanders",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 13.56,
-        "3PM": 1.42,
-        "REB": 3.6,
-        "AST": 2.71,
-        "STL": 0.98,
-        "BLK": 0.23,
-        "TO": 1.55,
+        "PTS": -4.65,
+        "3PM": 0.54,
+        "REB": 4.04,
+        "AST": -4.19,
+        "STL": 1.48,
+        "BLK": 0.37,
+        "TO": 0.22,
+        "FG%": 0.07,
+        "FT%": -0.27
+      }
+    },
+    {
+      "add": "Ziaire Williams",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -7.39,
+        "3PM": 0.06,
+        "REB": 3.61,
+        "AST": -7.64,
+        "STL": 1.42,
+        "BLK": 0.85,
+        "TO": 0.58,
+        "FG%": -0.11,
+        "FT%": -0.25
+      }
+    },
+    {
+      "add": "Gradey Dick",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -7.98,
+        "3PM": -1.77,
+        "REB": 4.04,
+        "AST": -8.58,
+        "STL": 0.3,
+        "BLK": 0.09,
+        "TO": -0.46,
+        "FG%": 0.01,
+        "FT%": -0.13
+      }
+    },
+    {
+      "add": "Kasparas Jakucionis",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -8.42,
+        "3PM": 0.55,
+        "REB": 5.18,
+        "AST": 3.27,
+        "STL": 0.94,
+        "BLK": 0.42,
+        "TO": 1.12,
+        "FG%": -0.13,
+        "FT%": 0.03
+      }
+    },
+    {
+      "add": "Mitchell Robinson",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -8.56,
+        "3PM": -6.0,
+        "REB": 31.15,
+        "AST": -8.05,
+        "STL": 2.38,
+        "BLK": 5.38,
+        "TO": -0.43,
+        "FG%": 1.22,
+        "FT%": -2.38
+      }
+    },
+    {
+      "add": "Luka Garza",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -8.88,
+        "3PM": -2.22,
+        "REB": 7.02,
+        "AST": -10.05,
+        "STL": -1.22,
+        "BLK": 0.82,
+        "TO": -1.53,
+        "FG%": 0.48,
+        "FT%": -0.67
+      }
+    },
+    {
+      "add": "Nikola Vucevic",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -9.44,
+        "3PM": -1.77,
+        "REB": 13.62,
+        "AST": -4.47,
+        "STL": -1.17,
+        "BLK": 1.44,
+        "TO": -0.63,
+        "FG%": 0.1,
+        "FT%": -0.38
+      }
+    },
+    {
+      "add": "Marvin Bagley III",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -10.57,
+        "3PM": -4.42,
+        "REB": 12.94,
+        "AST": -8.36,
+        "STL": -1.05,
+        "BLK": 1.78,
+        "TO": -0.69,
+        "FG%": 0.51,
+        "FT%": -1.15
+      }
+    },
+    {
+      "add": "Yanic Konan Niederhauser",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -11.04,
+        "3PM": -5.85,
+        "REB": 15.88,
+        "AST": -9.84,
+        "STL": -1.29,
+        "BLK": 5.33,
+        "TO": -0.02,
+        "FG%": 0.82,
+        "FT%": -0.71
+      }
+    },
+    {
+      "add": "Julian Strawther",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -11.27,
+        "3PM": -0.8,
+        "REB": 1.53,
+        "AST": -8.1,
+        "STL": -0.82,
+        "BLK": 0.14,
+        "TO": -0.98,
+        "FG%": 0.01,
+        "FT%": -0.4
+      }
+    },
+    {
+      "add": "Marcus Smart",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -11.45,
+        "3PM": 0.06,
+        "REB": 5.36,
+        "AST": -1.88,
+        "STL": 2.45,
+        "BLK": 0.91,
+        "TO": 1.37,
+        "FG%": -0.32,
+        "FT%": -0.55
+      }
+    },
+    {
+      "add": "Luke Kennard",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -12.31,
+        "3PM": -0.03,
+        "REB": 4.21,
+        "AST": -0.75,
+        "STL": 0.3,
+        "BLK": 0.2,
+        "TO": -0.01,
+        "FG%": 0.18,
+        "FT%": -0.19
+      }
+    },
+    {
+      "add": "Bogdan Bogdanovic",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -13.82,
+        "3PM": 0.0,
+        "REB": 2.33,
+        "AST": -5.21,
+        "STL": -0.76,
+        "BLK": 0.18,
+        "TO": -0.09,
+        "FG%": -0.24,
+        "FT%": -0.36
+      }
+    },
+    {
+      "add": "Jamal Cain",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -14.0,
+        "3PM": -1.82,
+        "REB": 6.58,
+        "AST": -7.94,
+        "STL": -0.09,
+        "BLK": 0.61,
+        "TO": -0.69,
+        "FG%": 0.24,
+        "FT%": -0.39
+      }
+    },
+    {
+      "add": "Allen Graves",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -14.23,
+        "3PM": -1.77,
+        "REB": 12.77,
+        "AST": -6.16,
+        "STL": 1.82,
+        "BLK": 1.27,
+        "TO": 0.27,
+        "FG%": -0.05,
+        "FT%": -0.66
+      }
+    },
+    {
+      "add": "Oso Ighodaro",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -14.74,
+        "3PM": -6.0,
+        "REB": 15.36,
+        "AST": -0.98,
+        "STL": 1.09,
+        "BLK": 3.13,
+        "TO": 0.55,
+        "FG%": 0.9,
+        "FT%": -2.07
+      }
+    },
+    {
+      "add": "Yves Missi",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -15.94,
+        "3PM": -6.0,
+        "REB": 26.81,
+        "AST": -4.75,
+        "STL": -0.87,
+        "BLK": 8.84,
+        "TO": 0.53,
+        "FG%": 0.41,
+        "FT%": -1.92
+      }
+    },
+    {
+      "add": "Jordan Goodwin",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -16.06,
+        "3PM": -0.06,
+        "REB": 11.06,
+        "AST": -4.49,
+        "STL": 2.75,
+        "BLK": 0.48,
+        "TO": -0.45,
+        "FG%": -0.19,
+        "FT%": -0.63
+      }
+    },
+    {
+      "add": "Ron Harper Jr.",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -16.58,
+        "3PM": -0.17,
+        "REB": 2.77,
+        "AST": -8.74,
+        "STL": -1.04,
+        "BLK": 0.85,
+        "TO": -2.13,
+        "FG%": 0.01,
+        "FT%": -0.51
+      }
+    },
+    {
+      "add": "Mario Hezonja",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -17.94,
+        "3PM": -2.18,
+        "REB": 7.36,
+        "AST": -7.76,
+        "STL": -0.09,
+        "BLK": 0.36,
+        "TO": -0.33,
+        "FG%": -0.09,
+        "FT%": -0.36
+      }
+    },
+    {
+      "add": "Jamison Battle",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -18.06,
+        "3PM": -1.38,
+        "REB": 4.43,
+        "AST": -9.43,
+        "STL": -1.5,
+        "BLK": 0.14,
+        "TO": -2.04,
+        "FG%": 0.17,
+        "FT%": -0.57
+      }
+    },
+    {
+      "add": "Rasheer Fleming",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -18.23,
+        "3PM": -1.27,
+        "REB": 5.67,
+        "AST": -10.5,
+        "STL": -0.26,
+        "BLK": 1.72,
+        "TO": -0.86,
+        "FG%": -0.07,
+        "FT%": -1.12
+      }
+    },
+    {
+      "add": "Meleek Thomas",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -18.66,
+        "3PM": -2.17,
+        "REB": 1.38,
+        "AST": -7.09,
+        "STL": -0.34,
+        "BLK": 0.07,
+        "TO": -0.05,
         "FG%": -0.2,
-        "FT%": 0.12
+        "FT%": -0.44
       }
     },
     {
       "add": "Grant Williams",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 13.27,
-        "3PM": 2.69,
-        "REB": 7.58,
-        "AST": 3.27,
-        "STL": 1.06,
-        "BLK": 1.19,
-        "TO": 2.03,
-        "FG%": -0.42,
-        "FT%": 0.16
+        "PTS": -18.73,
+        "3PM": -0.61,
+        "REB": 8.88,
+        "AST": -5.76,
+        "STL": -0.4,
+        "BLK": 2.0,
+        "TO": 0.28,
+        "FG%": -0.03,
+        "FT%": -0.41
       }
     },
     {
       "add": "Jase Richardson",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 13.21,
-        "3PM": 1.26,
-        "REB": 3.38,
-        "AST": 2.71,
-        "STL": 1.1,
-        "BLK": 0.17,
-        "TO": 1.04,
-        "FG%": -0.01,
-        "FT%": 0.06
+        "PTS": -18.85,
+        "3PM": -3.46,
+        "REB": 0.49,
+        "AST": -6.89,
+        "STL": -0.32,
+        "BLK": -0.03,
+        "TO": -1.7,
+        "FG%": 0.26,
+        "FT%": -0.48
       }
     },
     {
       "add": "Royce O'Neale",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 13.2,
-        "3PM": 3.68,
-        "REB": 6.06,
-        "AST": 3.43,
-        "STL": 1.37,
-        "BLK": 0.69,
-        "TO": 1.43,
-        "FG%": -0.62,
-        "FT%": -0.03
-      }
-    },
-    {
-      "add": "Taylor Hendricks",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 13.16,
-        "3PM": 1.9,
-        "REB": 6.42,
-        "AST": 1.4,
-        "STL": 1.53,
-        "BLK": 1.12,
-        "TO": 1.39,
-        "FG%": -0.12,
-        "FT%": -0.22
-      }
-    },
-    {
-      "add": "Ebuka Okorie",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 13.05,
-        "3PM": 0.91,
-        "REB": 2.88,
-        "AST": 3.26,
-        "STL": 1.01,
-        "BLK": 0.24,
-        "TO": 1.76,
-        "FG%": -0.73,
-        "FT%": 0.08
+        "PTS": -18.87,
+        "3PM": 1.37,
+        "REB": 5.84,
+        "AST": -5.45,
+        "STL": 0.22,
+        "BLK": 1.01,
+        "TO": -0.93,
+        "FG%": -0.16,
+        "FT%": -0.51
       }
     },
     {
       "add": "Hannes Steinbach",
-      "drop": "Mitchell Robinson",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 12.74,
-        "3PM": 0.88,
-        "REB": 12.14,
-        "AST": 1.63,
-        "STL": 0.93,
-        "BLK": 1.07,
-        "TO": 2.14,
-        "FG%": -0.11,
-        "FT%": -0.16
+        "PTS": -19.78,
+        "3PM": -4.23,
+        "REB": 18.01,
+        "AST": -9.05,
+        "STL": -0.66,
+        "BLK": 1.78,
+        "TO": 0.49,
+        "FG%": 0.18,
+        "FT%": -0.63
       }
     },
     {
-      "add": "Kyle Filipowski",
-      "drop": "Mitchell Robinson",
+      "add": "AJ Green",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 12.64,
-        "3PM": 1.21,
-        "REB": 9.46,
-        "AST": 3.52,
-        "STL": 1.09,
-        "BLK": 0.67,
-        "TO": 2.03,
-        "FG%": 0.02,
-        "FT%": -0.09
+        "PTS": -20.46,
+        "3PM": 1.14,
+        "REB": 1.08,
+        "AST": -8.03,
+        "STL": -1.33,
+        "BLK": -0.04,
+        "TO": -1.03,
+        "FG%": -0.09,
+        "FT%": -0.35
       }
     },
     {
-      "add": "Svi Mykhailiuk",
-      "drop": "Mitchell Robinson",
+      "add": "Luke Kornet",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 12.56,
-        "3PM": 2.81,
-        "REB": 3.97,
-        "AST": 2.65,
-        "STL": 0.73,
-        "BLK": 0.17,
-        "TO": 1.49,
-        "FG%": -0.32,
-        "FT%": 0.04
+        "PTS": -20.67,
+        "3PM": -6.0,
+        "REB": 16.09,
+        "AST": -5.52,
+        "STL": -0.52,
+        "BLK": 2.48,
+        "TO": -2.27,
+        "FG%": 0.7,
+        "FT%": -0.41
       }
     },
     {
-      "add": "Olivier-Maxence Prosper",
-      "drop": "Mitchell Robinson",
+      "add": "Karlo Matkovic",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 12.0,
-        "3PM": 1.21,
-        "REB": 4.87,
-        "AST": 1.44,
-        "STL": 1.22,
-        "BLK": 0.4,
-        "TO": 1.17,
-        "FG%": 0.14,
-        "FT%": -0.2
+        "PTS": -20.83,
+        "3PM": -3.42,
+        "REB": 9.02,
+        "AST": -8.84,
+        "STL": -0.83,
+        "BLK": 3.1,
+        "TO": -1.74,
+        "FG%": 0.49,
+        "FT%": -0.61
       }
     },
     {
-      "add": "Sidy Cissoko",
-      "drop": "Mitchell Robinson",
+      "add": "Jordan Walsh",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 11.16,
-        "3PM": 1.49,
-        "REB": 4.99,
-        "AST": 3.33,
-        "STL": 1.6,
-        "BLK": 0.79,
-        "TO": 2.05,
-        "FG%": -0.45,
-        "FT%": -0.59
+        "PTS": -20.88,
+        "3PM": -2.68,
+        "REB": 8.77,
+        "AST": -8.81,
+        "STL": 0.41,
+        "BLK": 1.44,
+        "TO": -1.81,
+        "FG%": 0.06,
+        "FT%": -0.51
       }
     },
     {
-      "add": "Khris Middleton",
-      "drop": "Mitchell Robinson",
+      "add": "Emanuel Sharp",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 10.94,
-        "3PM": 1.32,
-        "REB": 5.1,
-        "AST": 3.61,
-        "STL": 0.93,
-        "BLK": 0.13,
-        "TO": 2.38,
-        "FG%": -0.46,
-        "FT%": 0.4
+        "PTS": -20.88,
+        "3PM": -0.31,
+        "REB": 1.05,
+        "AST": -9.49,
+        "STL": 0.3,
+        "BLK": -0.08,
+        "TO": -0.4,
+        "FG%": -0.31,
+        "FT%": -0.38
       }
     },
     {
-      "add": "Javon Small",
-      "drop": "Mitchell Robinson",
+      "add": "Cam Whitmore",
+      "drop": "Ty Jerome",
       "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
+      "addGames": 4,
+      "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 10.89,
-        "3PM": 1.61,
-        "REB": 3.39,
-        "AST": 4.04,
-        "STL": 1.0,
-        "BLK": 0.31,
-        "TO": 1.8,
-        "FG%": -0.22,
-        "FT%": 0.21
-      }
-    },
-    {
-      "add": "Bub Carrington",
-      "drop": "Mitchell Robinson",
-      "availability": "FREEAGENT",
-      "addGames": 2,
-      "dropGames": null,
-      "nineCategoryDelta": {
-        "PTS": 10.73,
-        "3PM": 2.0,
-        "REB": 3.06,
-        "AST": 5.03,
-        "STL": 0.86,
-        "BLK": 0.25,
-        "TO": 2.29,
-        "FG%": -0.47,
-        "FT%": -0.04
+        "PTS": -21.9,
+        "3PM": -4.1,
+        "REB": 1.73,
+        "AST": -9.99,
+        "STL": -0.83,
+        "BLK": 0.48,
+        "TO": -1.68,
+        "FG%": 0.21,
+        "FT%": -0.58
       }
     }
   ],
