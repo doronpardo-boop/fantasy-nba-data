@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:47:07.205306-05:00",
+  "generatedAt": "2026-12-28T09:15:09.830931-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2026-12-28",
@@ -64,7 +64,7 @@
         "2026-12-31",
         "2027-01-02"
       ],
-      "injuryStatus": "ACTIVE",
+      "injuryStatus": "OUT",
       "eligibleSlots": [
         3,
         6,
@@ -638,6 +638,51 @@
   ],
   "freeAgentWatchlistBySchedule": [
     {
+      "name": "Coby White",
+      "id": 4395651,
+      "proTeamId": 30,
+      "mappedNBATeam": "CHA",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 67.59,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "5976",
+        "projectionGames": 62.0,
+        "perGame": {
+          "PTS": 20.7903,
+          "3PM": 2.7742,
+          "REB": 4.7258,
+          "AST": 5.2419,
+          "STL": 0.6613,
+          "BLK": 0.129,
+          "TO": 3.1613,
+          "FGM": 6.5968,
+          "FGA": 14.3871,
+          "FTM": 4.8226,
+          "FTA": 5.7258
+        },
+        "seasonFGPct": 45.85,
+        "seasonFTPct": 84.23
+      }
+    },
+    {
       "name": "Jonathan Kuminga",
       "id": 4433247,
       "proTeamId": 16,
@@ -662,7 +707,7 @@
         12,
         13
       ],
-      "percentOwned": 59.98,
+      "percentOwned": 59.44,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6289",
@@ -707,7 +752,7 @@
         12,
         13
       ],
-      "percentOwned": 46.22,
+      "percentOwned": 46.12,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6936",
@@ -754,7 +799,7 @@
         12,
         13
       ],
-      "percentOwned": 44.84,
+      "percentOwned": 44.25,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3006",
@@ -801,7 +846,7 @@
         12,
         13
       ],
-      "percentOwned": 43.02,
+      "percentOwned": 43.26,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3367",
@@ -848,7 +893,7 @@
         12,
         13
       ],
-      "percentOwned": 41.22,
+      "percentOwned": 41.29,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6566",
@@ -893,7 +938,7 @@
         12,
         13
       ],
-      "percentOwned": 36.74,
+      "percentOwned": 36.44,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3920",
@@ -940,7 +985,7 @@
         12,
         13
       ],
-      "percentOwned": 35.82,
+      "percentOwned": 35.81,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6322",
@@ -960,49 +1005,6 @@
         },
         "seasonFGPct": 47.3,
         "seasonFTPct": 82.32
-      }
-    },
-    {
-      "name": "Nikola Vucevic",
-      "id": 6478,
-      "proTeamId": 19,
-      "mappedNBATeam": "ORL",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-29",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-03"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 34.73,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "3404",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 8.9577,
-          "3PM": 1.0563,
-          "REB": 4.9718,
-          "AST": 1.9577,
-          "STL": 0.338,
-          "BLK": 0.4507,
-          "TO": 0.7887,
-          "FGM": 3.5915,
-          "FGA": 7.5493,
-          "FTM": 0.7183,
-          "FTA": 0.8592
-        },
-        "seasonFGPct": 47.57,
-        "seasonFTPct": 83.61
       }
     },
     {
@@ -1030,7 +1032,7 @@
         12,
         13
       ],
-      "percentOwned": 33.3,
+      "percentOwned": 33.1,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6518",
@@ -1073,7 +1075,7 @@
         12,
         13
       ],
-      "percentOwned": 31.7,
+      "percentOwned": 31.47,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5053",
@@ -1107,7 +1109,7 @@
         "2027-01-01",
         "2027-01-03"
       ],
-      "injuryStatus": "DAY_TO_DAY",
+      "injuryStatus": "ACTIVE",
       "eligibleSlots": [
         0,
         1,
@@ -1118,7 +1120,7 @@
         12,
         13
       ],
-      "percentOwned": 31.35,
+      "percentOwned": 31.25,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1147,7 +1149,7 @@
         12,
         13
       ],
-      "percentOwned": 27.02,
+      "percentOwned": 26.78,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6502",
@@ -1192,7 +1194,7 @@
         12,
         13
       ],
-      "percentOwned": 25.32,
+      "percentOwned": 24.73,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6973",
@@ -1212,6 +1214,53 @@
         },
         "seasonFGPct": 48.19,
         "seasonFTPct": 85.53
+      }
+    },
+    {
+      "name": "Rui Hachimura",
+      "id": 4066648,
+      "proTeamId": 7,
+      "mappedNBATeam": "DEN",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "OUT",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 23.9,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6032",
+        "projectionGames": 71.0,
+        "perGame": {
+          "PTS": 15.3803,
+          "3PM": 2.1972,
+          "REB": 5.9437,
+          "AST": 1.2958,
+          "STL": 0.662,
+          "BLK": 0.3803,
+          "TO": 0.9014,
+          "FGM": 5.9014,
+          "FGA": 12.1408,
+          "FTM": 1.3803,
+          "FTA": 1.9437
+        },
+        "seasonFGPct": 48.61,
+        "seasonFTPct": 71.01
       }
     },
     {
@@ -1236,7 +1285,7 @@
         12,
         13
       ],
-      "percentOwned": 21.82,
+      "percentOwned": 21.73,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7397",
@@ -1279,7 +1328,7 @@
         12,
         13
       ],
-      "percentOwned": 17.76,
+      "percentOwned": 16.95,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6293",
@@ -1324,7 +1373,7 @@
         12,
         13
       ],
-      "percentOwned": 16.7,
+      "percentOwned": 16.62,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -1369,7 +1418,7 @@
         12,
         13
       ],
-      "percentOwned": 15.37,
+      "percentOwned": 15.12,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5700",
@@ -1416,7 +1465,7 @@
         12,
         13
       ],
-      "percentOwned": 13.35,
+      "percentOwned": 13.18,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6047",
@@ -1450,7 +1499,7 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "injuryStatus": "OUT",
+      "injuryStatus": "DAY_TO_DAY",
       "eligibleSlots": [
         0,
         1,
@@ -1461,7 +1510,7 @@
         12,
         13
       ],
-      "percentOwned": 12.56,
+      "percentOwned": 12.21,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -1506,7 +1555,7 @@
         12,
         13
       ],
-      "percentOwned": 11.67,
+      "percentOwned": 11.78,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6975",
@@ -1526,49 +1575,6 @@
         },
         "seasonFGPct": 66.57,
         "seasonFTPct": 46.15
-      }
-    },
-    {
-      "name": "Mitchell Robinson",
-      "id": 4351852,
-      "proTeamId": 2,
-      "mappedNBATeam": "BOS",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-28",
-        "2026-12-30",
-        "2027-01-01",
-        "2027-01-02"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 10.19,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "5706",
-        "projectionGames": 62.0,
-        "perGame": {
-          "PTS": 9.1774,
-          "3PM": 0.0,
-          "REB": 9.3548,
-          "AST": 1.0645,
-          "STL": 1.2258,
-          "BLK": 1.4355,
-          "TO": 0.8387,
-          "FGM": 3.9677,
-          "FGA": 5.4516,
-          "FTM": 1.2419,
-          "FTA": 2.5
-        },
-        "seasonFGPct": 72.78,
-        "seasonFTPct": 49.68
       }
     },
     {
@@ -1596,7 +1602,7 @@
         12,
         13
       ],
-      "percentOwned": 9.84,
+      "percentOwned": 9.59,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5473",
@@ -1641,7 +1647,7 @@
         12,
         13
       ],
-      "percentOwned": 8.74,
+      "percentOwned": 8.69,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5458",
@@ -1686,7 +1692,7 @@
         12,
         13
       ],
-      "percentOwned": 7.66,
+      "percentOwned": 7.47,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7430",
@@ -1729,7 +1735,7 @@
         12,
         13
       ],
-      "percentOwned": 6.46,
+      "percentOwned": 6.55,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6954",
@@ -1776,7 +1782,7 @@
         12,
         13
       ],
-      "percentOwned": 6.31,
+      "percentOwned": 6.26,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5902",
@@ -1796,49 +1802,6 @@
         },
         "seasonFGPct": 48.54,
         "seasonFTPct": 80.95
-      }
-    },
-    {
-      "name": "Ryan Kalkbrenner",
-      "id": 4576060,
-      "proTeamId": 30,
-      "mappedNBATeam": "CHA",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-29",
-        "2026-12-31",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        4,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 5.39,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "7192",
-        "projectionGames": 70.0,
-        "perGame": {
-          "PTS": 4.1571,
-          "3PM": 0.0,
-          "REB": 3.6,
-          "AST": 0.6429,
-          "STL": 0.2,
-          "BLK": 1.0571,
-          "TO": 0.5714,
-          "FGM": 1.7286,
-          "FGA": 2.3571,
-          "FTM": 0.7,
-          "FTA": 0.9857
-        },
-        "seasonFGPct": 73.33,
-        "seasonFTPct": 71.01
       }
     },
     {
@@ -1864,7 +1827,7 @@
         12,
         13
       ],
-      "percentOwned": 5.18,
+      "percentOwned": 5.14,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6736",
@@ -1911,7 +1874,7 @@
         12,
         13
       ],
-      "percentOwned": 5.02,
+      "percentOwned": 5.01,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6505",
@@ -1954,7 +1917,7 @@
         12,
         13
       ],
-      "percentOwned": 4.94,
+      "percentOwned": 4.91,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6511",
@@ -1998,7 +1961,7 @@
         12,
         13
       ],
-      "percentOwned": 4.71,
+      "percentOwned": 4.62,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6960",
@@ -2018,6 +1981,49 @@
         },
         "seasonFGPct": 47.31,
         "seasonFTPct": 79.07
+      }
+    },
+    {
+      "name": "Dennis Schroder",
+      "id": 3032979,
+      "proTeamId": 30,
+      "mappedNBATeam": "CHA",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 4.57,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "3674",
+        "projectionGames": 70.0,
+        "perGame": {
+          "PTS": 10.3286,
+          "3PM": 0.7857,
+          "REB": 2.4286,
+          "AST": 4.7857,
+          "STL": 0.7714,
+          "BLK": 0.1429,
+          "TO": 1.5429,
+          "FGM": 3.5571,
+          "FGA": 8.5143,
+          "FTM": 2.4286,
+          "FTA": 2.9
+        },
+        "seasonFGPct": 41.78,
+        "seasonFTPct": 83.74
       }
     },
     {
@@ -2042,7 +2048,7 @@
         12,
         13
       ],
-      "percentOwned": 4.53,
+      "percentOwned": 4.54,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7401",
@@ -2062,6 +2068,49 @@
         },
         "seasonFGPct": 40.86,
         "seasonFTPct": 80.95
+      }
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "id": 4576060,
+      "proTeamId": 30,
+      "mappedNBATeam": "CHA",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-29",
+        "2026-12-31",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        4,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 4.37,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "7192",
+        "projectionGames": 70.0,
+        "perGame": {
+          "PTS": 4.1571,
+          "3PM": 0.0,
+          "REB": 3.6,
+          "AST": 0.6429,
+          "STL": 0.2,
+          "BLK": 1.0571,
+          "TO": 0.5714,
+          "FGM": 1.7286,
+          "FGA": 2.3571,
+          "FTM": 0.7,
+          "FTA": 0.9857
+        },
+        "seasonFGPct": 73.33,
+        "seasonFTPct": 71.01
       }
     },
     {
@@ -2087,7 +2136,7 @@
         12,
         13
       ],
-      "percentOwned": 3.78,
+      "percentOwned": 3.46,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5856",
@@ -2107,49 +2156,6 @@
         },
         "seasonFGPct": 47.57,
         "seasonFTPct": 64.1
-      }
-    },
-    {
-      "name": "Dennis Schroder",
-      "id": 3032979,
-      "proTeamId": 30,
-      "mappedNBATeam": "CHA",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-29",
-        "2026-12-31",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        0,
-        5,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 3.37,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "3674",
-        "projectionGames": 70.0,
-        "perGame": {
-          "PTS": 10.3286,
-          "3PM": 0.7857,
-          "REB": 2.4286,
-          "AST": 4.7857,
-          "STL": 0.7714,
-          "BLK": 0.1429,
-          "TO": 1.5429,
-          "FGM": 3.5571,
-          "FGA": 8.5143,
-          "FTM": 2.4286,
-          "FTA": 2.9
-        },
-        "seasonFGPct": 41.78,
-        "seasonFTPct": 83.74
       }
     },
     {
@@ -2176,7 +2182,7 @@
         12,
         13
       ],
-      "percentOwned": 2.99,
+      "percentOwned": 2.95,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6328",
@@ -2222,7 +2228,7 @@
         12,
         13
       ],
-      "percentOwned": 2.77,
+      "percentOwned": 2.7,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6305",
@@ -2265,7 +2271,7 @@
         12,
         13
       ],
-      "percentOwned": 2.74,
+      "percentOwned": 2.59,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7392",
@@ -2285,6 +2291,51 @@
         },
         "seasonFGPct": 40.82,
         "seasonFTPct": 77.78
+      }
+    },
+    {
+      "name": "Jordan Goodwin",
+      "id": 4278402,
+      "proTeamId": 21,
+      "mappedNBATeam": "PHX",
+      "scheduledGames": 4,
+      "scheduledDates": [
+        "2026-12-28",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        0,
+        1,
+        5,
+        7,
+        8,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 2.51,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6370",
+        "projectionGames": 66.0,
+        "perGame": {
+          "PTS": 7.303,
+          "3PM": 1.4848,
+          "REB": 4.3333,
+          "AST": 1.9545,
+          "STL": 1.3182,
+          "BLK": 0.2121,
+          "TO": 0.8333,
+          "FGM": 2.6667,
+          "FGA": 6.4091,
+          "FTM": 0.4848,
+          "FTA": 0.6818
+        },
+        "seasonFGPct": 41.61,
+        "seasonFTPct": 71.11
       }
     },
     {
@@ -2330,50 +2381,6 @@
         },
         "seasonFGPct": 40.49,
         "seasonFTPct": 81.25
-      }
-    },
-    {
-      "name": "Sam Merrill",
-      "id": 4066757,
-      "proTeamId": 5,
-      "mappedNBATeam": "CLE",
-      "scheduledGames": 4,
-      "scheduledDates": [
-        "2026-12-28",
-        "2026-12-31",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        1,
-        5,
-        7,
-        8,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 2.21,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6181",
-        "projectionGames": 71.0,
-        "perGame": {
-          "PTS": 11.1549,
-          "3PM": 2.6197,
-          "REB": 2.7887,
-          "AST": 2.3803,
-          "STL": 0.7465,
-          "BLK": 0.169,
-          "TO": 0.7887,
-          "FGM": 3.7887,
-          "FGA": 8.5211,
-          "FTM": 0.9577,
-          "FTA": 1.1268
-        },
-        "seasonFGPct": 44.46,
-        "seasonFTPct": 85.0
       }
     },
     {
@@ -2425,15 +2432,15 @@
     }
   ],
   "rosterProjectedNineCategoriesIfAllGamesCount": {
-    "PTS": 701.45,
-    "3PM": 72.04,
-    "REB": 213.55,
-    "AST": 188.56,
-    "STL": 40.26,
-    "BLK": 18.48,
-    "TO": 85.41,
-    "FG%": 49.17,
-    "FT%": 79.4
+    "PTS": 634.22,
+    "3PM": 67.4,
+    "REB": 193.78,
+    "AST": 179.51,
+    "STL": 37.08,
+    "BLK": 17.21,
+    "TO": 79.09,
+    "FG%": 48.94,
+    "FT%": 80.13
   },
   "addDropComparisons": [
     {
@@ -2446,12 +2453,12 @@
         "PTS": 20.87,
         "3PM": 1.43,
         "REB": 16.8,
-        "AST": -1.09,
+        "AST": -1.08,
         "STL": -0.38,
         "BLK": 0.85,
         "TO": 0.93,
-        "FG%": 0.1,
-        "FT%": -0.61
+        "FG%": 0.11,
+        "FT%": -0.72
       }
     },
     {
@@ -2461,15 +2468,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 9.39,
-        "3PM": -1.7,
+        "PTS": 9.4,
+        "3PM": -1.69,
         "REB": 16.33,
         "AST": -0.97,
         "STL": 1.42,
         "BLK": 1.33,
         "TO": 3.73,
         "FG%": 0.03,
-        "FT%": -1.18
+        "FT%": -1.32
       }
     },
     {
@@ -2479,15 +2486,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 8.3,
+        "PTS": 8.31,
         "3PM": 0.0,
         "REB": 1.73,
-        "AST": -3.76,
+        "AST": -3.75,
         "STL": 0.39,
         "BLK": 0.0,
         "TO": 1.67,
-        "FG%": 0.14,
-        "FT%": -0.09
+        "FG%": 0.15,
+        "FT%": -0.11
       }
     },
     {
@@ -2500,12 +2507,12 @@
         "PTS": 7.52,
         "3PM": 2.4,
         "REB": 7.02,
-        "AST": 1.72,
+        "AST": 1.73,
         "STL": 0.35,
         "BLK": 0.82,
         "TO": 4.44,
-        "FG%": -0.55,
-        "FT%": -0.46
+        "FG%": -0.61,
+        "FT%": -0.51
       }
     },
     {
@@ -2518,12 +2525,12 @@
         "PTS": 5.15,
         "3PM": 0.31,
         "REB": 7.08,
-        "AST": -2.39,
+        "AST": -2.38,
         "STL": 0.75,
-        "BLK": 0.88,
+        "BLK": 0.87,
         "TO": 1.68,
         "FG%": 0.05,
-        "FT%": -0.28
+        "FT%": -0.31
       }
     },
     {
@@ -2535,12 +2542,12 @@
       "nineCategoryDelta": {
         "PTS": 2.67,
         "3PM": -2.54,
-        "REB": 9.55,
-        "AST": -5.7,
+        "REB": 9.54,
+        "AST": -5.69,
         "STL": -0.4,
         "BLK": 0.36,
         "TO": 1.97,
-        "FG%": -0.04,
+        "FG%": -0.05,
         "FT%": 0.35
       }
     },
@@ -2552,13 +2559,13 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": 2.18,
-        "3PM": 1.21,
+        "3PM": 1.22,
         "REB": 0.82,
         "AST": 3.58,
         "STL": -0.4,
         "BLK": 1.21,
         "TO": 2.76,
-        "FG%": -0.11,
+        "FG%": -0.13,
         "FT%": -0.08
       }
     },
@@ -2572,12 +2579,12 @@
         "PTS": 0.76,
         "3PM": 6.51,
         "REB": 9.56,
-        "AST": -7.29,
+        "AST": -7.28,
         "STL": -0.72,
-        "BLK": 0.71,
+        "BLK": 0.7,
         "TO": -1.47,
-        "FG%": -0.2,
-        "FT%": -0.45
+        "FG%": -0.23,
+        "FT%": -0.46
       }
     },
     {
@@ -2590,12 +2597,12 @@
         "PTS": 0.27,
         "3PM": -0.57,
         "REB": 5.9,
-        "AST": -2.02,
+        "AST": -2.01,
         "STL": 0.91,
         "BLK": 0.38,
         "TO": 2.5,
-        "FG%": -0.25,
-        "FT%": -0.57
+        "FG%": -0.28,
+        "FT%": -0.62
       }
     },
     {
@@ -2605,15 +2612,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": 0.24,
+        "PTS": 0.25,
         "3PM": 0.0,
         "REB": 8.27,
-        "AST": -5.52,
+        "AST": -5.51,
         "STL": 0.51,
         "BLK": 0.3,
         "TO": 1.43,
-        "FG%": -0.17,
-        "FT%": 0.03
+        "FG%": -0.19,
+        "FT%": 0.02
       }
     },
     {
@@ -2624,14 +2631,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -0.07,
-        "3PM": 3.94,
-        "REB": 3.56,
+        "3PM": 3.95,
+        "REB": 3.55,
         "AST": -2.7,
         "STL": 2.11,
         "BLK": 1.92,
         "TO": 0.33,
-        "FG%": -0.18,
-        "FT%": -0.39
+        "FG%": -0.21,
+        "FT%": -0.4
       }
     },
     {
@@ -2641,33 +2648,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -0.43,
-        "3PM": 0.42,
+        "PTS": -0.42,
+        "3PM": 0.43,
         "REB": 13.5,
         "AST": -3.4,
-        "STL": 0.64,
+        "STL": 0.63,
         "BLK": 1.61,
         "TO": -0.29,
-        "FG%": 0.25,
-        "FT%": -0.77
-      }
-    },
-    {
-      "add": "Sam Merrill",
-      "drop": "Ty Jerome",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": -0.65,
-        "3PM": 4.48,
-        "REB": 4.88,
-        "AST": -2.78,
-        "STL": 0.47,
-        "BLK": 0.31,
-        "TO": -0.63,
-        "FG%": -0.12,
-        "FT%": -0.3
+        "FG%": 0.27,
+        "FT%": -0.85
       }
     },
     {
@@ -2680,7 +2669,7 @@
         "PTS": -1.04,
         "3PM": -1.94,
         "REB": 12.86,
-        "AST": -3.32,
+        "AST": -3.31,
         "STL": 1.13,
         "BLK": 1.49,
         "TO": -0.25,
@@ -2697,13 +2686,13 @@
       "nineCategoryDelta": {
         "PTS": -2.76,
         "3PM": -4.3,
-        "REB": 17.8,
-        "AST": -8.44,
-        "STL": -0.82,
+        "REB": 17.79,
+        "AST": -8.43,
+        "STL": -0.83,
         "BLK": 1.26,
         "TO": 0.62,
-        "FG%": 0.76,
-        "FT%": -0.41
+        "FG%": 0.83,
+        "FT%": -0.45
       }
     },
     {
@@ -2716,11 +2705,11 @@
         "PTS": -3.56,
         "3PM": 3.26,
         "REB": 13.44,
-        "AST": -6.42,
+        "AST": -6.41,
         "STL": 0.05,
-        "BLK": 1.64,
+        "BLK": 1.63,
         "TO": -0.93,
-        "FG%": -0.11,
+        "FG%": -0.13,
         "FT%": -0.27
       }
     },
@@ -2732,14 +2721,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -3.96,
-        "3PM": -2.86,
+        "3PM": -2.85,
         "REB": 3.44,
         "AST": 6.84,
         "STL": 0.57,
-        "BLK": 0.21,
+        "BLK": 0.2,
         "TO": 2.39,
-        "FG%": -0.3,
-        "FT%": -0.13
+        "FG%": -0.34,
+        "FT%": -0.15
       }
     },
     {
@@ -2756,8 +2745,8 @@
         "STL": 1.48,
         "BLK": 0.37,
         "TO": 0.22,
-        "FG%": 0.07,
-        "FT%": -0.27
+        "FG%": 0.06,
+        "FT%": -0.28
       }
     },
     {
@@ -2768,14 +2757,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -7.39,
-        "3PM": 0.06,
-        "REB": 3.61,
-        "AST": -7.64,
+        "3PM": 0.07,
+        "REB": 3.6,
+        "AST": -7.63,
         "STL": 1.42,
         "BLK": 0.85,
         "TO": 0.58,
-        "FG%": -0.11,
-        "FT%": -0.25
+        "FG%": -0.14,
+        "FT%": -0.27
       }
     },
     {
@@ -2785,14 +2774,14 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -7.98,
+        "PTS": -7.97,
         "3PM": -1.77,
         "REB": 4.04,
         "AST": -8.58,
         "STL": 0.3,
-        "BLK": 0.09,
+        "BLK": 0.08,
         "TO": -0.46,
-        "FG%": 0.01,
+        "FG%": 0.0,
         "FT%": -0.13
       }
     },
@@ -2806,30 +2795,12 @@
         "PTS": -8.42,
         "3PM": 0.55,
         "REB": 5.18,
-        "AST": 3.27,
-        "STL": 0.94,
+        "AST": 3.28,
+        "STL": 0.93,
         "BLK": 0.42,
-        "TO": 1.12,
-        "FG%": -0.13,
-        "FT%": 0.03
-      }
-    },
-    {
-      "add": "Mitchell Robinson",
-      "drop": "Ty Jerome",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": -8.56,
-        "3PM": -6.0,
-        "REB": 31.15,
-        "AST": -8.05,
-        "STL": 2.38,
-        "BLK": 5.38,
-        "TO": -0.43,
-        "FG%": 1.22,
-        "FT%": -2.38
+        "TO": 1.13,
+        "FG%": -0.15,
+        "FT%": 0.04
       }
     },
     {
@@ -2846,26 +2817,8 @@
         "STL": -1.22,
         "BLK": 0.82,
         "TO": -1.53,
-        "FG%": 0.48,
-        "FT%": -0.67
-      }
-    },
-    {
-      "add": "Nikola Vucevic",
-      "drop": "Ty Jerome",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": -9.44,
-        "3PM": -1.77,
-        "REB": 13.62,
-        "AST": -4.47,
-        "STL": -1.17,
-        "BLK": 1.44,
-        "TO": -0.63,
-        "FG%": 0.1,
-        "FT%": -0.38
+        "FG%": 0.52,
+        "FT%": -0.73
       }
     },
     {
@@ -2879,11 +2832,11 @@
         "3PM": -4.42,
         "REB": 12.94,
         "AST": -8.36,
-        "STL": -1.05,
-        "BLK": 1.78,
-        "TO": -0.69,
-        "FG%": 0.51,
-        "FT%": -1.15
+        "STL": -1.06,
+        "BLK": 1.77,
+        "TO": -0.68,
+        "FG%": 0.56,
+        "FT%": -1.27
       }
     },
     {
@@ -2894,32 +2847,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -11.04,
-        "3PM": -5.85,
+        "3PM": -5.84,
         "REB": 15.88,
         "AST": -9.84,
         "STL": -1.29,
         "BLK": 5.33,
-        "TO": -0.02,
-        "FG%": 0.82,
-        "FT%": -0.71
-      }
-    },
-    {
-      "add": "Julian Strawther",
-      "drop": "Ty Jerome",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": -11.27,
-        "3PM": -0.8,
-        "REB": 1.53,
-        "AST": -8.1,
-        "STL": -0.82,
-        "BLK": 0.14,
-        "TO": -0.98,
-        "FG%": 0.01,
-        "FT%": -0.4
+        "TO": -0.01,
+        "FG%": 0.9,
+        "FT%": -0.79
       }
     },
     {
@@ -2930,14 +2865,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -11.45,
-        "3PM": 0.06,
+        "3PM": 0.07,
         "REB": 5.36,
-        "AST": -1.88,
+        "AST": -1.87,
         "STL": 2.45,
         "BLK": 0.91,
         "TO": 1.37,
-        "FG%": -0.32,
-        "FT%": -0.55
+        "FG%": -0.37,
+        "FT%": -0.59
       }
     },
     {
@@ -2948,14 +2883,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -12.31,
-        "3PM": -0.03,
-        "REB": 4.21,
+        "3PM": -0.02,
+        "REB": 4.2,
         "AST": -0.75,
         "STL": 0.3,
         "BLK": 0.2,
         "TO": -0.01,
-        "FG%": 0.18,
-        "FT%": -0.19
+        "FG%": 0.19,
+        "FT%": -0.18
       }
     },
     {
@@ -2972,8 +2907,8 @@
         "STL": -0.76,
         "BLK": 0.18,
         "TO": -0.09,
-        "FG%": -0.24,
-        "FT%": -0.36
+        "FG%": -0.28,
+        "FT%": -0.37
       }
     },
     {
@@ -2984,14 +2919,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -14.0,
-        "3PM": -1.82,
-        "REB": 6.58,
+        "3PM": -1.81,
+        "REB": 6.57,
         "AST": -7.94,
-        "STL": -0.09,
-        "BLK": 0.61,
+        "STL": -0.1,
+        "BLK": 0.6,
         "TO": -0.69,
-        "FG%": 0.24,
-        "FT%": -0.39
+        "FG%": 0.25,
+        "FT%": -0.41
       }
     },
     {
@@ -3008,8 +2943,8 @@
         "STL": 1.82,
         "BLK": 1.27,
         "TO": 0.27,
-        "FG%": -0.05,
-        "FT%": -0.66
+        "FG%": -0.06,
+        "FT%": -0.71
       }
     },
     {
@@ -3019,15 +2954,33 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -14.74,
+        "PTS": -14.73,
         "3PM": -6.0,
         "REB": 15.36,
-        "AST": -0.98,
+        "AST": -0.97,
         "STL": 1.09,
         "BLK": 3.13,
         "TO": 0.55,
-        "FG%": 0.9,
-        "FT%": -2.07
+        "FG%": 0.99,
+        "FT%": -2.28
+      }
+    },
+    {
+      "add": "Caris LeVert",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -15.32,
+        "3PM": -2.09,
+        "REB": 1.82,
+        "AST": -2.62,
+        "STL": 0.55,
+        "BLK": 2.14,
+        "TO": 0.96,
+        "FG%": -0.14,
+        "FT%": -0.86
       }
     },
     {
@@ -3039,13 +2992,13 @@
       "nineCategoryDelta": {
         "PTS": -15.94,
         "3PM": -6.0,
-        "REB": 26.81,
-        "AST": -4.75,
+        "REB": 26.8,
+        "AST": -4.74,
         "STL": -0.87,
         "BLK": 8.84,
         "TO": 0.53,
-        "FG%": 0.41,
-        "FT%": -1.92
+        "FG%": 0.45,
+        "FT%": -2.12
       }
     },
     {
@@ -3058,12 +3011,12 @@
         "PTS": -16.06,
         "3PM": -0.06,
         "REB": 11.06,
-        "AST": -4.49,
+        "AST": -4.48,
         "STL": 2.75,
         "BLK": 0.48,
         "TO": -0.45,
-        "FG%": -0.19,
-        "FT%": -0.63
+        "FG%": -0.22,
+        "FT%": -0.66
       }
     },
     {
@@ -3073,15 +3026,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -16.58,
+        "PTS": -16.57,
         "3PM": -0.17,
         "REB": 2.77,
-        "AST": -8.74,
+        "AST": -8.73,
         "STL": -1.04,
         "BLK": 0.85,
         "TO": -2.13,
-        "FG%": 0.01,
-        "FT%": -0.51
+        "FG%": 0.0,
+        "FT%": -0.52
       }
     },
     {
@@ -3094,12 +3047,12 @@
         "PTS": -17.94,
         "3PM": -2.18,
         "REB": 7.36,
-        "AST": -7.76,
-        "STL": -0.09,
+        "AST": -7.75,
+        "STL": -0.1,
         "BLK": 0.36,
         "TO": -0.33,
-        "FG%": -0.09,
-        "FT%": -0.36
+        "FG%": -0.12,
+        "FT%": -0.38
       }
     },
     {
@@ -3113,11 +3066,11 @@
         "3PM": -1.38,
         "REB": 4.43,
         "AST": -9.43,
-        "STL": -1.5,
+        "STL": -1.51,
         "BLK": 0.14,
         "TO": -2.04,
-        "FG%": 0.17,
-        "FT%": -0.57
+        "FG%": 0.18,
+        "FT%": -0.59
       }
     },
     {
@@ -3128,14 +3081,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -18.23,
-        "3PM": -1.27,
+        "3PM": -1.26,
         "REB": 5.67,
         "AST": -10.5,
-        "STL": -0.26,
+        "STL": -0.27,
         "BLK": 1.72,
-        "TO": -0.86,
-        "FG%": -0.07,
-        "FT%": -1.12
+        "TO": -0.85,
+        "FG%": -0.09,
+        "FT%": -1.22
       }
     },
     {
@@ -3148,12 +3101,12 @@
         "PTS": -18.66,
         "3PM": -2.17,
         "REB": 1.38,
-        "AST": -7.09,
-        "STL": -0.34,
+        "AST": -7.08,
+        "STL": -0.35,
         "BLK": 0.07,
-        "TO": -0.05,
-        "FG%": -0.2,
-        "FT%": -0.44
+        "TO": -0.04,
+        "FG%": -0.24,
+        "FT%": -0.45
       }
     },
     {
@@ -3163,33 +3116,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -18.73,
-        "3PM": -0.61,
+        "PTS": -18.72,
+        "3PM": -0.6,
         "REB": 8.88,
-        "AST": -5.76,
+        "AST": -5.75,
         "STL": -0.4,
         "BLK": 2.0,
         "TO": 0.28,
-        "FG%": -0.03,
-        "FT%": -0.41
-      }
-    },
-    {
-      "add": "Jase Richardson",
-      "drop": "Ty Jerome",
-      "availability": "FREEAGENT",
-      "addGames": 4,
-      "dropGames": 2,
-      "nineCategoryDelta": {
-        "PTS": -18.85,
-        "3PM": -3.46,
-        "REB": 0.49,
-        "AST": -6.89,
-        "STL": -0.32,
-        "BLK": -0.03,
-        "TO": -1.7,
-        "FG%": 0.26,
-        "FT%": -0.48
+        "FG%": -0.05,
+        "FT%": -0.43
       }
     },
     {
@@ -3200,14 +3135,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -18.87,
-        "3PM": 1.37,
+        "3PM": 1.38,
         "REB": 5.84,
-        "AST": -5.45,
+        "AST": -5.44,
         "STL": 0.22,
-        "BLK": 1.01,
+        "BLK": 1.0,
         "TO": -0.93,
-        "FG%": -0.16,
-        "FT%": -0.51
+        "FG%": -0.19,
+        "FT%": -0.53
       }
     },
     {
@@ -3219,13 +3154,13 @@
       "nineCategoryDelta": {
         "PTS": -19.78,
         "3PM": -4.23,
-        "REB": 18.01,
-        "AST": -9.05,
+        "REB": 18.0,
+        "AST": -9.04,
         "STL": -0.66,
-        "BLK": 1.78,
-        "TO": 0.49,
-        "FG%": 0.18,
-        "FT%": -0.63
+        "BLK": 1.77,
+        "TO": 0.5,
+        "FG%": 0.19,
+        "FT%": -0.68
       }
     },
     {
@@ -3242,8 +3177,8 @@
         "STL": -1.33,
         "BLK": -0.04,
         "TO": -1.03,
-        "FG%": -0.09,
-        "FT%": -0.35
+        "FG%": -0.12,
+        "FT%": -0.34
       }
     },
     {
@@ -3253,15 +3188,15 @@
       "addGames": 4,
       "dropGames": 2,
       "nineCategoryDelta": {
-        "PTS": -20.67,
+        "PTS": -20.66,
         "3PM": -6.0,
         "REB": 16.09,
-        "AST": -5.52,
+        "AST": -5.51,
         "STL": -0.52,
         "BLK": 2.48,
         "TO": -2.27,
-        "FG%": 0.7,
-        "FT%": -0.41
+        "FG%": 0.77,
+        "FT%": -0.44
       }
     },
     {
@@ -3273,13 +3208,13 @@
       "nineCategoryDelta": {
         "PTS": -20.83,
         "3PM": -3.42,
-        "REB": 9.02,
-        "AST": -8.84,
+        "REB": 9.01,
+        "AST": -8.83,
         "STL": -0.83,
         "BLK": 3.1,
         "TO": -1.74,
-        "FG%": 0.49,
-        "FT%": -0.61
+        "FG%": 0.53,
+        "FT%": -0.64
       }
     },
     {
@@ -3290,14 +3225,14 @@
       "dropGames": 2,
       "nineCategoryDelta": {
         "PTS": -20.88,
-        "3PM": -2.68,
+        "3PM": -2.67,
         "REB": 8.77,
         "AST": -8.81,
         "STL": 0.41,
         "BLK": 1.44,
         "TO": -1.81,
-        "FG%": 0.06,
-        "FT%": -0.51
+        "FG%": 0.05,
+        "FT%": -0.53
       }
     },
     {
@@ -3310,12 +3245,12 @@
         "PTS": -20.88,
         "3PM": -0.31,
         "REB": 1.05,
-        "AST": -9.49,
+        "AST": -9.48,
         "STL": 0.3,
-        "BLK": -0.08,
+        "BLK": -0.09,
         "TO": -0.4,
-        "FG%": -0.31,
-        "FT%": -0.38
+        "FG%": -0.36,
+        "FT%": -0.39
       }
     },
     {
@@ -3328,12 +3263,84 @@
         "PTS": -21.9,
         "3PM": -4.1,
         "REB": 1.73,
-        "AST": -9.99,
-        "STL": -0.83,
+        "AST": -9.98,
+        "STL": -0.84,
         "BLK": 0.48,
         "TO": -1.68,
-        "FG%": 0.21,
-        "FT%": -0.58
+        "FG%": 0.22,
+        "FT%": -0.61
+      }
+    },
+    {
+      "add": "Alex Caruso",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -22.12,
+        "3PM": -1.45,
+        "REB": 3.54,
+        "AST": -4.72,
+        "STL": 2.03,
+        "BLK": 1.03,
+        "TO": -0.57,
+        "FG%": -0.12,
+        "FT%": -0.45
+      }
+    },
+    {
+      "add": "Nique Clifford",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -22.23,
+        "3PM": -3.57,
+        "REB": 3.3,
+        "AST": -5.03,
+        "STL": -0.38,
+        "BLK": 0.31,
+        "TO": 0.39,
+        "FG%": 0.03,
+        "FT%": -0.6
+      }
+    },
+    {
+      "add": "Trey Lyles",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -22.73,
+        "3PM": -1.83,
+        "REB": 9.39,
+        "AST": -8.41,
+        "STL": -0.6,
+        "BLK": 0.59,
+        "TO": -1.81,
+        "FG%": 0.01,
+        "FT%": -0.78
+      }
+    },
+    {
+      "add": "Thomas Bryant",
+      "drop": "Ty Jerome",
+      "availability": "FREEAGENT",
+      "addGames": 4,
+      "dropGames": 2,
+      "nineCategoryDelta": {
+        "PTS": -23.03,
+        "3PM": -3.33,
+        "REB": 6.82,
+        "AST": -10.36,
+        "STL": -1.31,
+        "BLK": 1.57,
+        "TO": -2.09,
+        "FG%": 0.29,
+        "FT%": -0.38
       }
     }
   ],
