@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "collectedAt": "2027-01-01T08:50:50.353294+00:00",
+  "collectedAt": "2027-01-01T13:38:43.503343+00:00",
   "leagueId": "88735",
   "season": "2027",
   "status": {
@@ -29,7 +29,7 @@
       2025,
       2026
     ],
-    "standingsUpdateDate": 1798792901143,
+    "standingsUpdateDate": 1798794341001,
     "teamsJoined": 12,
     "transactionScoringPeriod": 74,
     "waiverLastExecutionDate": 1792136292910,
@@ -2333,7 +2333,7 @@
             12,
             13
           ],
-          "lineupSlotId": 11,
+          "lineupSlotId": 12,
           "injuryStatus": "OUT"
         },
         {
@@ -2555,7 +2555,7 @@
             12,
             13
           ],
-          "lineupSlotId": 12,
+          "lineupSlotId": 11,
           "injuryStatus": "ACTIVE"
         }
       ],

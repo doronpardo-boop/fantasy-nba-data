@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:50:51.231395-05:00",
+  "generatedAt": "2027-01-01T08:38:44.228439-05:00",
   "leagueId": "88735",
   "window": {
     "start": "2027-01-01",
@@ -629,7 +629,7 @@
         12,
         13
       ],
-      "percentOwned": 62.9,
+      "percentOwned": 62.77,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5976",
@@ -672,7 +672,7 @@
         12,
         13
       ],
-      "percentOwned": 52.99,
+      "percentOwned": 52.87,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6537",
@@ -716,7 +716,7 @@
         12,
         13
       ],
-      "percentOwned": 52.87,
+      "percentOwned": 52.76,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5465",
@@ -761,7 +761,7 @@
         12,
         13
       ],
-      "percentOwned": 49.01,
+      "percentOwned": 48.85,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6289",
@@ -806,7 +806,7 @@
         12,
         13
       ],
-      "percentOwned": 36.74,
+      "percentOwned": 36.61,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6322",
@@ -851,7 +851,7 @@
         12,
         13
       ],
-      "percentOwned": 34.06,
+      "percentOwned": 34.01,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6531",
@@ -896,7 +896,7 @@
         12,
         13
       ],
-      "percentOwned": 32.65,
+      "percentOwned": 32.64,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6518",
@@ -937,7 +937,7 @@
         12,
         13
       ],
-      "percentOwned": 30.83,
+      "percentOwned": 30.81,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5053",
@@ -1026,7 +1026,7 @@
         12,
         13
       ],
-      "percentOwned": 26.32,
+      "percentOwned": 26.3,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6502",
@@ -1067,7 +1067,7 @@
         12,
         13
       ],
-      "percentOwned": 23.66,
+      "percentOwned": 23.54,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3939",
@@ -1110,7 +1110,7 @@
         12,
         13
       ],
-      "percentOwned": 22.4,
+      "percentOwned": 22.36,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6973",
@@ -1155,7 +1155,7 @@
         12,
         13
       ],
-      "percentOwned": 21.99,
+      "percentOwned": 21.94,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6111",
@@ -1200,7 +1200,7 @@
         12,
         13
       ],
-      "percentOwned": 21.29,
+      "percentOwned": 21.21,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6032",
@@ -1244,7 +1244,7 @@
         12,
         13
       ],
-      "percentOwned": 17.59,
+      "percentOwned": 17.56,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3487",
@@ -1287,7 +1287,7 @@
         12,
         13
       ],
-      "percentOwned": 16.18,
+      "percentOwned": 16.15,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5677",
@@ -1330,7 +1330,7 @@
         12,
         13
       ],
-      "percentOwned": 15.01,
+      "percentOwned": 14.78,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5700",
@@ -1371,7 +1371,7 @@
         12,
         13
       ],
-      "percentOwned": 14.12,
+      "percentOwned": 14.06,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6293",
@@ -1414,7 +1414,7 @@
         12,
         13
       ],
-      "percentOwned": 13.44,
+      "percentOwned": 13.36,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5274",
@@ -1459,7 +1459,7 @@
         12,
         13
       ],
-      "percentOwned": 12.2,
+      "percentOwned": 12.16,
       "availability": "FREEAGENT",
       "projection": null
     },
@@ -1486,7 +1486,7 @@
         12,
         13
       ],
-      "percentOwned": 10.91,
+      "percentOwned": 10.74,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6047",
@@ -1531,7 +1531,7 @@
         12,
         13
       ],
-      "percentOwned": 8.99,
+      "percentOwned": 8.96,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5473",
@@ -1574,7 +1574,7 @@
         12,
         13
       ],
-      "percentOwned": 8.67,
+      "percentOwned": 8.65,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5458",
@@ -1594,6 +1594,51 @@
         },
         "seasonFGPct": 44.98,
         "seasonFTPct": 87.1
+      }
+    },
+    {
+      "name": "Santi Aldama",
+      "id": 4593125,
+      "proTeamId": 6,
+      "mappedNBATeam": "DAL",
+      "scheduledGames": 2,
+      "scheduledDates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "injuryStatus": "ACTIVE",
+      "eligibleSlots": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "percentOwned": 8.43,
+      "availability": "FREEAGENT",
+      "projection": {
+        "bmPlayerId": "6327",
+        "projectionGames": 59.0,
+        "perGame": {
+          "PTS": 10.1864,
+          "3PM": 1.4746,
+          "REB": 4.5085,
+          "AST": 2.1186,
+          "STL": 0.5424,
+          "BLK": 0.5085,
+          "TO": 0.8983,
+          "FGM": 3.6271,
+          "FGA": 7.8644,
+          "FTM": 1.4576,
+          "FTA": 2.1186
+        },
+        "seasonFGPct": 46.12,
+        "seasonFTPct": 68.8
       }
     },
     {
@@ -1617,7 +1662,7 @@
         12,
         13
       ],
-      "percentOwned": 8.04,
+      "percentOwned": 8.21,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6934",
@@ -1658,7 +1703,7 @@
         12,
         13
       ],
-      "percentOwned": 7.98,
+      "percentOwned": 7.82,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "3674",
@@ -1678,51 +1723,6 @@
         },
         "seasonFGPct": 41.78,
         "seasonFTPct": 83.74
-      }
-    },
-    {
-      "name": "Santi Aldama",
-      "id": 4593125,
-      "proTeamId": 6,
-      "mappedNBATeam": "DAL",
-      "scheduledGames": 2,
-      "scheduledDates": [
-        "2027-01-01",
-        "2027-01-02"
-      ],
-      "injuryStatus": "ACTIVE",
-      "eligibleSlots": [
-        2,
-        3,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "percentOwned": 7.94,
-      "availability": "FREEAGENT",
-      "projection": {
-        "bmPlayerId": "6327",
-        "projectionGames": 59.0,
-        "perGame": {
-          "PTS": 10.1864,
-          "3PM": 1.4746,
-          "REB": 4.5085,
-          "AST": 2.1186,
-          "STL": 0.5424,
-          "BLK": 0.5085,
-          "TO": 0.8983,
-          "FGM": 3.6271,
-          "FGA": 7.8644,
-          "FTM": 1.4576,
-          "FTA": 2.1186
-        },
-        "seasonFGPct": 46.12,
-        "seasonFTPct": 68.8
       }
     },
     {
@@ -1748,7 +1748,7 @@
         12,
         13
       ],
-      "percentOwned": 7.79,
+      "percentOwned": 7.73,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5442",
@@ -1790,7 +1790,7 @@
         12,
         13
       ],
-      "percentOwned": 7.58,
+      "percentOwned": 7.57,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6952",
@@ -1831,7 +1831,7 @@
         12,
         13
       ],
-      "percentOwned": 7.33,
+      "percentOwned": 7.32,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5716",
@@ -1876,7 +1876,7 @@
         12,
         13
       ],
-      "percentOwned": 7.06,
+      "percentOwned": 7.03,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6525",
@@ -1921,7 +1921,7 @@
         12,
         13
       ],
-      "percentOwned": 6.74,
+      "percentOwned": 6.92,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6195",
@@ -1966,7 +1966,7 @@
         12,
         13
       ],
-      "percentOwned": 6.09,
+      "percentOwned": 6.08,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5902",
@@ -2051,7 +2051,7 @@
         12,
         13
       ],
-      "percentOwned": 4.18,
+      "percentOwned": 4.17,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6960",
@@ -2134,7 +2134,7 @@
         12,
         13
       ],
-      "percentOwned": 4.07,
+      "percentOwned": 4.04,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "7401",
@@ -2220,7 +2220,7 @@
         12,
         13
       ],
-      "percentOwned": 2.87,
+      "percentOwned": 2.96,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "5711",
@@ -2264,7 +2264,7 @@
         12,
         13
       ],
-      "percentOwned": 2.83,
+      "percentOwned": 2.82,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6328",
@@ -2307,7 +2307,7 @@
         12,
         13
       ],
-      "percentOwned": 2.65,
+      "percentOwned": 2.62,
       "availability": "FREEAGENT",
       "projection": {
         "bmPlayerId": "6760",
